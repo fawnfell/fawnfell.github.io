@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>開發日誌與設計筆記 | Fawnfell</title>
-  <meta name="description" content="Fawnfell 獨立開發工程筆記：以反應速度驅動 FSRS-6 解決背單字倦怠，以及秋田犬 Marshal 斷尾修復與情人節去毒巧克力的幕後實錄。">
+  <meta name="description" content="Fawnfell 獨立開發工程筆記：多益（TOEIC®）TSL 1.2 單字與 Anki 實戰比較、反應速度 FSRS-6 防棄坑設計，以及秋田犬 Marshal 幕後實錄。">
   <link rel="canonical" href="https://fawnfell.com/articles/zh-tw/">
   <link rel="alternate" hreflang="en" href="https://fawnfell.com/articles/">
   <link rel="alternate" hreflang="ja" href="https://fawnfell.com/articles/ja/">
+  <link rel="alternate" hreflang="ko" href="https://fawnfell.com/articles/ko/">
   <link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/articles/zh-tw/">
   <link rel="alternate" hreflang="x-default" href="https://fawnfell.com/articles/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -22,7 +23,7 @@
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:title" content="開發日誌與設計筆記 | Fawnfell">
-  <meta property="og:description" content="Fawnfell 獨立開發工程筆記：以反應速度驅動 FSRS-6 解決背單字倦怠，以及秋田犬 Marshal 斷尾修復與情人節去毒巧克力的幕後實錄。">
+  <meta property="og:description" content="Fawnfell 獨立開發工程筆記：多益（TOEIC®）TSL 1.2 單字與 Anki 實戰比較、反應速度 FSRS-6 防棄坑設計，以及秋田犬 Marshal 幕後實錄。">
   <meta property="og:url" content="https://fawnfell.com/articles/zh-tw/">
   <meta property="og:image" content="https://fawnfell.com/assets/brand/og-studio.jpg">
   <meta property="og:image:width" content="1200">
@@ -31,7 +32,7 @@
   <meta property="og:image:alt" content="Fawnfell — Watercolor fawn inside Tyndall light in a deep ink-green forest">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="開發日誌與設計筆記 | Fawnfell">
-  <meta name="twitter:description" content="Fawnfell 獨立開發工程筆記：以反應速度驅動 FSRS-6 解決背單字倦怠，以及秋田犬 Marshal 斷尾修復與情人節去毒巧克力的幕後實錄。">
+  <meta name="twitter:description" content="Fawnfell 獨立開發工程筆記：多益（TOEIC®）TSL 1.2 單字與 Anki 實戰比較、反應速度 FSRS-6 防棄坑設計，以及秋田犬 Marshal 幕後實錄。">
   <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-studio.jpg">
   <meta name="twitter:image:alt" content="Fawnfell — Watercolor fawn inside Tyndall light in a deep ink-green forest">
   <!-- End Open Graph & Twitter Card -->
@@ -69,6 +70,7 @@
         <div id="lang-menu" class="lang-menu" popover="auto" aria-label="語言切換">
           <a href="/articles/" hreflang="en" data-set-lang="en">English</a>
           <a href="/articles/ja/" hreflang="ja" data-set-lang="ja">日本語</a>
+          <a href="/articles/ko/" hreflang="ko" data-set-lang="ko">한국어</a>
           <a href="/articles/zh-tw/" hreflang="zh-Hant" data-set-lang="zh-Hant" aria-current="page">繁體中文</a>
         </div>
       </div>
@@ -84,11 +86,21 @@
     <section class="hero">
       <p class="eyebrow">開發日誌</p>
       <h1>Fawnfell 開發日誌與設計筆記</h1>
-      <p class="lead">記錄打造商務英語 RPG《Executive Reborn》時的真實學習科學取捨、水彩美術管線除錯與多語在地化實戰。</p>
+      <p class="lead">記錄打造商務英語 RPG《Executive Reborn》時的真實學習科學取捨、多益詞表架構、水彩美術管線除錯與多語在地化實戰。</p>
     </section>
 
     <section aria-label="開發日誌">
       <div class="grid-cards">
+        <article class="card">
+          <div>
+            <span class="tag">多益 TSL 1.2</span><span class="tag">Anki 比較</span>
+            <h2><a href="/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/">為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki</a></h2>
+          </div>
+          <p>拆解上班族買單字書或用 Anki 總在 3 週內放棄的主因，並實測對比 TSL 1.2（1,250 詞）、58 集離線劇情與零 4 按鈕疲勞 FSRS-6 的核心差異。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/">閱讀日誌 (#03)</a>
+          </div>
+        </article>
         <article class="card">
           <div>
             <span class="tag">FSRS-6</span><span class="tag">防棄坑設計</span>

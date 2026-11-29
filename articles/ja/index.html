@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>開発日記・設計ノート | Fawnfell</title>
-  <meta name="description" content="Fawnfellによる個人開発の設計ノート：反応速度FSRS-6による三日坊主対策や、秋田犬Marshalの立ち絵修正・13種季節窓の制作裏話。">
+  <meta name="description" content="Fawnfellによる個人開発の設計ノート：TOEIC®語彙TSL 1.2とAnki比較、反応速度FSRS-6による三日坊主対策、秋田犬Marshalの制作裏話。">
   <link rel="canonical" href="https://fawnfell.com/articles/ja/">
   <link rel="alternate" hreflang="en" href="https://fawnfell.com/articles/">
   <link rel="alternate" hreflang="ja" href="https://fawnfell.com/articles/ja/">
+  <link rel="alternate" hreflang="ko" href="https://fawnfell.com/articles/ko/">
   <link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/articles/zh-tw/">
   <link rel="alternate" hreflang="x-default" href="https://fawnfell.com/articles/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -22,7 +23,7 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:title" content="開発日記・設計ノート | Fawnfell">
-  <meta property="og:description" content="Fawnfellによる個人開発の設計ノート：反応速度FSRS-6による三日坊主対策や、秋田犬Marshalの立ち絵修正・13種季節窓の制作裏話。">
+  <meta property="og:description" content="Fawnfellによる個人開発の設計ノート：TOEIC®語彙TSL 1.2とAnki比較、反応速度FSRS-6による三日坊主対策、秋田犬Marshalの制作裏話。">
   <meta property="og:url" content="https://fawnfell.com/articles/ja/">
   <meta property="og:image" content="https://fawnfell.com/assets/brand/og-studio.jpg">
   <meta property="og:image:width" content="1200">
@@ -31,7 +32,7 @@
   <meta property="og:image:alt" content="Fawnfell — Watercolor fawn inside Tyndall light in a deep ink-green forest">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="開発日記・設計ノート | Fawnfell">
-  <meta name="twitter:description" content="Fawnfellによる個人開発の設計ノート：反応速度FSRS-6による三日坊主対策や、秋田犬Marshalの立ち絵修正・13種季節窓の制作裏話。">
+  <meta name="twitter:description" content="Fawnfellによる個人開発の設計ノート：TOEIC®語彙TSL 1.2とAnki比較、反応速度FSRS-6による三日坊主対策、秋田犬Marshalの制作裏話。">
   <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-studio.jpg">
   <meta name="twitter:image:alt" content="Fawnfell — Watercolor fawn inside Tyndall light in a deep ink-green forest">
   <!-- End Open Graph & Twitter Card -->
@@ -69,6 +70,7 @@
         <div id="lang-menu" class="lang-menu" popover="auto" aria-label="言語切り替え">
           <a href="/articles/" hreflang="en" data-set-lang="en">English</a>
           <a href="/articles/ja/" hreflang="ja" data-set-lang="ja" aria-current="page">日本語</a>
+          <a href="/articles/ko/" hreflang="ko" data-set-lang="ko">한국어</a>
           <a href="/articles/zh-tw/" hreflang="zh-Hant" data-set-lang="zh-Hant">繁體中文</a>
         </div>
       </div>
@@ -84,11 +86,21 @@
     <section class="hero">
       <p class="eyebrow">開発日記</p>
       <h1>Fawnfell 開発日記・設計ノート</h1>
-      <p class="lead">ビジネス英語アプリ『Executive Reborn』の学習設計、ローカル水彩パイプライン、実機バグ修正のリアルな開発記録です。</p>
+      <p class="lead">ビジネス英語アプリ『Executive Reborn』の学習設計、TOEIC®語彙コーパス選定、ローカル水彩パイプライン、実機バグ修正のリアルな開発記録です。</p>
     </section>
 
     <section aria-label="開発日記">
       <div class="grid-cards">
+        <article class="card">
+          <div>
+            <span class="tag">TOEIC® TSL 1.2</span><span class="tag">Anki 比較</span>
+            <h2><a href="/articles/ja/toeic-vocabulary-tsl-story-vs-anki/">なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 × 職場ストーリー vs. 従来の単語帳・Anki</a></h2>
+          </div>
+          <p>単語帳やAnkiが3週間で止まる理由を分解し、学術語彙TSL 1.2（1,250語）×全58話オフライン職場劇×4ボタン不要FSRS-6の設計差を比較します。</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="/articles/ja/toeic-vocabulary-tsl-story-vs-anki/">記事を読む (#03)</a>
+          </div>
+        </article>
         <article class="card">
           <div>
             <span class="tag">FSRS-6</span><span class="tag">継続設計</span>

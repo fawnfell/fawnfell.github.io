@@ -151,6 +151,8 @@ English
 
 日本語
 
+한국어
+
 繁體中文
 
 Devlog
@@ -299,7 +301,7 @@ Marshal は柴犬ではなく秋田犬なのですか？
 
 13種の季節窓景色と着せ替えは課金しないと見られませんか？
 
-13種のうち12種（四季4種＋祝日8種）と9種の連動衣装は、無料体験版を含むすべてのプランで該当カレンダー日に自動出現します。デラックス版（¥4,000）では時のクローゼットで年中好きな背景と衣装を固定でき、限定の「台風一過の二重虹」とヘッドホン衣装2種・代替アプリアイコン2種が解放されます。
+13種のうち12種（四季4種＋祝日8種）と9種の連動衣装は、無料体験版を含むすべてのプランで該当カレンダー日に自動出現します。デラックス版（¥3,800）では時のクローゼットで年中好きな背景と衣装を固定でき、限定の「台風一過の二重虹」とヘッドホン衣装2種・代替アプリアイコン2種が解放されます。
 
 この秋田犬と一緒に英語を学ぶアプリはどこで試せますか？
 
@@ -335,13 +337,24 @@ English
 
 日本語
 
+한국어
+
 繁體中文
 
 開発日記
 
 Fawnfell 開発日記・設計ノート
 
-ビジネス英語アプリ『Executive Reborn』の学習設計、ローカル水彩パイプライン、実機バグ修正のリアルな開発記録です。
+ビジネス英語アプリ『Executive Reborn』の学習設計、TOEIC®語彙コーパス選定、ローカル水彩パイプライン、実機バグ修正のリアルな開発記録です。
+
+TOEIC® TSL 1.2
+Anki 比較
+
+なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 × 職場ストーリー vs. 従来の単語帳・Anki
+
+単語帳やAnkiが3週間で止まる理由を分解し、学術語彙TSL 1.2（1,250語）×全58話オフライン職場劇×4ボタン不要FSRS-6の設計差を比較します。
+
+記事を読む (#03)
 
 FSRS-6
 継続設計
@@ -360,6 +373,161 @@ FSRS-6
 832pxキャンバスのしっぽ切断修正、犬に有毒なチョコ箱のimg2img除去、13種の季節窓を7MB未満に収めた工夫、さらに公式サイトの「柴犬」誤記を全点検した裏話まで。
 
 記事を読む (#02)
+
+
+--- FILE: articles/ja/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ja/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+
+# なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 語彙リスト × 職場ストーリー vs. 従来の単語帳・Anki
+
+TOEIC®単語が三日坊主で終わる理由：TSL 1.2×物語 vs 単語帳・Anki | Fawnfell
+
+メインコンテンツへ
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+日本語
+▾
+
+日本語
+
+한국어
+
+繁體中文
+
+開発日記 #03 · TOEIC® TSL 1.2 × 継続比較
+
+なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 語彙リスト × 職場ストーリー vs. 従来の単語帳・Anki
+
+2026-11-29 · Fawnfell（インディースタジオ） · 読了目安 5分
+
+TOEIC® 対策の単語帳を買っても1章目で止まり、評判の Anki を入れても2〜3週間で復習の山を見て閉じてしまう——原因は意志の弱さではなく、
+①脈絡のない単発例文、②1枚ごとに「忘れた／簡単」を押す4ボタン疲労、③休んだ瞬間に雪崩れる復習設計
+にあります。Fawnfell のオフライン英語RPG『
+Executive Reborn
+』は、TOEIC® 向け学術語彙リスト 
+TSL 1.2（1,250語）＋ NGSL 1.2（2,809語）
+を、全58話の職場ストーリーと
+4ボタン不要の反応時間 FSRS-6
+に組み込むことで、三日坊主になりやすい社会人でも続く設計を目指しました。
+
+4択手動評価（従来のフラッシュカード・Anki標準）と、回答速度から自動判定する反応時間 FSRS-6（Executive Reborn）の比較。
+
+なぜ従来の TOEIC® 単語帳や Anki は 3 週間で続かなくなるのか？
+
+紙の TOEIC® 単語帳や一般的な単語アプリは、見出し語と1行例文が延々と並ぶ構造です。最初の数日は「スコアを上げたい」という気合で進めても、仕事で疲れた平日の夜に「明日もこれを開きたい」と思わせるフックがありません。
+
+一方で 
+Anki
+ は強力な間隔反復ツールですが、忙しい社会人にとっては3つのハードルが立ちはだかります。①良質な音声付きビジネス語彙デッキを探して整備する初期コスト、②1問ごとに「もう一度／難しい／普通／簡単」の4ボタンを自己申告し続ける判断疲れ、③出張や繁忙期で数日空いた瞬間に未復習カードが数百枚に膨れ上がる心理的プレッシャーです。
+
+TSL 1.2 とは何か？なぜ「単発の暗記」ではなく職場ストーリーに溶かすのか？
+
+語彙選定で頼ったのが、応用言語学者 Dr. Charles Browne・Dr. Brent Culligan・Joseph Phillips らが公開したオープン学術コーパス 
+NGSL 1.2
+（基礎2,809語）と 
+TSL 1.2
+（TOEIC Service List）
+です。制作者公式サイトでは、NGSL が一般英文の約92%をカバーし、そこに TSL を組み合わせることで TOEIC® テキストの約98.5〜99%をカバーすると報告されています（『Executive Reborn』では 1,250 の目標語・1,397 の実務フレーズとして再構成）。
+
+ただし、どれだけ網羅率の高い語彙表でも「表を眺めて覚える」だけでは実戦の会議音声や長文メールで反応できません。そこで本作は第二言語習得の
+ナロー・インプット（Narrow Listening & Reading）
+を採用し、1話につき
+21〜29語のターゲット表現
+をロック。①反応時間 FSRS-6 で予習 → ②同話の取締役会音声（11,250本のオフライン AAC 音声）で耳から聴く → ③同話の社内メール・ワークデスク記事（ハイライト付き）で読み直す、という3連ループに束ねました。
+
+2日に1話（1日約21.6分）の仮想学習者シミュレーションでは、全42話を約84日で完走し、1語あたり平均 
+11.9回の FSRS 復習
+に加えて、同話の音声と記事文脈で 
+4.3回（記事2周時は6.6回）
+自然に再遭遇する計算になります（※アルゴリズム検証用の試算値であり、実ユーザーの臨床データや TOEIC® スコア上昇を保証するものではありません）。
+
+TSL 1.2（1,250語）と NGSL 1.2（2,809語）を収録した語彙ハブ実機画面（日本語UI）。
+
+予習した直後のターゲット語彙がそのまま登場する本編EP01の役員会議スクリプト。
+
+徹底比較：従来の単語帳・アプリ vs. Anki vs. Executive Reborn
+
+TOEIC®・ビジネス英語語彙学習における3アプローチの機能比較
+
+比較項目
+
+従来の単語帳・暗記アプリ
+
+Anki（FSRS設定含む）
+
+Executive Reborn
+
+収録語彙の根拠
+書籍ごとの独自選定が多く、網羅範囲や優先度が見えにくい
+共有デッキの品質にバラつきがあり、音声や訳の整備に手間がかかる
+学術コーパス TSL 1.2（1,250語）＋ NGSL 1.2（2,809語）を 1,397 職場表現へ再構成
+
+復習採点の操作
+赤シートや「覚えた／まだ」の手動仕分けが中心
+毎カード「もう一度／難しい／普通／簡単」の4ボタンを自己申告
+4ボタン廃止。正誤と本人直近200問の反応速度中央値から FSRS-6（保持率90%）が自動判定
+
+文脈・音声・オフライン
+前後関係のない単発例文が多く、ストーリー性がない
+デッキ次第（音声なし・機械音声のみも多く、通勤リスニング設計は別途必要）
+本編42話＋放課後ミステリー16話（計58話）＋ 11,250 本の完全オフライン AAC 音声
+
+TOEIC® 対応領域
+単語単体または全パート浅く広くなりがち
+自作・共有デッキに依存
+Part 3（40話）・Part 4（2話）長会話＋ Part 7 実務文書（42＋150篇）に特化。Part 1・2・5・6 非搭載
+
+料金と解約後の扱い
+買い切り書籍または月額（解約で復習ロックが多い）
+PC/Android無料・iOS有料（$24.99）。初期構築の時間コストが大きい
+本編3話＋番外2話無料。月額¥800／買い切り¥3,000。解約後も既習単語のFSRS復習は永久無料
+
+正直な向き・不向き：どんな人におすすめで、どんな人は問題集を選ぶべきか？
+
+『Executive Reborn』は「全パート網羅の模擬試験アプリ」ではありません。
+Part 1（写真描写）・Part 2（短文応答）・Part 5/6（単独文法穴埋め）はあえて収録していません
+。直前のスコア対策で文法ドリルや本番形式模試を大量に解きたい方は、市販の公式問題集や文法特化アプリを併用・優先するほうが確実です。
+
+逆に、
+「TOEIC® 向けの基礎・ビジネス語彙（TSL 1.2）を固めたいのに、単語帳や Anki が毎回三日坊主で止まる」「通勤中にオフラインで Part 3 の会議会話と Part 7 の社内文書に慣れたい」
+という社会人にとっては、夜の転生ミステリー番外編（秋田犬の相棒 Marshal と追う全16話）や無課金79枚図鑑が、明日もアプリを開く現実的な原動力になります。
+
+「語彙リスト自体はオープンライセンス（CC BY-SA 4.0）で公開し、スクリプト・社内文書・音声・反応時間 FSRS-6 はすべてオフライン完結で設計しました。解約しても一度覚えた単語の復習キューは一生ロックしません。」
+
+— Fawnfell 設計ポリシー · 出典：
+TSL 1.2 / NGSL 1.2 ライセンス公開ページ
+ ＆ 
+Open Spaced Repetition (FSRS)
+
+よくある質問（FAQ）
+
+TOEIC® 対策の単語アプリとして使えますか？
+
+はい。TOEIC® 向け学術語彙 TSL 1.2（1,250語）と NGSL 1.2（2,809語）を基盤にしており、単語帳が三日坊主になりやすい社会人向けに設計されています。実務の Part 3/4 会話と Part 7 長文読解に特化し、Part 1・2・5・6 の単独ドリルは収録していません。
+
+Anki（FSRS）と比べた最大の違いは何ですか？
+
+デッキ構築の手間と「忘れた／難しい／普通／簡単」の4ボタン自己採点をなくした点です。回答の正誤と直近200問の個人反応速度中央値から FSRS-6 が自動判定し、全58話のオフラインストーリーと11,250音声に直結します。
+
+TSL 1.2 の語彙リストはどこで確認できますか？
+
+Dr. Charles Browne・Dr. Brent Culligan らの CC BY-SA 4.0 公開リストに基づき、Fawnfell のライセンスページ（/products/executive-reborn/licenses/）で派生語彙リストと帰属表示を公開しています。
+
+月額プランをやめたら、覚えた単語は復習できなくなりますか？
+
+いいえ。一度学習した単語の FSRS 復習キューは解約後も永久無料で利用でき、¥3,000 のスタンダード買い切りプランも用意しています。
+
+ブラウザで第1〜3話と TSL 語彙を無料試読する
+
+インストール不要で、本編 EP01〜EP03 の会議スクリプト、社内文書リーディング、72語のビジネス表現を今すぐ確認できます。
+
+第1〜3話を無料試読
+
+Executive Reborn 製品ページへ
 
 
 --- FILE: articles/ja/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/ja/why-flashcard-apps-fail-latency-fsrs/index.html) ---
@@ -393,7 +561,7 @@ English
 
 夜10時、残業帰りのソファで単語帳アプリを開き、1枚ごとに「忘れた・難しい・普通・簡単」の4ボタンを100回押し続けて指が止まる——。ビジネス英語をストレスなく続けたい社会人向けにFawnfellが開発したオフライン英語RPG『
 Executive Reborn
-』（英語本編42話＋番外16話・1,397表現・11,250音声）では、三日坊主の最大原因である
+』（全58話・1,397表現・11,250音声）では、三日坊主の最大原因である
 手動4択の自己採点を廃止
 し、直近200問の個人反応速度の中央値と正誤から
 FSRS-6が自動で定着度を判定
@@ -455,7 +623,7 @@ Executive Reborn の仕様
 
 課金・解約後の扱い
 月額解約で学習済み単語の復習までロックされることが多い
-無料体験（本編3話・番外2話）や月額¥800解約後も既習単語のFSRS復習は永久無料。買い切り¥3,000あり
+無料体験（本編3話・番外2話）や月額¥780解約後も既習単語のFSRS復習は永久無料。買い切り¥2,800あり
 
 よくある質問（FSRS-6・料金・オフライン対応）
 
@@ -469,7 +637,7 @@ Executive Reborn の仕様
 
 料金プランと、解約後の単語復習はどうなりますか？
 
-本編第3話・番外編第2話まで無料です。本編42話＋番外16話（1,397表現）は月額¥800、スタンダード買い切り¥3,000、衣装と窓景色を固定できるデラックス版¥4,000から選べ、月額解約後も一度学習した単語のFSRS復習は永久無料で続けられます。
+本編第3話・番外編第2話まで無料です。全58話（1,397表現）は月額¥780、スタンダード買い切り¥2,800、衣装と窓景色を固定できるデラックス版¥3,800から選べ、月額解約後も一度学習した単語のFSRS復習は永久無料で続けられます。
 
 ブラウザで第1〜3話を無料試読する
 
@@ -478,6 +646,202 @@ Executive Reborn の仕様
 第1〜3話を無料試読
 
 Executive Reborn 製品ページを見る
+
+
+--- FILE: articles/ko/index.html (https://fawnfell.com/articles/ko/index.html) ---
+
+# Fawnfell 개발 일지 · 설계 노트
+
+개발 일지 · 학습 설계 노트 | Fawnfell
+
+본문으로 건너뛰기
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+한국어
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+개발 일지
+
+Fawnfell 개발 일지 · 설계 노트
+
+오프라인 비즈니스 영어 RPG 『Executive Reborn』을 만들며 고민한 토익 어휘 코퍼스 선정, 작심삼일 방지 학습 설계와 엔지니어링 기록입니다.
+
+토익 TSL 1.2
+Anki 비교
+
+토익(TOEIC®) 영단어가 늘 작심삼일로 끝나는 이유: TSL 1.2 × 오피스 스토리 vs. 단어장·Anki
+
+직장인이 단어장과 Anki를 3주 안에 포기하는 3가지 원인과, TSL 1.2(1,250어)·58화 오프라인 스토리·4버튼 없는 반응 속도 FSRS-6의 차이를 비교합니다.
+
+글 읽기 (#03)
+
+
+--- FILE: articles/ko/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ko/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+
+# 토익(TOEIC®) 영단어가 늘 작심삼일로 끝나는 이유: TSL 1.2 × 오피스 스토리 vs. 기존 단어장·Anki
+
+토익(TOEIC®) 영단어가 작심삼일로 끝나는 이유: TSL 1.2×스토리 vs 단어장·Anki | Fawnfell
+
+본문으로 건너뛰기
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+한국어
+▾
+
+日本語
+
+한국어
+
+繁體中文
+
+개발 일지 #03 · 토익(TOEIC®) TSL 1.2 × Anki 비교
+
+토익(TOEIC®) 영단어가 늘 작심삼일로 끝나는 이유: TSL 1.2 × 오피스 스토리 vs. 기존 단어장·Anki
+
+2026-11-29 · Fawnfell (독립 스튜디오) · 읽는 시간 약 5분
+
+토익(TOEIC®) 영단어 책을 사도 3일 만에 덮고, 좋다는 Anki를 깔아도 2~3주 뒤 밀린 복습 카드 수백 장을 보고 포기하는 이유는 의지 부족이 아닙니다. 
+① 맥락 없는 단발성 예문, ② 매 카드마다 '다시/어려움/보통/쉬움' 4버튼을 누르는 피로, ③ 바쁜 날 쉬면 쌓이는 복습 눈사태
+ 때문입니다. Fawnfell의 오프라인 비즈니스 영어 RPG 『
+Executive Reborn
+』은 토익 특화 학술 어휘표 
+TSL 1.2(1,250어) + NGSL 1.2(2,809어)
+를 58화 오피스 스토리와 
+4버튼 없는 반응 속도 FSRS-6
+에 결합해, 바쁜 직장인이 지치지 않고 끝까지 이어 갈 수 있게 설계했습니다.
+
+기존 4버튼 수동 채점(일반 플래시카드·Anki)과 응답 속도로 자동 판정하는 반응 속도 FSRS-6(Executive Reborn) 비교.
+
+왜 기존 토익 영단어장과 Anki는 3주를 넘기기 어려울까요?
+
+시중의 토익 영단어 책이나 일반 암기 앱은 표제어와 서로 관련 없는 한 줄 예문이 끝없이 나열됩니다. 초반 며칠은 목표 의식으로 버티지만, 야근 후 밤 10시에 내일 또 앱을 열고 싶게 만드는 감정적 동기가 전혀 없습니다.
+
+반면 
+Anki
+는 훌륭한 간격 반복 도구지만 직장인에게는 세 가지 벽이 큽니다. ① 음성과 실무 예문이 잘 정리된 토익·비즈니스 덱을 찾고 세팅하는 초기 수고, ② 한 문제마다 4개 자가 평가 버튼을 수십~수백 번 눌러야 하는 결정 피로, ③ 출장이나 야근으로 며칠만 쉬어도 복습 대기열이 눈덩이처럼 불어나는 심리적 압박입니다.
+
+TSL 1.2란 무엇이며, 왜 단순 암기 대신 오피스 스토리에 녹였을까요?
+
+어휘 선정의 토대는 응용언어학자 Dr. Charles Browne, Dr. Brent Culligan, Joseph Phillips가 공개한 오픈 학술 코퍼스 
+NGSL 1.2
+(기초 2,809어)와 
+TSL 1.2
+(TOEIC Service List)
+입니다. 저자 공식 사이트에 따르면 NGSL이 일반 영어 텍스트의 약 92%를, TSL과 결합할 경우 TOEIC® 지문의 약 98.5~99%를 커버하는 것으로 보고됩니다(『Executive Reborn』에서는 1,250개 핵심 목표어와 1,397개 실무 표현으로 재구성).
+
+하지만 아무리 커버리지가 높은 어휘표라도 리스트만 눈으로 외우면 실제 회의 청해나 장문 이메일에서 바로 들리지 않습니다. 그래서 제2언어 습득 이론의 
+내로 인풋(Narrow Listening & Reading)
+을 적용해 한 화당 
+21~29개 목표 표현
+을 고정했습니다. ① 반응 속도 FSRS-6 예습 → ② 같은 화의 이사회 회의 음성(11,250개 오프라인 AAC 음성) 청취 → ③ 같은 화의 사내 이메일·워크 데스크 문서(핵심어 하이라이트) 독해로 이어지는 동일 회차 3단 루프입니다.
+
+2일 1화(하루 약 21.6분) 권장 속도의 가상 학습자 시뮬레이션에서는 42화 완주에 약 84일이 걸리며, 단어 1개당 평균 
+11.9회의 FSRS 능동 복습
+과 별도로 같은 화의 음성·문서 문맥 속에서 
+4.3회(기사 2회독 시 6.6회)
+ 자연스럽게 재조우합니다(※ 알고리즘 검증용 시뮬레이션 수치이며, 실제 임상 데이터나 토익 점수 상승을 보장하지 않습니다).
+
+TSL 1.2(1,250어)와 NGSL 1.2(2,809어) 구성을 한눈에 볼 수 있는 어휘 허브 화면.
+
+방금 예습한 목표 어휘가 실제 회의 대화에 그대로 등장하는 본편 EP01 화면.
+
+정량 비교: 기존 영단어장·앱 vs. Anki vs. Executive Reborn
+
+토익(TOEIC®) 및 비즈니스 영어 어휘 학습 방식 3종 비교
+
+비교 항목
+
+기존 영단어 책·암기 앱
+
+Anki (FSRS 설정 포함)
+
+Executive Reborn
+
+어휘 선정 근거
+출판사·앱별 자체 편집이 많아 범위와 우선순위 파악이 어려움
+공유 덱 품질 편차가 크고 음성·예문 정리 비용이 큼
+학술 코퍼스 TSL 1.2(1,250어) + NGSL 1.2(2,809어) 기반 1,397개 실무 표현
+
+복습 채점 방식
+가림판 암기 또는 '알아요/몰라요' 수동 클릭 반복
+매 카드 '다시/어려움/보통/쉬움' 4버튼 수동 자가 평가
+4버튼 제거. 정오답 + 최근 200문항 개인 반응 속도 중앙값으로 FSRS-6(보존율 90%) 자동 판정
+
+문맥·음성·오프라인
+앞뒤 연결 없는 단발 예문 위주, 서사 동기 부족
+덱에 따라 음성 부재·TTS 위주, 출퇴근 오디오 루프 별도 구성 필요
+본편 42화 + 퇴근 후 미스터리 16화(총 58화) + 11,250개 완전 오프라인 AAC 음성
+
+토익(TOEIC®) 범위
+단어 단독 암기 또는 전 파트 얕은 구성
+사용자가 넣은 덱에 의존
+Part 3(40화)·Part 4(2화) 장문 청해 + Part 7 실무 장문(42+150편) 집중. Part 1·2·5·6 제외
+
+비용 및 해지 후 잠금
+종이책 구매 또는 월 구독(해지 시 복습 잠금 빈번)
+PC/Android 무료·iOS 유료($24.99) + 초기 덱 세팅 시간
+본편 3화·번외 2화 무료. 월 ₩7,700 / 일시불 ₩29,000. 해지 후에도 기학습 단어 FSRS 복습 영구 무료
+
+솔직한 추천 기준: 누구에게 맞고, 누구는 문제집을 고르는 게 나을까?
+
+『Executive Reborn』은 토익 전 파트를 다루는 모의고사 앱이 아닙니다. 
+Part 1(사진 묘사), Part 2(단문 응답), Part 5/6(단독 문법 빈칸)은 의도적으로 제외
+했습니다. 시험 직전에 문법 드릴이나 실전 기출 문제를 빠르게 풀어야 한다면 전용 문제집이나 문법 앱을 병행·우선하는 편이 맞습니다.
+
+반대로 
+‘토익·실무 핵심 어휘(TSL 1.2)를 쌓고 싶은데 단어장이나 Anki는 늘 3주 안에 포기한다’, ‘출퇴근길에 데이터 없이 Part 3 회의 청해와 Part 7 사내 문서 독해 감각을 키우고 싶다’
+는 직장인이라면, 3화마다 열리는 퇴근 후 미스터리 16화(아키타견 파트너 Marshal 동행)와 과금 가챠 없는 79종 학습 도감이 내일도 앱을 열게 만드는 현실적인 원동력이 됩니다.
+
+“어휘 목록 자체는 오픈 라이선스(CC BY-SA 4.0)로 투명하게 공개하고, 58화 스크립트·150편 사내 문서·11,250개 음성·반응 속도 FSRS-6는 모두 완전 오프라인으로 담았습니다. 구독을 멈춰도 이미 배운 단어의 복습 대기열은 평생 잠그지 않습니다.”
+
+— Fawnfell 설계 원칙 · 출처: 
+TSL 1.2 / NGSL 1.2 라이선스 공개 페이지
+ & 
+Open Spaced Repetition (FSRS)
+
+자주 묻는 질문 (FAQ)
+
+토익(TOEIC®) 영단어 앱으로 쓸 수 있나요?
+
+네. 토익 특화 학술 어휘표 TSL 1.2(1,250어)와 NGSL 1.2(2,809어)를 기반으로 구성해 작심삼일로 포기하기 쉬운 직장인에게 특히 적합합니다. Part 3·4 장문 청해와 Part 7 비즈니스 독해에 집중하며 Part 1·2·5·6 단독 문법 드릴은 제외했습니다.
+
+Anki와 비교했을 때 가장 큰 차이는 무엇인가요?
+
+직접 덱을 만들 필요도, 매 카드마다 4개 자가 평가 버튼을 누를 필요도 없다는 점입니다. 정오답과 최근 200문항 개인 반응 속도 중앙값으로 FSRS-6가 자동 판정하며, 58화 오프라인 스토리와 11,250개 음성이 바로 이어집니다.
+
+TSL 1.2 어휘 출처와 목록을 직접 볼 수 있나요?
+
+네. Dr. Charles Browne·Dr. Brent Culligan 등의 CC BY-SA 4.0 공개 어휘표를 기반으로 하며, /products/executive-reborn/licenses/ 페이지에서 파생 어휘 목록과 저작권 표기를 모두 확인할 수 있습니다.
+
+월간 구독을 해지하면 지금까지 외운 단어 복습도 막히나요?
+
+아니요. 한 번 학습한 단어의 FSRS 복습 대기열은 구독 해지 후에도 영구 무료로 유지되며, ₩29,000 스탠다드 일시불 옵션도 선택할 수 있습니다.
+
+브라우저에서 본편 1–3화와 TSL 어휘 무료 미리보기
+
+앱 설치 없이 본편 EP01–EP03 이사회 리스닝 스크립트, 사내 문서 리딩 13편, 핵심 비즈니스 어휘 72개를 바로 살펴볼 수 있습니다.
+
+1–3화 무료 미리보기
+
+Executive Reborn 제품 페이지
 
 
 --- FILE: articles/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/why-flashcard-apps-fail-latency-fsrs/index.html) ---
@@ -511,7 +875,7 @@ Why Flashcard Apps Fail in 3 Weeks: Replacing 4 Manual Rating Buttons with React
 
 It is 10 p.m. after a long commute, and tapping Again / Hard / Good / Easy a hundred times in a row burns out your willpower faster than the vocabulary itself. In 
 Executive Reborn
-—Fawnfell's offline business English RPG (42 business English lessons, 16 mystery chapters, 1,397 workplace phrases, 11,250 AAC voice clips)—we deleted all four manual grading buttons and drive 
+—Fawnfell's offline business English RPG (58 episodes, 1,397 workplace phrases, 11,250 AAC voice clips)—we deleted all four manual grading buttons and drive 
 FSRS-6
  automatically from accuracy and each learner's 
 rolling 200-item median response latency
@@ -719,7 +1083,7 @@ Marshal 的犬種確定是秋田犬嗎？
 
 免費試讀《Executive Reborn》第 1–3 集
 
-為了這隻穿西裝的秋田犬 Marshal，我們做好了 42 集商務英語課與 16 話轉生故事、1,397 條商務片語與無自評按鈕的 FSRS-6 引擎——歡迎先在網頁免費試讀前 3 集。
+為了這隻穿西裝的秋田犬 Marshal，我們做好了 58 集劇情、1,397 條商務片語與無自評按鈕的 FSRS-6 引擎——歡迎先在網頁免費試讀前 3 集。
 
 免費試讀 (第 1–3 集)
 
@@ -747,13 +1111,24 @@ English
 
 日本語
 
+한국어
+
 繁體中文
 
 開發日誌
 
 Fawnfell 開發日誌與設計筆記
 
-記錄打造商務英語 RPG《Executive Reborn》時的真實學習科學取捨、水彩美術管線除錯與多語在地化實戰。
+記錄打造商務英語 RPG《Executive Reborn》時的真實學習科學取捨、多益詞表架構、水彩美術管線除錯與多語在地化實戰。
+
+多益 TSL 1.2
+Anki 比較
+
+為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki
+
+拆解上班族買單字書或用 Anki 總在 3 週內放棄的主因，並實測對比 TSL 1.2（1,250 詞）、58 集離線劇情與零 4 按鈕疲勞 FSRS-6 的核心差異。
+
+閱讀日誌 (#03)
 
 FSRS-6
 防棄坑設計
@@ -772,6 +1147,161 @@ FSRS-6
 832px 原圖切尾與 --wide 補白、為犬隻安全連夜圖生圖刪掉玫瑰旁巧克力盒、7 MB 塞進 13 套窗景與十年農曆中秋表，外加官網誤寫成柴犬的烏龍修正。
 
 閱讀日誌 (#02)
+
+
+--- FILE: articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+
+# 為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki
+
+為什麼多益（TOEIC®）單字總是背不下去？TSL 1.2×職場劇情 vs 單字書與 Anki | Fawnfell
+
+跳至主要內容
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+繁體中文
+▾
+
+日本語
+
+한국어
+
+繁體中文
+
+開發日誌 #03 · 多益(TOEIC®) TSL 1.2 × Anki 比較
+
+為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki
+
+2026-11-29 · Fawnfell（獨立工作室） · 閱讀時間約 5 分鐘
+
+多益（TOEIC®）單字書買了總停在 A 開頭、裝了公認最強的 Anki 卻在第 3 週被破百張待複習卡片壓垮——這通常不是毅力不夠，而是結構性消耗：
+① 彼此無關的孤立例句、② 每張卡都得點「忘記／困難／良好／簡單」4 顆按鈕的決策疲勞、③ 忙幾天沒打開就雪崩的複習債
+。Fawnfell 打造的純離線商務英語 RPG《
+Executive Reborn
+》，以多益專項學術詞表 
+TSL 1.2（1,250 詞）＋ NGSL 1.2（2,809 詞）
+為核心，把單字直接嵌進 58 集職場與懸疑劇情，並搭配
+免 4 按鈕的反應時間 FSRS-6 排程
+，專為容易三分鐘熱度的上班族設計。
+
+傳統 4 按鈕手動評分（常見字卡 App 與 Anki）vs. 依作答速度自動排程的反應時間 FSRS-6（Executive Reborn）。
+
+為什麼傳統多益單字書與 Anki 總在第 2–3 週棄坑？
+
+紙本多益單字書與多數背單字 App，本質上是一長串互不相關的單字表配上一句孤立例句。前幾天還能靠「想考高分」的衝勁硬背，但加班回家晚上十點，大腦找不到任何明天想再打開它的理由。
+
+至於 
+Anki
+，雖然間隔重複演算法極強，對忙碌的上班族卻有三道隱形門檻：① 找高品質、帶自然發音與職場例句的牌組本身就很耗時；② 每看一張卡都得自問「這題算困難還是良好」，連按 100 次 4 顆自評按鈕極容易疲勞；③ 一週沒空開 App，待複習卡片立刻飆到數百張，光看數字就想直接放棄。
+
+什麼是 TSL 1.2？為什麼要嵌進職場劇情，而不是只背單字表？
+
+我們在詞表設計上採用應用語言學者 Dr. Charles Browne、Dr. Brent Culligan 與 Joseph Phillips 公開的學術語料庫 
+NGSL 1.2
+（基礎 2,809 詞）與 
+TSL 1.2
+（TOEIC Service List）
+。根據作者官網報告，NGSL 涵蓋一般英文文本約 92%，搭配 TSL 後對 TOEIC® 文本的涵蓋率約達 98.5%–99%（《Executive Reborn》將其系統重組為 1,250 個核心目標詞與 1,397 條實務商務片語）。
+
+但再精準的詞表，如果只停留在「看字面背中文」，遇到真實會議語速或長篇英文 Email 還是聽不懂。因此本作導入第二語言習得理論的
+窄化輸入（Narrow Listening & Reading）
+：每一集鎖定 
+21–29 個目標詞彙
+，先用反應時間 FSRS-6 預習詞義，幾分鐘後立刻在同一集的董事會音訊（11,250 條純離線 AAC 語音）裡聽到它們，最後再於同集的職場閱讀與工作檯信件中透過高亮再次複習。
+
+在「兩天一集、每日約 21.6 分鐘」的虛擬學習者模擬中，42 集約 84 天完成，單字除了平均 
+11.9 次 FSRS 主動複習
+外，還會在同一集的音訊與文章語境中自然重逢 
+4.3 次（文章讀兩遍達 6.6 次）
+（※此為演算法模型模擬數據，非真人臨床實驗，亦不保證多益測驗分數提升）。
+
+內建 TSL 1.2（1,250 詞）與 NGSL 1.2（2,809 詞）學習進度的單字中心實機畫面。
+
+剛預習過的 TSL 目標詞彙直接出現在董事會對話中的主線第 1 集畫面。
+
+三方實戰對比：傳統多益單字書 / App vs. Anki vs. Executive Reborn
+
+多益（TOEIC®）與商務英語單字學習三種方案核心比較
+
+比較面向
+
+傳統多益單字書 / App
+
+Anki（含 FSRS 插件）
+
+Executive Reborn
+
+詞彙來源與結構
+各家編輯標準不一，容易出現冷門字或缺乏優先序
+依賴網友共享牌組，品質參差且整理音檔耗時
+基於學術語料庫 TSL 1.2（1,250 詞）＋ NGSL 1.2（2,809 詞），重組為 1,397 條職場片語
+
+複習評分操作
+手動翻卡或點「認識／不認識」，缺少個人化速度指標
+每張卡需手動點選「忘記／困難／良好／簡單」4 顆按鈕
+砍掉 4 顆自評鈕，依答對與近 200 題個人反應時間中位數由 FSRS-6（保留率 90%）自動排程
+
+語境、語音與離線
+多為前後無關的孤立短句，缺乏追進度動力
+視牌組而定，常缺自然多角色對話與通勤連續播放
+42 集商戰主線＋16 話下班後懸疑番外（共 58 集）＋ 11,250 條純離線 AAC 語音
+
+多益（TOEIC®）範圍
+偏單字表或全題型淺嘗輒止
+完全取決於自建牌組
+聚焦 Part 3（40 集）、Part 4（2 集）長對話與 Part 7 商務長文（42＋150 篇）；不含 Part 1、2、5/6
+
+費用與退訂風險
+買書或月訂閱（退訂常直接鎖住複習清單）
+桌面／Android 免費、iOS 付費（$24.99），前期設定時間成本高
+前 3 集正篇＋前 2 集番外免費；月訂 NT$150／買斷 NT$590；退訂後已學單字複習佇列永久免費
+
+老實說：誰適合用 Executive Reborn？誰應該直接買題本？
+
+《Executive Reborn》不是全題型多益模擬題庫。我們刻意
+不收錄 Part 1 看圖、Part 2 短問答與 Part 5/6 獨立文法題
+。如果你的考試就在三週後、急需大量刷文法選擇題與計時模考，直接搭配官方或市售題本會更有效率。
+
+但如果你屬於
+「想紮實補起多益與職場核心單字（TSL 1.2），卻每次背單字書或用 Anki 都三分鐘熱度放棄」
+，或者想在通勤時純離線練好 Part 3 會議聽力與 Part 7 商務閱讀，那麼每學 3 集解鎖的下班後轉生懸疑番外（由秋田犬夥伴 Marshal 陪伴）與零抽卡 79 張圖鑑，會給你一個真正想每天打開的理由。
+
+「詞表本身依循 CC BY-SA 4.0 開源公開，劇本、150 篇職場文件、11,250 條語音與反應時間 FSRS-6 全數純離線打包。即使未來不續訂，你背過的每個單字也永遠留在免費複習佇列裡。」
+
+— Fawnfell 設計原則 · 來源：
+TSL 1.2 / NGSL 1.2 詞表授權頁
+ ＆ 
+Open Spaced Repetition (FSRS)
+
+常見問題（FAQ）
+
+適合準備多益（TOEIC®）單字嗎？
+
+適合。詞彙以多益專項學術詞表 TSL 1.2（1,250 詞）與 NGSL 1.2（2,809 詞）為核心，特別適合背單字容易棄坑的上班族。題型聚焦 Part 3/4 聽力與 Part 7 商務長文，不包含 Part 1、2 與 Part 5/6 獨立文法題。
+
+和傳統背單字 App / Anki 最大的差異是什麼？
+
+省去自己整理牌組與每卡點 4 顆自評按鈕的疲勞。系統依作答對錯與近 200 題個人反應速度中位數自動驅動 FSRS-6，並搭配 58 集純離線職場劇情與退訂後依然永久免費的複習佇列。
+
+TSL 1.2 詞表的來源與授權可以查證嗎？
+
+可以。詞表依據 Dr. Charles Browne 與 Dr. Brent Culligan 公開的 CC BY-SA 4.0 語料庫整理，並在 /products/executive-reborn/licenses/ 頁面提供完整授權說明與詞表下載。
+
+如果只試用免費版或月費到期，背過的單字會被鎖住嗎？
+
+不會。前 3 集正篇與前 2 集番外免費體驗，所有已學習過的單字其 FSRS 複習佇列皆永久免費開放，另提供 NT$590 標準永久買斷方案。
+
+免安裝線上免費試讀第 1–3 集與 TSL 詞彙
+
+直接在瀏覽器閱讀主線 EP01–EP03 董事會逐字稿、13 篇職場閱讀文件與 72 條商務核心片語。
+
+免費試讀第 1–3 集
+
+查看 Executive Reborn 詳情
 
 
 --- FILE: articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/index.html) ---
@@ -805,7 +1335,7 @@ English
 
 晚上十點下班癱在沙發上打開單字 App，每背一張卡都要手動點選「忘記 / 困難 / 良好 / 簡單」，連按一百次直接讓人崩潰關掉——。為了讓不想硬啃教材的職場人真正持續下去，Fawnfell 在純離線商務英語 RPG《
 Executive Reborn
-》（42 集商務課＋16 話懸疑故事、1,397 條核心片語、11,250 條 AAC 語音）中徹底移除手動 4 顆自評按鈕，改以
+》（共 58 集、1,397 條核心片語、11,250 條 AAC 語音）中徹底移除手動 4 顆自評按鈕，改以
 作答對錯搭配近 200 題個人反應中位數
 自動驅動 
 FSRS-6 演算法
@@ -877,7 +1407,7 @@ App 沒有斷簽歸零懲罰，也不會用倒數警告催促你；我們在模�
 
 有哪些方案？退訂後單字會不見嗎？
 
-前 3 集正篇與前 2 集番外免費試玩。付費提供月度訂閱 NT$150/月、標準永久買斷 NT$590 與豪華典藏版 NT$790，就算退訂月費，已學單字的 FSRS 複習依然永久免費。
+前 3 集正篇與前 2 集番外免費試玩。付費提供月度訂閱 NT$160/月、標準永久買斷 NT$590 與豪華典藏版 NT$790，就算退訂月費，已學單字的 FSRS 複習依然永久免費。
 
 免安裝立即試讀第 1–3 集
 
@@ -1059,7 +1589,7 @@ GitHub 보기
 
 # Executive Reborn — Learn Real Workplace English Through Story
 
-Executive Reborn — Business English RPG & FSRS App | Fawnfell
+Executive Reborn — TOEIC® & Business English RPG | Fawnfell
 
 Skip to content
 
@@ -1080,13 +1610,13 @@ English
 
 繁體中文
 
-iOS · Offline Business English RPG + FSRS
+iOS · Offline Business English RPG · TOEIC® TSL Vocab + FSRS
 
 Executive Reborn — Learn Real Workplace English Through Story
 
 After a third rejection email and a late-night crash, you wake up in an unfamiliar room as a high-rise company director. 
 Executive Reborn
- pairs daytime boardroom English survival with an after-hours mystery—58 interactive episodes, 1,397 workplace phrases, FSRS-6 spaced repetition, and 11,250 offline AAC voice clips.
+ pairs daytime boardroom English survival with an after-hours mystery—58 interactive episodes, 1,397 TSL 1.2 (TOEIC®) & workplace phrases, FSRS-6 spaced repetition, and 11,250 offline AAC voice clips.
 
 Read Free Episodes 1–3
 
@@ -1430,6 +1960,8 @@ NT$790
 
 Standard Lifetime + Time Wardrobe (pin all 11 outfits & 13 window scenes year-round) + exclusive Typhoon Double Rainbow & 2 headphone styles + 2 alternate app icons (upgradeable from Standard)
 
+Note: Reference local-currency prices follow App Store regional price tiers and may vary with exchange-rate fluctuations or local taxes; please check the live price shown in the app at checkout.
+
 Deluxe Perks vs. Automatic Seasonal & Holiday Events (13 Scenes, 11 Outfits)
 
 Included for every learner (Free, Monthly, and Standard):
@@ -1639,6 +2171,18 @@ How does Executive Reborn prevent learner burnout and dropout?
 
 It removes five major drop-off causes: automatic reaction-time FSRS-6 eliminates self-rating fatigue, missed days carry zero streak-reset penalties, a 21.6 min/day workplace story loop pairs with commute audio, every 3 lessons unlock an after-hours visual novel chapter, and learned words stay permanently free to review.
 
+Can I use Executive Reborn as a TOEIC® vocabulary app—and how is it different from Anki or traditional flashcard apps?
+
+Yes. Its vocabulary is built on the academic 
+TSL 1.2
+ (1,250 TOEIC-focused target words) and NGSL 1.2 (2,809 core words), designed specifically for busy professionals who usually burn out on cram decks. Unlike traditional flashcard apps or Anki, it combines 
+zero 4-button self-rating fatigue
+ (automatic reaction-time FSRS-6), 
+58 offline workplace story episodes with commute audio
+, and a 
+permanently free review queue
+ for every learned word. Practice focuses on Part 3 (40 multi-speaker dialogues), Part 4 (2 talks), and Part 7 business reading (42 core passages + 150 workplace memos across 8 genres), intentionally excluding Part 1 photo descriptions, Part 2 short Q&A, and Part 5/6 isolated grammar drills.
+
 Why is it called Executive Reborn? (Story premise)
 
 After his third rejection email and a late-night crash, Alex wakes up in an unfamiliar room and finds himself stepping into the life of a high-rise company director. From Alex's perspective, it feels like being reborn into an executive's body: by day he crams business English so he won't get exposed in boardroom meetings, and after 7:00 p.m. he investigates odd clues about the life he woke up into.
@@ -1649,7 +2193,7 @@ Executive Reborn is an offline-first business English RPG and FSRS flashcard app
 
 How much does Executive Reborn cost and is there a lifetime option?
 
-The first 3 main episodes and first 2 side stories are free. You can unlock all 42 business lessons &amp; 16 mystery stories via a $4.99/month subscription, a $17.99 Standard Lifetime buyout, or a $24.99 Deluxe Edition with Time Wardrobe unlocks and alternate app icons.
+The first 3 main episodes and first 2 side stories are free. You can unlock all 42 business lessons & 16 mystery stories via a $4.99/month subscription, a $17.99 Standard Lifetime buyout, or a $24.99 Deluxe Edition with Time Wardrobe unlocks and alternate app icons.
 
 What happens to learned vocabulary if a monthly subscription expires?
 
@@ -1667,10 +2211,6 @@ How many times does a learner encounter each word across the 42 episodes? (Simul
 
 In a virtual-learner simulation at the recommended 1 episode per 2 days pace (not a human clinical trial), completing 42 episodes takes 84 days (~21.6 min/day for vocabulary and reading), with an average of 11.9 active FSRS flashcard reviews per word plus 4.3 separate contextual pickups inside the episode audio and linked workplace articles (6.6 if articles are read twice)—combining spaced-repetition recall with same-lesson Narrow Listening & Reading.
 
-Which TOEIC® parts does Executive Reborn train—and what does it exclude?
-
-It specifically targets extended workplace listening (40 Part 3 multi-speaker dialogues + 2 Part 4 talks) and Part 7 business reading (42 core passages + 150 workplace memos/reports across 8 genres). It intentionally excludes Part 1 photo descriptions, Part 2 short Q&A, and Part 5/6 isolated grammar drills.
-
 What does the Deluxe Edition add—and do regular users still get seasonal and holiday scenes?
 
 Yes. All tiers (including Free Preview, Monthly Pro, and Standard Lifetime) automatically display 12 of the 13 window scenes and 9 matching Marshal outfits whenever your device calendar reaches those dates (4 seasons plus Valentine's Day, Rainy Hydrangea, Tanabata, Mid-Autumn, Halloween, Christmas, New Year's Eve, and New Year). Deluxe Edition adds the Time Wardrobe to pin any scene or outfit year-round, plus calendar-exclusive perks: Typhoon Double Rainbow window scene, 2 headphone styles (Over-ear & Neckband), and 2 alternate app icons.
@@ -1680,7 +2220,7 @@ Yes. All tiers (including Free Preview, Monthly Pro, and Standard Lifetime) auto
 
 # Executive Reborn — ドラマ×FSRSで続くビジネス英語
 
-Executive Reborn — ビジネス英語RPG＋FSRS復習アプリ | Fawnfell
+Executive Reborn — TOEIC®単語・ビジネス英語RPG＋FSRS | Fawnfell
 
 本文へ移動
 
@@ -1701,13 +2241,13 @@ English
 
 繁體中文
 
-iOS · オフライン完結型ビジネス英語アプリ
+iOS · オフライン完結 · TOEIC®語彙(TSL) × ビジネス英語
 
 Executive Reborn — ドラマ×FSRSで続くビジネス英語
 
 就活全滅の夜、車に跳ねられて目を覚ますと、見知らぬ会社の役員になっていた——。
 Executive Reborn
-は、突然放り込まれた役員会議を一夜漬けの英語で切り抜けながら真相を追う、オフライン対応のビジネス英語RPG＋FSRS単語帳アプリです（本編42話＋番外編16話、1,397表現、11,250音声）。
+は、突然放り込まれた役員会議を一夜漬けの英語で切り抜けながら真相を追う、オフライン対応のビジネス英語RPG＋FSRS単語帳アプリです（TOEIC® 向け TSL 1.2 基盤の1,397表現、本編42話＋番外編16話、11,250音声）。
 
 第1〜3話を無料試読
 
@@ -2026,6 +2566,8 @@ $24.99
 
 スタンダード内容 ＋ 時のクローゼット（11衣装・13窓景色をいつでも固定）＋ 限定「台風一過の二重虹」＆ヘッドホン衣装2種 ＋ 代替アイコン（差額アップグレード可）
 
+※ 表示価格は App Store の基準レートに基づく参考価格です。為替レートの変動や各国の税制により変更される場合がありますので、購入時はアプリ内課金画面に表示される最新価格をご確認ください。
+
 デラックス版特典と、通常プランでも楽しめる季節・祝日イベント一覧
 
 全ユーザー共通（無料体験・月額・スタンダード含む）：
@@ -2227,6 +2769,14 @@ Executive Reborn の挫折防止設計
 
 ①自己評価不要の反応時間FSRS-6、②休んでも罰則なしの柔軟なスケジュール、③1日約21.6分の実務ループ＋通勤音声、④3話ごとに進む放課後ミステリー、⑤無課金79枚図鑑＋単語別忘却曲線・学習レコード帳、⑥解約後も既習単語がロックされない安心設計で継続を支えます。
 
+TOEIC® 対策の単語アプリとして使えますか？従来の単語帳や Anki と何が違いますか？
+
+はい。TOEIC® 向け学術語彙リスト 
+TSL 1.2
+（1,250語）と基礎語彙 NGSL 1.2（2,809語）をベースに収録しており、特に単語帳が三日坊主になりやすい社会人向けに設計されています。従来の単語アプリや Anki との違いは、
+①「忘れた／簡単」の4ボタン自己採点を廃した反応時間 FSRS-6、②全58話の完全オフライン職場ストーリー＆通勤音声、③解約後も既習単語がロックされない永久無料の復習キュー
+の3点です。出題形式は Part 3（40話）・Part 4（2話）と Part 7 長文（本編42話＋ワークデスク150記事・8ジャンル）に特化しており、Part 1・2・5・6 の単独文法ドリルは収録していません。
+
 なぜタイトルが『Executive Reborn』なのですか？（ストーリー設定）
 
 就職全滅の夜、野良犬に半分のおにぎりを差し出した直後に車に跳ねられ、目を覚ますと見知らぬ会社の「ディレクター Alex」になっていた——まるで役員の人生に「Reborn（転生・再誕）」したような導入から物語が始まります。昼は一夜漬けのビジネス英語で役員会議を切り抜け、夜7時以降は身の回りの奇妙な一致を手がかりに、自分が目覚めた人生の正体を追っていきます。
@@ -2250,10 +2800,6 @@ FSRS-6 の復習評価は自己申告ボタンですか？
 推奨ペースで42話を終えると単語に何回出会えますか？（仮想学習者シミュレーション）
 
 2日に1話の推奨ペースを用いた仮想学習者シミュレーションでは、全42話の完了に約84日、1日の単語＋読解時間は約21.6分です。1語あたり平均約11.9回の FSRS 単語復習に加え、同一エピソード内の会議音声・関連記事で文脈から自然に4.3回（記事2周時は6.6回）拾い上げる「同課・横断インプット（Narrow Listening & Reading）」の二本立てで定着を図ります（実測データではなくシミュレーション結果です）。
-
-TOEIC® のどのパートに対応していますか？（含まれる学習・含まれない学習）
-
-リスニングは会話長文の Part 3（40話）＋アナウンスの Part 4（2話）、リーディングは実務長文の Part 7（本編42話＋ワークデスク150記事・8ジャンル）に特化しています。Part 1・Part 2 や Part 5/6 の単独文法ドリルは収録せず、実務の会議会話と社内文書読解に集中する構成です。
 
 デラックス版の特典は何ですか？通常ユーザーでも季節や祝日の背景・衣装を見られますか？
 
@@ -3249,6 +3795,8 @@ $24.99
 
 スタンダード内容 ＋ 時のクローゼット（11衣装・13窓景色をいつでも固定）＋ 限定「台風一過の二重虹」＆ヘッドホン衣装2種 ＋ 代替アイコン（差額アップグレード可）
 
+※ 表示価格は App Store の基準レートに基づく参考価格です。為替レートの変動や各国の税制により変更される場合がありますので、購入時はアプリ内課金画面に表示される最新価格をご確認ください。
+
 Executive Reborn 詳細ページを見る
 
 窓景色・Marshal衣装一覧
@@ -3258,7 +3806,7 @@ Executive Reborn 詳細ページを見る
 
 # Executive Reborn — 스토리에 몰입하며 익히는 실전 비즈니스 영어
 
-Executive Reborn — 비즈니스 영어 스토리 RPG + FSRS | Fawnfell
+Executive Reborn — 토익(TOEIC®) 영단어·비즈니스 영어 RPG | Fawnfell
 
 본문으로 건너뛰기
 
@@ -3279,13 +3827,13 @@ English
 
 繁體中文
 
-iOS · 오프라인 비즈니스 영어 스토리 RPG + FSRS
+iOS · 오프라인 비즈니스 영어 · 토익(TOEIC®) TSL 어휘 + FSRS
 
 Executive Reborn — 스토리에 몰입하며 익히는 실전 비즈니스 영어
 
 취업 불합격과 사고의 밤, 눈을 떠 보니 낯선 회사의 임원이 되어 있었다——. 
 Executive Reborn
-은 갑작스레 떨어진 임원 회의를 벼락치기 영어로 버텨 내며 밤마다 진실을 쫓는 오프라인 비즈니스 영어 RPG + FSRS 앱입니다(본편 42화 + 번외 16화, 1,397표현, 11,250음성).
+은 갑작스레 떨어진 임원 회의를 벼락치기 영어로 버텨 내며 밤마다 진실을 쫓는 오프라인 비즈니스 영어 RPG + FSRS 앱입니다(토익(TOEIC®) 특화 TSL 1.2 기반 1,397표현, 본편 42화 + 번외 16화, 11,250음성).
 
 무료 미리보기 (1–3화)
 
@@ -3603,6 +4151,8 @@ $24.99
 
 스탠다드 전체 + 타임 옷장(의상 11종·풍경 13종 상시 고정) + 한정 ‘태풍 뒤 쌍무지개’ & 헤드폰 의상 2종 + 대체 아이콘 2종(차액 업그레이드 지원)
 
+※ 표기된 현지 통화 가격은 App Store 환율 기준 참고 가격이며, 환율 변동 및 현지 세금 정책에 따라 달라질 수 있습니다. 결제 시 앱 내 결제창에 표시되는 실제 금액을 확인해 주세요.
+
 디럭스 전용 혜택 vs. 일반 플랜에서도 자동 등장하는 계절·기념일 테마 (13종 풍경 · 11종 의상)
 
 모든 사용자 공통(무료 체험·월간·스탠다드 포함):
@@ -3804,6 +4354,14 @@ Executive Reborn의 작심삼일 방지 설계
 
 반응 속도 기반 FSRS-6 자동 채점으로 버튼 피로를 없애고, 연속 기록 초기화 페널티 없이 바쁜 날 쉴 수 있으며, 하루 21.6분 오피스 스토리 루프·3화마다 열리는 퇴근 후 미스터리·가챠 없는 79종 도감·구독 만료 후에도 남는 영구 복습 대기열로 중도 이탈을 막습니다.
 
+토익(TOEIC®) 영단어 앱으로 쓸 수 있나요? 기존 암기 앱·Anki와 무엇이 다른가요?
+
+네. 토익 특화 학술 어휘표 
+TSL 1.2
+(1,250어)와 기초 어휘 NGSL 1.2(2,809어)를 기반으로 구성해 작심삼일로 포기하기 쉬운 직장인에게 특히 적합합니다. 기존 단어장 앱·Anki와의 차별점은 
+① 4버튼 자가 채점 피로가 없는 반응 속도 FSRS-6 자동 판정, ② 58화 완전 오프라인 오피스 스토리·출퇴근 음성, ③ 구독 해지 후에도 잠기지 않는 영구 무료 복습 대기열
+입니다. 청해는 Part 3(40화) + Part 4(2화), 독해는 실무 장문 Part 7(본편 42편 + 워크 데스크 150편·8개 장르)에 집중하며, Part 1·2 및 Part 5/6 단독 문법 드릴은 포함하지 않습니다.
+
 왜 제목이 ‘Executive Reborn’인가요? (스토리 설정)
 
 세 번째 불합격 통지와 차 사고 직후 낯선 방에서 눈을 떠 보니 초고층 회사의 ‘디렉터 Alex’가 되어 있었다——마치 임원의 삶으로 환생(Reborn)한 듯한 도입에서 이야기가 시작됩니다. 낮에는 벼락치기 영어로 이사회를 버티고, 밤 7시 이후에는 몸에 배어 있는 낯선 흔적들을 단서로 자신이 깨어난 삶의 정체를 추적합니다.
@@ -3827,10 +4385,6 @@ FSRS-6 복습은 수동으로 ‘알아요/몰라요’ 버튼을 눌러야 하�
 권장 속도로 42화를 완료하면 단어당 몇 번이나 만나게 되나요? (가상 학습자 시뮬레이션)
 
 2일 1화 권장 속도의 가상 학습자 시뮬레이션 기준으로 42화 완주에 약 84일(하루 약 21.6분)이 걸리며, 단어당 평균 11.9회의 FSRS 능동 복습과 동일 회차 회의 음성·사내 문서 문맥 내 평균 4.3회(2회독 시 6.6회) 재조우가 결합됩니다(실측 수치가 아닌 시뮬레이션 기준).
-
-TOEIC®의 어느 파트를 다루며, 무엇은 포함되지 않나요?
-
-청해는 Part 3(40화) + Part 4(2화), 독해는 실무 장문 Part 7(본편 42편 + 워크 데스크 150편·8개 장르)에 집중합니다. Part 1·2 및 Part 5/6 단독 문법 드릴은 포함하지 않습니다.
 
 디럭스 에디션 전용 혜택은 무엇이며, 일반 사용자도 계절·기념일 테마를 볼 수 있나요?
 
@@ -4825,6 +5379,8 @@ $17.99
 $24.99
 
 스탠다드 전체 + 타임 옷장(의상 11종·풍경 13종 상시 고정) + 대체 앱 아이콘
+
+※ 표기된 현지 통화 가격은 App Store 환율 기준 참고 가격이며, 환율 변동 및 현지 세금 정책에 따라 달라질 수 있습니다. 결제 시 앱 내 결제창에 표시되는 실제 금액을 확인해 주세요.
 
 Executive Reborn 소개 페이지 보기
 
@@ -5942,6 +6498,8 @@ NT$790
 
 Standard Lifetime + Time Wardrobe (pin all 11 outfits & 13 window scenes year-round) + exclusive Typhoon Double Rainbow & 2 headphone styles + 2 alternate app icons (upgradeable from Standard)
 
+Note: Reference local-currency prices follow App Store regional price tiers and may vary with exchange-rate fluctuations or local taxes; please check the live price shown in the app at checkout.
+
 View Full Executive Reborn Page
 
 Window Scenes & Outfits
@@ -6106,7 +6664,7 @@ fawnfell@gmail.com
 
 # Executive Reborn — 邊追職場懸疑劇邊練商務英語
 
-Executive Reborn — 商務英語劇情 RPG + FSRS | Fawnfell
+Executive Reborn — 多益(TOEIC®)單字・商務英語劇情 RPG | Fawnfell
 
 跳至主要內容
 
@@ -6127,13 +6685,13 @@ English
 
 繁體中文
 
-iOS · 離線商務英語劇情 RPG + FSRS
+iOS · 離線商務英語 RPG · 多益(TOEIC®) TSL 詞彙 + FSRS
 
 Executive Reborn — 邊追職場懸疑劇邊練商務英語
 
 求職連敗又遭逢車禍那夜，再睜眼竟成了陌生公司的高階主管——。
 Executive Reborn
- 讓你白天靠臨時抱佛腳背下的英語頂住董事會、晚上七點後追查真相，結合 42 集商務英語課與 16 話轉生懸疑故事、1,397 條商務片語、FSRS-6 引擎與 11,250 條離線語音。
+ 讓你白天靠臨時抱佛腳背下的英語頂住董事會、晚上七點後追查真相，結合 42 集商務英語課與 16 話轉生懸疑故事、以多益（TOEIC®）專項詞表 TSL 1.2 為基礎的 1,397 條商務片語、FSRS-6 引擎與 11,250 條離線語音。
 
 免費試讀 (第 1–3 集)
 
@@ -6452,6 +7010,8 @@ $24.99
 
 標準買斷全部權益 + 時光衣櫥（11 套造型與 13 張窗景自由鎖定）+ 限定「颱風雙彩虹」與 2 款耳機造型 + 2 款備用桌面圖示（支援補差額升級）
 
+※ 頁面標示之各幣別價格為參考定價，實際售價可能隨匯率波動或各地區稅制調整，請以結帳時 App 內購買視窗顯示之即時價格為準。
+
 豪華典藏版特典 vs. 一般方案也能自動欣賞的四季與節日活動（13 張窗景・11 套造型）
 
 全用戶共通權益（含免費體驗、月訂與標準買斷）：
@@ -6653,6 +7213,14 @@ Executive Reborn 防棄坑設計
 
 它針對 5 大棄坑痛點設計：反應速度自動判定 FSRS-6 消除手動按鈕疲勞、零斷簽歸零懲罰允許忙碌時安心休息、每日 21.6 分鐘職場劇情與通勤音訊閉環、每 3 集解鎖下班後懸疑番外，且已學單字即使不續訂也能永久免費複習。
 
+適合準備多益（TOEIC®）單字嗎？和傳統背單字 App / Anki 有什麼不同？
+
+適合。課程詞彙以多益專項學術詞表 
+TSL 1.2
+（1,250 詞）與基礎詞表 NGSL 1.2（2,809 詞）為核心，專為容易三分鐘熱度的上班族打造。和傳統單字 App 或 Anki 最大的不同在於：
+免點 4 顆自評按鈕的反應時間 FSRS-6 排程（零按鈕疲勞）＋ 58 集純離線商戰與懸疑劇情 ＋ 退訂後依然永久免費的複習佇列
+。題型聚焦 Part 3（40 集）、Part 4（2 集）長對話聽力與 Part 7 商務長文（主線 42 篇＋工作檯 150 篇，8 類體裁），不含 Part 1、Part 2 與 Part 5/6 獨立文法題。
+
 為什麼叫《Executive Reborn》？（故事背景與片名由來）
 
 收到第三封拒信、在街角把半個飯糰遞給流浪狗後遇上車禍，主角醒來時已置身陌生房間，成了高樓裡的「總監 Alex」——宛如一場轉生成主管的「Reborn」。白天得靠臨時抱佛腳背下的商務英語在董事會硬撐不穿幫，晚上七點後則追查身邊怪異線索背後究竟藏著誰的人生。
@@ -6676,10 +7244,6 @@ FSRS-6 需要每題手動點選「忘記 / 簡單」四顆評分按鈕嗎？
 按建議節奏學完 42 集，每個單字大約會遇到幾次？（虛擬學習者模擬）
 
 以兩天一集（每日約 21.6 分鐘）的虛擬學習者模擬測算，42 集約 84 天完成，單字平均有 11.9 次 FSRS 複習與同集音訊／文章中 4.3 次（兩遍達 6.6 次）自然再見（非真人臨床實測）。
-
-對應 TOEIC® 哪些題型？（收錄範圍與未收錄項目）
-
-聽力聚焦 Part 3（40 集）＋ Part 4（2 集），閱讀聚焦 Part 7 商務長文（主線 42 篇＋工作檯 150 篇，8 類體裁），不包含 Part 1、Part 2 與 Part 5/6 獨立文法題。
 
 豪華典藏版多了什麼？一般用戶也能看到四季與節日窗景嗎？
 
@@ -7675,6 +8239,8 @@ $24.99
 
 標準買斷全部權益 + 時光衣櫥（11 套造型與 13 張窗景自由鎖定）+ 備用桌面圖示
 
+※ 頁面標示之各幣別價格為參考定價，實際售價可能隨匯率波動或各地區稅制調整，請以結帳時 App 內購買視窗顯示之即時價格為準。
+
 查看完整產品介紹頁
 
 常見問題
@@ -7799,7 +8365,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-本編42話のビジネス英語＋番外物語16話のオフライン完結型RPG。1,397語の職場表現、反応時間 FSRS-6 復習、11,250本の AAC 音声を収録。
+全58話のオフライン完結型ビジネス英語ストーリーRPG。1,397語の職場表現、反応時間 FSRS-6 復習、11,250本の AAC 音声を収録。
 
 Executive Reborn を見る
 
@@ -7877,7 +8443,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-본편 42화 + 번외편 16화 오프라인 비즈니스 영어 스토리 RPG. 1,397개 실무 표현, 반응 속도 FSRS-6 복습, 11,250개 AAC 음성 수록.
+본편 42화 + 번외편 16화(총 58화) 오프라인 비즈니스 영어 스토리 RPG. 1,397개 실무 표현, 반응 속도 FSRS-6 복습, 11,250개 AAC 음성 수록.
 
 Executive Reborn 보기
 
@@ -7955,7 +8521,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-42 集商務英語課＋16 話懸疑故事純離線 RPG，收錄 1,397 條職場片語、反應時間 FSRS-6 間隔重複記憶與 11,250 條 AAC 語音。
+58 集純離線商務英語劇情 RPG，收錄 1,397 條職場片語、反應時間 FSRS-6 間隔重複記憶與 11,250 條 AAC 語音。
 
 查看 Executive Reborn
 
