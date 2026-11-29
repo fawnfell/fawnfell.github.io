@@ -245,7 +245,7 @@ Executive Reborn
 
 『Executive Reborn』は
 完全オフライン動作
-にこだわっているため、音声11,250本や背景が重くなりすぎないよう画像容量を厳しく管理しています。
+にこだわっているため、収録音声や背景が重くなりすぎないよう画像容量を厳しく管理しています。
 
 四季4種（春・桜／夏・花火／秋・銀杏／冬・雪景）に加えて、バレンタイン・梅雨紫陽花・七夕短冊・中秋の名月・ハロウィン・クリスマス・大晦日・お正月の
 計12種を無料版を含む全ユーザーにカレンダー連動で自動解放
@@ -437,7 +437,7 @@ TSL 1.2
 ナロー・インプット（Narrow Listening & Reading）
 を採用し、1話につき
 21〜29語のターゲット表現
-をロック。①反応時間 FSRS-6 で予習 → ②同話の取締役会音声（11,250本のオフライン AAC 音声）で耳から聴く → ③同話の社内メール・ワークデスク記事（ハイライト付き）で読み直す、という3連ループに束ねました。
+をロック。①反応時間 FSRS-6 で予習 → ②同話の取締役会音声（オフライン AAC 音声）で耳から聴く → ③同話の社内メール・ワークデスク記事（ハイライト付き）で読み直す、という3連ループに束ねました。
 
 2日に1話（1日約21.6分）の仮想学習者シミュレーションでは、全42話を約84日で完走し、1語あたり平均 
 11.9回の FSRS 復習
@@ -474,7 +474,7 @@ Executive Reborn
 文脈・音声・オフライン
 前後関係のない単発例文が多く、ストーリー性がない
 デッキ次第（音声なし・機械音声のみも多く、通勤リスニング設計は別途必要）
-本編42話＋放課後ミステリー16話（計58話）＋ 11,250 本の完全オフライン AAC 音声
+本編42話＋放課後ミステリー16話（計58話）＋ 完全オフライン AAC 音声
 
 TOEIC® 対応領域
 単語単体または全パート浅く広くなりがち
@@ -511,7 +511,7 @@ TOEIC® 対策の単語アプリとして使えますか？
 
 Anki（FSRS）と比べた最大の違いは何ですか？
 
-デッキ構築の手間と「忘れた／難しい／普通／簡単」の4ボタン自己採点をなくした点です。回答の正誤と直近200問の個人反応速度中央値から FSRS-6 が自動判定し、全58話のオフラインストーリーと11,250音声に直結します。
+デッキ構築の手間と「忘れた／難しい／普通／簡単」の4ボタン自己採点をなくした点です。回答の正誤と直近200問の個人反応速度中央値から FSRS-6 が自動判定し、全58話のオフラインストーリーと会議音声に直結します。
 
 TSL 1.2 の語彙リストはどこで確認できますか？
 
@@ -561,7 +561,7 @@ English
 
 夜10時、残業帰りのソファで単語帳アプリを開き、1枚ごとに「忘れた・難しい・普通・簡単」の4ボタンを100回押し続けて指が止まる——。ビジネス英語をストレスなく続けたい社会人向けにFawnfellが開発したオフライン英語RPG『
 Executive Reborn
-』（全58話・1,397表現・11,250音声）では、三日坊主の最大原因である
+』（全58話・1,397表現・オフライン音声対応）では、三日坊主の最大原因である
 手動4択の自己採点を廃止
 し、直近200問の個人反応速度の中央値と正誤から
 FSRS-6が自動で定着度を判定
@@ -587,7 +587,7 @@ FSRS-6が自動で定着度を判定
 ナロー・インプット（Narrow Listening & Reading）
 を取り入れ、1エピソードごとに
 21〜29語の同一ターゲット語彙
-をロック。まずFSRS-6で単語を予習し、数分後に同エピソードの役員会議音声（11,250本のオフラインAAC音声の一部）で耳から聴き、さらに同エピソードの社内文書とワークデスク読解で柔らかいハイライト付きで拾い直します。
+をロック。まずFSRS-6で単語を予習し、数分後に同エピソードの役員会議音声（オフラインAAC音声）で耳から聴き、さらに同エピソードの社内文書とワークデスク読解で柔らかいハイライト付きで拾い直します。
 
 仮想学習者シミュレーション（2日に1話・1日約21.6分ペース）では、1語あたり平均
 11.9回のFSRS能動復習
@@ -751,7 +751,7 @@ TSL 1.2
 내로 인풋(Narrow Listening & Reading)
 을 적용해 한 화당 
 21~29개 목표 표현
-을 고정했습니다. ① 반응 속도 FSRS-6 예습 → ② 같은 화의 이사회 회의 음성(11,250개 오프라인 AAC 음성) 청취 → ③ 같은 화의 사내 이메일·워크 데스크 문서(핵심어 하이라이트) 독해로 이어지는 동일 회차 3단 루프입니다.
+을 고정했습니다. ① 반응 속도 FSRS-6 예습 → ② 같은 화의 이사회 회의 음성(오프라인 AAC 음성) 청취 → ③ 같은 화의 사내 이메일·워크 데스크 문서(핵심어 하이라이트) 독해로 이어지는 동일 회차 3단 루프입니다.
 
 2일 1화(하루 약 21.6분) 권장 속도의 가상 학습자 시뮬레이션에서는 42화 완주에 약 84일이 걸리며, 단어 1개당 평균 
 11.9회의 FSRS 능동 복습
@@ -788,7 +788,7 @@ Executive Reborn
 문맥·음성·오프라인
 앞뒤 연결 없는 단발 예문 위주, 서사 동기 부족
 덱에 따라 음성 부재·TTS 위주, 출퇴근 오디오 루프 별도 구성 필요
-본편 42화 + 퇴근 후 미스터리 16화(총 58화) + 11,250개 완전 오프라인 AAC 음성
+본편 42화 + 퇴근 후 미스터리 16화(총 58화) + 완전 오프라인 AAC 음성
 
 토익(TOEIC®) 범위
 단어 단독 암기 또는 전 파트 얕은 구성
@@ -810,7 +810,7 @@ Part 1(사진 묘사), Part 2(단문 응답), Part 5/6(단독 문법 빈칸)은 
 ‘토익·실무 핵심 어휘(TSL 1.2)를 쌓고 싶은데 단어장이나 Anki는 늘 3주 안에 포기한다’, ‘출퇴근길에 데이터 없이 Part 3 회의 청해와 Part 7 사내 문서 독해 감각을 키우고 싶다’
 는 직장인이라면, 3화마다 열리는 퇴근 후 미스터리 16화(아키타견 파트너 Marshal 동행)와 과금 가챠 없는 79종 학습 도감이 내일도 앱을 열게 만드는 현실적인 원동력이 됩니다.
 
-“어휘 목록 자체는 오픈 라이선스(CC BY-SA 4.0)로 투명하게 공개하고, 58화 스크립트·150편 사내 문서·11,250개 음성·반응 속도 FSRS-6는 모두 완전 오프라인으로 담았습니다. 구독을 멈춰도 이미 배운 단어의 복습 대기열은 평생 잠그지 않습니다.”
+“어휘 목록 자체는 오픈 라이선스(CC BY-SA 4.0)로 투명하게 공개하고, 58화 스크립트·150편 사내 문서·오프라인 음성·반응 속도 FSRS-6는 모두 로컬 패키지로 담았습니다. 구독을 멈춰도 이미 배운 단어의 복습 대기열은 평생 잠그지 않습니다.”
 
 — Fawnfell 설계 원칙 · 출처: 
 TSL 1.2 / NGSL 1.2 라이선스 공개 페이지
@@ -825,7 +825,7 @@ Open Spaced Repetition (FSRS)
 
 Anki와 비교했을 때 가장 큰 차이는 무엇인가요?
 
-직접 덱을 만들 필요도, 매 카드마다 4개 자가 평가 버튼을 누를 필요도 없다는 점입니다. 정오답과 최근 200문항 개인 반응 속도 중앙값으로 FSRS-6가 자동 판정하며, 58화 오프라인 스토리와 11,250개 음성이 바로 이어집니다.
+직접 덱을 만들 필요도, 매 카드마다 4개 자가 평가 버튼을 누를 필요도 없다는 점입니다. 정오답과 최근 200문항 개인 반응 속도 중앙값으로 FSRS-6가 자동 판정하며, 58화 오프라인 스토리와 회의 음성이 바로 이어집니다.
 
 TSL 1.2 어휘 출처와 목록을 직접 볼 수 있나요?
 
@@ -875,7 +875,7 @@ Why Flashcard Apps Fail in 3 Weeks: Replacing 4 Manual Rating Buttons with React
 
 It is 10 p.m. after a long commute, and tapping Again / Hard / Good / Easy a hundred times in a row burns out your willpower faster than the vocabulary itself. In 
 Executive Reborn
-—Fawnfell's offline business English RPG (58 episodes, 1,397 workplace phrases, 11,250 AAC voice clips)—we deleted all four manual grading buttons and drive 
+—Fawnfell's offline business English RPG (58 episodes, 1,397 workplace phrases, offline episode audio)—we deleted all four manual grading buttons and drive 
 FSRS-6
  automatically from accuracy and each learner's 
 rolling 200-item median response latency
@@ -1019,7 +1019,7 @@ Executive Reborn
 
 《Executive Reborn》主打
 純離線通勤
-，11,250 條語音以外的美術資產容量抓得極緊。春櫻、夏花火、秋銀杏、冬雪景 4 季，加上情人節、梅雨紫陽花、日本七夕綠竹短冊、中秋滿月、萬聖節、聖誕節、跨年煙火與正月門松，共 
+，除離線音訊外，美術資產容量也抓得極緊。春櫻、夏花火、秋銀杏、冬雪景 4 季，加上情人節、梅雨紫陽花、日本七夕綠竹短冊、中秋滿月、萬聖節、聖誕節、跨年煙火與正月門松，共 
 12 套在對應日曆日期會自動輪換（免費版也能看到）
 ；豪華典藏版另附限定彩蛋「颱風過後的雙彩虹」，整包 
 13 套窗景＋換裝壓在 7 MB 以內
@@ -1211,7 +1211,7 @@ TSL 1.2
 窄化輸入（Narrow Listening & Reading）
 ：每一集鎖定 
 21–29 個目標詞彙
-，先用反應時間 FSRS-6 預習詞義，幾分鐘後立刻在同一集的董事會音訊（11,250 條純離線 AAC 語音）裡聽到它們，最後再於同集的職場閱讀與工作檯信件中透過高亮再次複習。
+，先用反應時間 FSRS-6 預習詞義，幾分鐘後立刻在同一集的董事會音訊（純離線 AAC 音訊）裡聽到它們，最後再於同集的職場閱讀與工作檯信件中透過高亮再次複習。
 
 在「兩天一集、每日約 21.6 分鐘」的虛擬學習者模擬中，42 集約 84 天完成，單字除了平均 
 11.9 次 FSRS 主動複習
@@ -1248,7 +1248,7 @@ Executive Reborn
 語境、語音與離線
 多為前後無關的孤立短句，缺乏追進度動力
 視牌組而定，常缺自然多角色對話與通勤連續播放
-42 集商戰主線＋16 話下班後懸疑番外（共 58 集）＋ 11,250 條純離線 AAC 語音
+42 集商戰主線＋16 話下班後懸疑番外（共 58 集）＋ 純離線 AAC 音訊
 
 多益（TOEIC®）範圍
 偏單字表或全題型淺嘗輒止
@@ -1270,7 +1270,7 @@ Executive Reborn
 「想紮實補起多益與職場核心單字（TSL 1.2），卻每次背單字書或用 Anki 都三分鐘熱度放棄」
 ，或者想在通勤時純離線練好 Part 3 會議聽力與 Part 7 商務閱讀，那麼每學 3 集解鎖的下班後轉生懸疑番外（由秋田犬夥伴 Marshal 陪伴）與零抽卡 79 張圖鑑，會給你一個真正想每天打開的理由。
 
-「詞表本身依循 CC BY-SA 4.0 開源公開，劇本、150 篇職場文件、11,250 條語音與反應時間 FSRS-6 全數純離線打包。即使未來不續訂，你背過的每個單字也永遠留在免費複習佇列裡。」
+「詞表本身依循 CC BY-SA 4.0 開源公開，劇本、150 篇職場文件、課程音訊與反應時間 FSRS-6 全數純離線打包。即使未來不續訂，你背過的每個單字也永遠留在免費複習佇列裡。」
 
 — Fawnfell 設計原則 · 來源：
 TSL 1.2 / NGSL 1.2 詞表授權頁
@@ -1335,7 +1335,7 @@ English
 
 晚上十點下班癱在沙發上打開單字 App，每背一張卡都要手動點選「忘記 / 困難 / 良好 / 簡單」，連按一百次直接讓人崩潰關掉——。為了讓不想硬啃教材的職場人真正持續下去，Fawnfell 在純離線商務英語 RPG《
 Executive Reborn
-》（共 58 集、1,397 條核心片語、11,250 條 AAC 語音）中徹底移除手動 4 顆自評按鈕，改以
+》（共 58 集、1,397 條核心片語、純離線音訊）中徹底移除手動 4 顆自評按鈕，改以
 作答對錯搭配近 200 題個人反應中位數
 自動驅動 
 FSRS-6 演算法
@@ -1616,7 +1616,7 @@ Executive Reborn — Learn Real Workplace English Through Story
 
 After a third rejection email and a late-night crash, you wake up in an unfamiliar room as a high-rise company director. 
 Executive Reborn
- pairs daytime boardroom English survival with an after-hours mystery—58 interactive episodes, 1,397 TSL 1.2 (TOEIC®) & workplace phrases, FSRS-6 spaced repetition, and 11,250 offline AAC voice clips.
+ pairs daytime boardroom English survival with an after-hours mystery—58 interactive episodes, 1,397 TSL 1.2 (TOEIC®) & workplace phrases, FSRS-6 spaced repetition, and offline commute audio.
 
 Read Free Episodes 1–3
 
@@ -1700,7 +1700,7 @@ Vocabulary
 
 1,397 Curated Phrases
 
-Grounded in the NGSL (2,809 words) and TSL (1,250 words) frequency lists, paired with 11,250 AAC word and gloss clips.
+Grounded in the NGSL (2,809 words) and TSL (1,250 words) frequency lists, paired with offline pronunciation and gloss audio.
 
 Open Wordlist Licenses
 
@@ -2201,7 +2201,7 @@ Any word you have already learned remains permanently unlocked in your FSRS revi
 
 Does Executive Reborn work offline on commutes?
 
-Yes. All 58 story episodes, 1,397 phrases, and 11,250 AAC word audio clips are bundled locally so commuters can study and listen with lock-screen controls without cellular data.
+Yes. All 58 story episodes, 1,397 phrases, and offline audio are bundled locally so commuters can study and listen with lock-screen controls without cellular data.
 
 Does Executive Reborn use self-grading flashcard buttons or automatic reaction-time FSRS?
 
@@ -2247,7 +2247,7 @@ Executive Reborn — ドラマ×FSRSで続くビジネス英語
 
 就活全滅の夜、車に跳ねられて目を覚ますと、見知らぬ会社の役員になっていた——。
 Executive Reborn
-は、突然放り込まれた役員会議を一夜漬けの英語で切り抜けながら真相を追う、オフライン対応のビジネス英語RPG＋FSRS単語帳アプリです（TOEIC® 向け TSL 1.2 基盤の1,397表現、本編42話＋番外編16話、11,250音声）。
+は、突然放り込まれた役員会議を一夜漬けの英語で切り抜けながら真相を追う、オフライン対応のビジネス英語RPG＋FSRS単語帳アプリです（TOEIC® 向け TSL 1.2 基盤の1,397表現、本編42話＋番外編16話、オフライン音声対応）。
 
 第1〜3話を無料試読
 
@@ -3833,7 +3833,7 @@ Executive Reborn — 스토리에 몰입하며 익히는 실전 비즈니스 영
 
 취업 불합격과 사고의 밤, 눈을 떠 보니 낯선 회사의 임원이 되어 있었다——. 
 Executive Reborn
-은 갑작스레 떨어진 임원 회의를 벼락치기 영어로 버텨 내며 밤마다 진실을 쫓는 오프라인 비즈니스 영어 RPG + FSRS 앱입니다(토익(TOEIC®) 특화 TSL 1.2 기반 1,397표현, 본편 42화 + 번외 16화, 11,250음성).
+은 갑작스레 떨어진 임원 회의를 벼락치기 영어로 버텨 내며 밤마다 진실을 쫓는 오프라인 비즈니스 영어 RPG + FSRS 앱입니다(토익(TOEIC®) 특화 TSL 1.2 기반 1,397표현, 본편 42화 + 번외 16화, 오프라인 음성 지원).
 
 무료 미리보기 (1–3화)
 
@@ -6691,7 +6691,7 @@ Executive Reborn — 邊追職場懸疑劇邊練商務英語
 
 求職連敗又遭逢車禍那夜，再睜眼竟成了陌生公司的高階主管——。
 Executive Reborn
- 讓你白天靠臨時抱佛腳背下的英語頂住董事會、晚上七點後追查真相，結合 42 集商務英語課與 16 話轉生懸疑故事、以多益（TOEIC®）專項詞表 TSL 1.2 為基礎的 1,397 條商務片語、FSRS-6 引擎與 11,250 條離線語音。
+ 讓你白天靠臨時抱佛腳背下的英語頂住董事會、晚上七點後追查真相，結合 42 集商務英語課與 16 話轉生懸疑故事、以多益（TOEIC®）專項詞表 TSL 1.2 為基礎的 1,397 條商務片語、FSRS-6 引擎與純離線章節音訊。
 
 免費試讀 (第 1–3 集)
 
@@ -8287,7 +8287,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-58-episode offline business English narrative RPG with 1,397 workplace phrases, FSRS spaced repetition, and 11,250 AAC voice clips.
+58-episode offline business English narrative RPG with 1,397 workplace phrases, FSRS spaced repetition, and offline episode audio.
 
 Open Executive Reborn
 
@@ -8365,7 +8365,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-全58話のオフライン完結型ビジネス英語ストーリーRPG。1,397語の職場表現、反応時間 FSRS-6 復習、11,250本の AAC 音声を収録。
+全58話のオフライン完結型ビジネス英語ストーリーRPG。1,397語の職場表現、反応時間 FSRS-6 復習、オフライン音声を収録。
 
 Executive Reborn を見る
 
@@ -8443,7 +8443,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-본편 42화 + 번외편 16화(총 58화) 오프라인 비즈니스 영어 스토리 RPG. 1,397개 실무 표현, 반응 속도 FSRS-6 복습, 11,250개 AAC 음성 수록.
+본편 42화 + 번외편 16화(총 58화) 오프라인 비즈니스 영어 스토리 RPG. 1,397개 실무 표현, 반응 속도 FSRS-6 복습, 오프라인 음성 수록.
 
 Executive Reborn 보기
 
@@ -8521,7 +8521,7 @@ EN · JA · KO · ZH-Hant
 
 Executive Reborn
 
-58 集純離線商務英語劇情 RPG，收錄 1,397 條職場片語、反應時間 FSRS-6 間隔重複記憶與 11,250 條 AAC 語音。
+58 集純離線商務英語劇情 RPG，收錄 1,397 條職場片語、反應時間 FSRS-6 間隔重複記憶與純離線章節音訊。
 
 查看 Executive Reborn
 
