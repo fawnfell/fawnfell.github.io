@@ -1086,3 +1086,31 @@ details > .table-wrapper {
   margin-block: 0 1rem;
   color: var(--muted);
 }
+
+/* Hero secondary links + readable measure */
+.cta-links {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
+.cta-links a {
+  color: rgba(250, 246, 236, 0.86);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(250, 246, 236, 0.4);
+  padding-block: 0.4rem;
+}
+.cta-links a:hover { color: #fff; text-decoration-color: currentColor; }
+.cta-links .sep { color: rgba(250, 246, 236, 0.5); }
+.btn-banner-ghost.btn-banner-trial {
+  border-color: rgba(224, 179, 106, 0.85);
+  border-width: 1.5px;
+}
+.main-body section > p {
+  max-width: min(720px, 65ch);
+  text-align: left;
+}
