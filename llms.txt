@@ -33,8 +33,8 @@
 - [Executive Reborn — Support & Help](https://fawnfell.com/products/executive-reborn/support/index.html): Official support page for Executive Reborn by Fawnfell. How to restore purchases, manage subscriptions, switch languages, and contact support at fawnfell@gmail.com.
 - [Executive Reborn — 邊追職場懸疑劇邊練商務英語](https://fawnfell.com/products/executive-reborn/zh-tw/index.html): Fawnfell《Executive Reborn》以多益（TOEIC®）專項詞表 TSL 1.2 為基礎，收錄 1,397 條商務片語、58 集離線職場劇情與無按鈕疲勞 FSRS-6 記憶引擎。
 - [Executive Reborn 課程架構與免費試讀（第 1–3 集全文）](https://fawnfell.com/products/executive-reborn/zh-tw/preview/index.html): 免安裝線上試讀《Executive Reborn》正篇第 1–3 集：含董事會與全員大會聽力逐字稿（英繁雙語）、13 篇職場閱讀文件與 72 條商務核心詞彙。
-- [Fawnfell Products](https://fawnfell.com/products/index.html): Explore all products from Fawnfell: Executive Reborn (iOS business English RPG + FSRS app, coming soon), upcoming interactive fiction and nature games, and open-source developer tools.
-- [Fawnfell プロダクト](https://fawnfell.com/products/ja/index.html): Fawnfell のプロダクト一覧：公開準備中のビジネス英語RPG『Executive Reborn』、制作中の物語・自然観察ゲーム、オープンソース開発者ツールをご紹介します。
-- [Fawnfell 제품 목록](https://fawnfell.com/products/ko/index.html): Fawnfell 제품 카탈로그: 출시 예정 비즈니스 영어 RPG 『Executive Reborn』, 개발 중인 내러티브·자연 게임, 오픈소스 개발자 도구를 살펴보세요.
-- [Fawnfell 產品一覽](https://fawnfell.com/products/zh-tw/index.html): 瀏覽 Fawnfell 全部作品：即將推出的商務英語劇情 RPG《Executive Reborn》、開發中的互動敘事與自然觀察遊戲，以及開源工程工具。
+- [Fawnfell Products](https://fawnfell.com/products/index.html): Explore all products from Fawnfell: Executive Reborn (iOS business English RPG + FSRS app, App Store pre-order open for Dec 15, 2026), upcoming interactive fiction and nature games, and open-source developer tools.
+- [Fawnfell プロダクト](https://fawnfell.com/products/ja/index.html): Fawnfell のプロダクト一覧：12月15日発売・App Store予約受付中のビジネス英語RPG『Executive Reborn』、制作中の物語・自然観察ゲーム、オープンソース開発者ツールをご紹介します。
+- [Fawnfell 제품 목록](https://fawnfell.com/products/ko/index.html): Fawnfell 제품 카탈로그: 12월 15일 출시·App Store 사전 주문 중인 비즈니스 영어 RPG 『Executive Reborn』, 개발 중인 내러티브·자연 게임, 오픈소스 개발자 도구를 살펴보세요.
+- [Fawnfell 產品一覽](https://fawnfell.com/products/zh-tw/index.html): 瀏覽 Fawnfell 全部作品：12月15日發售、App Store 預訂中的商務英語劇情 RPG《Executive Reborn》，開發中的互動敘事與自然觀察遊戲，以及開源工程工具。
 - [Fawnfell — 專注耐用的應用軟體與敘事作品](https://fawnfell.com/zh-tw/index.html): Fawnfell 是專注打造離線優先語言學習應用、敘事遊戲與第一性原理開發者工具的獨立軟體工作室。

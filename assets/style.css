@@ -595,6 +595,7 @@ h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 0.45rem;
   min-block-size: 40px;
   padding: 0.6rem 1.15rem;
   border-radius: 10px;
@@ -606,6 +607,12 @@ h3 {
   color: var(--ink);
   background: var(--surface-alt);
   transition: opacity 180ms ease;
+}
+
+.btn-icon {
+  inline-size: 1.05em;
+  block-size: 1.05em;
+  flex: none;
 }
 
 .btn:hover {
