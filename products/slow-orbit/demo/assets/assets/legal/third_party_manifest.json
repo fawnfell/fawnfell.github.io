@@ -1,4 +1,4 @@
-﻿{
+{
   "schemaVersion": 1,
   "app": "Slow Orbit",
   "package": "com.fawnfell.sloworbit",
@@ -273,6 +273,24 @@
         "url": "https://pub.dev/packages/shared_preferences"
       },
       {
+        "name": "purchases_flutter",
+        "version": "11.0.7",
+        "license": "MIT",
+        "url": "https://pub.dev/packages/purchases_flutter"
+      },
+      {
+        "name": "wakelock_plus",
+        "version": "1.4.0",
+        "license": "BSD-3-Clause",
+        "url": "https://pub.dev/packages/wakelock_plus"
+      },
+      {
+        "name": "url_launcher",
+        "version": "6.3.2",
+        "license": "BSD-3-Clause",
+        "url": "https://pub.dev/packages/url_launcher"
+      },
+      {
         "name": "cupertino_icons",
         "version": "1.0.8",
         "license": "MIT",
@@ -288,10 +306,10 @@
   },
   "references": [
     {
-      "title": "NASA / JPL-Caltech / NASA SVS",
+      "title": "NASA / JPL-Caltech / NASA SVS / USGS / STScI",
       "license": "Public Domain",
-      "bundled": false,
-      "note": "Planetary surfaces and rings in this build are procedurally generated in GLSL; no NASA image files are bundled. NASA/JPL imagery was consulted as visual reference only."
+      "bundled": true,
+      "note": "Twelve public-domain celestial textures (Earth, Moon, Jupiter, Titan, Europa, Sun AIA 304/171, M42, NGC 2024, M16, M45, M20) are bundled under assets/celestial/ with per-file provenance in assets/celestial/SOURCES.json. All other planetary surfaces, ring systems and Milky Way puffs are procedurally generated in GLSL. Slow Orbit is not affiliated with or endorsed by NASA."
     },
     {
       "title": "Solar System Scope textures",
