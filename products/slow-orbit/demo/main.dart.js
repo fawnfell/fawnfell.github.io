@@ -87929,10 +87929,9 @@ A.Li.prototype={
 rZ(a){if(this.e===a)return
 this.e=a
 this.E_(B.i7)},
-E_(a){var s,r,q=this,p=q.z
-if(!(q.a&&!q.b)||p==null)return
-s=q.e&&!q.d?0.006:0
-try{$.ck().oj(p,s,a)}catch(r){}},
+E_(a){var s,r=this.z
+if(!(this.a&&!this.b)||r==null)return
+try{$.ck().oj(r,0,a)}catch(s){}},
 a0A(a){if(this.d===a)return
 this.d=a
 this.E_(B.i7)},
@@ -88191,8 +88190,8 @@ i=p
 if(i.b.Y1(i.a)>=0){p.Xa().sj(180+j.at*520)
 p.ZH().sj(1.4+j.at*2.2)}}o=j.r
 if(o!=null)$.ck().t0(o,150+j.at*260)
-if(s!=null)$.ck().wZ(s,0.1+j.at*0.24)
-if(r!=null)$.ck().wZ(r,0.012+j.at*0.085)
+if(s!=null)$.ck().wZ(s,0)
+if(r!=null)$.ck().wZ(r,0)
 j.CW=j.at}catch(k){}}}
 A.Qb.prototype={
 v8(){var s=this.cx

@@ -201,35 +201,19 @@
     {
       "id": "cc0-audio-bundle",
       "type": "audio",
-      "title": "CC0 Audio Bundle (15 seamless soundscape loops + 8 UI SFX)",
-      "titleZh": "CC0 音频合集（15 轨无缝声景循环 + 8 条 UI 音效）",
-      "author": "Kenney.nl, Freesound.org & OpenGameArt.org CC0 contributors",
+      "title": "CC0 UI SFX Bundle (8 UI & event sounds)",
+      "titleZh": "CC0 界面与事件音效合集（8 条 UI 音效）",
+      "author": "Kenney.nl & Freesound.org CC0 contributors",
       "license": "Creative Commons Zero v1.0 Universal (CC0 1.0)",
       "licenseShort": "CC0 1.0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseUrl": "https://creativecommons.org/licenses/by/zero/1.0/",
       "licenseFile": "assets/legal/CC0-1.0.txt",
       "sourceUrl": "https://freesound.org",
       "sourceUrls": [
         "https://kenney.nl/assets",
-        "https://freesound.org",
-        "https://opengameart.org"
+        "https://freesound.org"
       ],
       "files": [
-        "assets/audio/ambience/engine_hum.ogg",
-        "assets/audio/ambience/window_rain.ogg",
-        "assets/audio/ambience/distant_thunder.ogg",
-        "assets/audio/ambience/cabin_hearth.ogg",
-        "assets/audio/ambience/earth_tide.ogg",
-        "assets/audio/ambience/bio_stream.ogg",
-        "assets/audio/ambience/rainforest_dome.ogg",
-        "assets/audio/ambience/starport_cafe.ogg",
-        "assets/audio/ambience/analog_radio.ogg",
-        "assets/audio/ambience/cabin_clock.ogg",
-        "assets/audio/music/deep_drift.ogg",
-        "assets/audio/music/nebula_glow.ogg",
-        "assets/audio/music/orbital_piano.ogg",
-        "assets/audio/music/zero_g_drift.ogg",
-        "assets/audio/music/midnight_stardust.ogg",
         "assets/audio/sfx/ui_switch.ogg",
         "assets/audio/sfx/ui_click.ogg",
         "assets/audio/sfx/ignite_spool.ogg",
@@ -239,9 +223,9 @@
         "assets/audio/sfx/node_done.ogg",
         "assets/audio/sfx/ship_completed.ogg"
       ],
-      "attribution": "CC0 1.0 audio contributed through Kenney.nl (UI Audio, RPG Audio, Sci-Fi Sounds), Freesound.org and OpenGameArt.org. Prepared for Slow Orbit by tools/build_audio_assets.py from 23 verified CC0 recordings.",
-      "changes": "Selected, trimmed, crossfaded (equal-power loops), faded (SFX), converted to 96 kbps OGG Vorbis (44.1 kHz stereo) and loudness-normalised (-20 LUFS loops, -16 LUFS SFX) by tools/build_audio_assets.py.",
-      "changesZh": "经筛选、裁剪、等功率交叠折返（循环）、淡入淡出（SFX）、转为 96 kbps OGG Vorbis（44.1 kHz 立体声）并做响度归一（循环 -20 LUFS，SFX -16 LUFS），由 tools/build_audio_assets.py 生成。"
+      "attribution": "CC0 1.0 UI and event sound effects contributed through Kenney.nl (UI Audio, RPG Audio, Sci-Fi Sounds) and Freesound.org. Prepared for Slow Orbit by tools/build_audio_assets.py from 8 verified CC0 recordings.",
+      "changes": "Selected, trimmed, faded, converted to 96 kbps OGG Vorbis (44.1 kHz stereo) and loudness-normalised (-16 LUFS SFX) by tools/build_audio_assets.py.",
+      "changesZh": "经筛选、裁剪、淡入淡出、转为 96 kbps OGG Vorbis（44.1 kHz 立体声）并做响度归一（SFX -16 LUFS），由 tools/build_audio_assets.py 生成。"
     }
   ],
   "software": {
@@ -321,6 +305,7 @@
   "notes": [
     "The Milky Way puffs are generated deterministically from the J2000 galactic frame (IAU astronomical constants); no external Milky Way image or star-cloud dataset is bundled.",
     "The 3D star field is drawn from the HYG catalogue; the Milky Way puffs and the star field share the same J2000 frame and SkyCamera projection. The old procedural star layer is only an offline fallback.",
+    "The 15 looping soundscapes (10 ambience loops under assets/audio/ambience/*.ogg synthesized with Apache-2.0 MOSS-SoundEffect v2.0 and 5 original ambient music loops under assets/audio/music/*.ogg) are bespoke assets mastered for Slow Orbit.",
     "Slow Orbit is an independent work and is not affiliated with or endorsed by NASA."
   ]
 }
