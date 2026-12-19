@@ -1,0 +1,35 @@
+{
+    "name": "Slow Orbit",
+    "short_name": "Slow Orbit",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#050811",
+    "theme_color": "#050811",
+    "description": "Slow Orbit — Orbital focus timer with real J2000 stargazing and dual-track cockpit soundscapes.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "id": "scrap",
+      "name": "废钢渣",
+      "short": "SCR",
+      "unit": "t",
+      "tier": 1,
+      "color": "0xFF8A8F98",
+      "logLine": "拖回来的边角料，没有编号。"
+    },
+    {
+      "id": "alloyPlate",
+      "name": "合金板",
+      "short": "ALY",
+      "unit": "t",
+      "tier": 1,
+      "color": "0xFF9FB2C6",
+      "logLine": "标准轧制板，边缘还带着剪切毛刺。"
+    },
+    {
+      "id": "mliFoil",
+      "name": "多层隔热箔",
+      "short": "MLI",
+      "unit": "卷",
+      "tier": 1,
+      "color": "0xFFD4A945",
+      "logLine": "皱得像揉过的糖纸，展开后仍能隔一层热。"
+    },
+    {
+      "id": "propellant",
+      "name": "推进剂凝液",
+      "short": "PRP",
+      "unit": "t",
+      "tier": 1,
+      "color": "0xFF6FD3C4",
+      "logLine": "低温凝液，罐壁结了一层白霜。"
+    },
+    {
+      "id": "regolith",
+      "name": "月壤烧结料",
+      "short": "REG",
+      "unit": "t",
+      "tier": 1,
+      "color": "0xFFBEB8AC",
+      "logLine": "烧结成块的灰色粉尘，比混凝土轻。"
+    },
+    {
+      "id": "ice",
+      "name": "冰晶",
+      "short": "ICE",
+      "unit": "t",
+      "tier": 2,
+      "color": "0xFF8FD8F0",
+      "logLine": "含挥发物的脏冰，融开后能当水也能当屏蔽。"
+    },
+    {
+      "id": "rareMetal",
+      "name": "稀有金属",
+      "short": "RAR",
+      "unit": "kg",
+      "tier": 2,
+      "color": "0xFFC9A0F0",
+      "logLine": "重、难熔、导磁，推进环只认它。"
+    },
+    {
+      "id": "crystal",
+      "name": "校准晶体",
+      "short": "CRY",
+      "unit": "枚",
+      "tier": 3,
+      "color": "0xFF7FE9B0",
+      "logLine": "在辐射带里长出来的晶格，一颗能校一整套陀螺。"
+    },
+    {
+      "id": "antimatter",
+      "name": "反物质痕量",
+      "short": "ANT",
+      "unit": "ng",
+      "tier": 4,
+      "color": "0xFFFF5E9C",
+      "logLine": "只有深空才捞得到，磁瓶里的东西看不见。"
+    }
+  ],
+  "starterKit": {
+    "scrap": 40,
+    "alloyPlate": 6
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "note": "Presentation only. The plate PNG is never re-rotated on disk. rotateDeg is clockwise about the plate centre; offsets are percentages of the plate's own width/height and keep the hull's centreline over the bay centre and its keel on the deck. 2026-12-12 plates are authored upright/horizontal directly, so the dock applies no lean.",
+  "ships": {
+    "assets/art/ships/stage1_inner_solar/03_interplanetary-truss-liner.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage1_inner_solar/04_solar-wing-workhorse.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage2_outer_system/05_nuclear-ring-freighter-a.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage2_outer_system/06_nuclear-ring-freighter-b.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage3_interstellar/01_antimatter-dual-ring-a.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage3_interstellar/02_antimatter-dual-ring-b.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage3_interstellar/07_antimatter-dual-ring-c.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage4_intergalactic/08_megastructure-singularity-a.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    },
+    "assets/art/ships/stage4_intergalactic/09_megastructure-singularity-b.png": {
+      "rotateDeg": 0,
+      "offsetXPct": 0,
+      "offsetYPct": 0
+    }
+  }
+}

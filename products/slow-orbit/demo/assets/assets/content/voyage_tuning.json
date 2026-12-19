@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "focusPresets": [
+    {
+      "id": "focus25",
+      "label": "25 分",
+      "seconds": 1500,
+      "isDebug": false
+    },
+    {
+      "id": "focus45",
+      "label": "45 分",
+      "seconds": 2700,
+      "isDebug": false
+    },
+    {
+      "id": "focus30s",
+      "label": "30 秒",
+      "seconds": 30,
+      "isDebug": true
+    }
+  ],
+  "spoolSeconds": 1.2,
+  "brakeStart": 0.9,
+  "brakeSettle": 0.98,
+  "parkingSpeedFactor": 0.02,
+  "abortMinT": 0.15,
+  "abortLootFraction": 0.08,
+  "baseLines": 3,
+  "modeBBonusLines": 1,
+  "focusLines": 2,
+  "focusMultiplier": 2.4,
+  "referenceSeconds": 1500,
+  "minHaulScale": 0.01,
+  "longHaulSeconds": 2700,
+  "longHaulLines": 1,
+  "showDebugPreset": false
+}

@@ -1,0 +1,312 @@
+{
+  "id": "pack_01_earth_moon",
+  "name": "地月静海线",
+  "tagline": "免费基础包：地球低轨环线 · 静海高轨 · L2 望舒中转站。",
+  "version": "1.0.0",
+  "free": true,
+  "priceLabel": "免费",
+  "vista": "assets/route_packs/pack_01_earth_moon/vistas/moon_tranquility.png",
+  "nodes": [
+    {
+      "id": "earth_terminator_orbit",
+      "name": "地球低轨 · 晨昏线观景轨",
+      "code": "LEO-02",
+      "kind": "station",
+      "position": {
+        "x": 0.2211006521368741,
+        "y": 0.20981668455544603,
+        "z": 0.05649301290256572
+      },
+      "hostBody": "earth",
+      "bodyRadius": 0.006,
+      "color": "0xFF6FD8FF",
+      "blurb": "贴着晨昏线的一小段环轨，窗外没有别的东西，只有地球。",
+      "arrivalLine": "引擎收了声。地球在窗外慢慢转，像一盏没关的灯。",
+      "vistaTitle": "晨昏线观景轨 · 夜面与城市",
+      "pureVista": true,
+      "windowGlow": "0xFF63D8FF",
+      "viewTarget": "earth",
+      "scope": "solar"
+    },
+    {
+      "id": "moon_far_side",
+      "name": "月球 · 月背阴影站",
+      "code": "LUN-FS",
+      "kind": "moonPort",
+      "scope": "solar",
+      "position": {
+        "x": 0.470193,
+        "y": 5.024547,
+        "z": 1.921679
+      },
+      "hostBody": "moon",
+      "bodyRadius": 0.009,
+      "color": "0xFF5B6678",
+      "blurb": "地球永远看不见的一面。站里没有信号，只有引擎、岩石和星。",
+      "arrivalLine": "无线电彻底断了。窗外只剩月背的灰白和一片很干净的星。",
+      "vistaTitle": "月背阴影站 · 没有信号的夜",
+      "viewTarget": "moon",
+      "lookBackBody": "earth",
+      "lookBackLabel": "地球 · EARTH",
+      "viewTargetSunOffset": 1.05
+    },
+    {
+      "id": "mars_olympus",
+      "name": "火星 · 奥林匹斯轨",
+      "code": "MRS-OL",
+      "kind": "planetPort",
+      "scope": "solar",
+      "position": {
+        "x": -6.64981658587299,
+        "y": -16.0540773889081,
+        "z": -8.62592247618759
+      },
+      "hostBody": "mars",
+      "bodyRadius": 0.02,
+      "color": "0xFFC57B57",
+      "blurb": "奥林匹斯盾状火山上空的泊位。尘埃暴季里，天边只剩薄薄一线蓝。",
+      "arrivalLine": "“到了。太阳正压在晨昏线上，那一小圈蓝，是火星的日落。”",
+      "vistaTitle": "奥林匹斯轨 · 蓝色日落",
+      "pureVista": true,
+      "windowGlow": "0xFFB4552B",
+      "viewTarget": "mars",
+      "viewTargetSunOffset": 1.06,
+      "lookBackBody": "earth",
+      "lookBackLabel": "地球 · 很远的那盏灯"
+    }
+  ],
+  "legs": [
+    {
+      "from": "moon_tranquility",
+      "to": "l2_gateway",
+      "distanceKm": 65000,
+      "travelSeconds": 9,
+      "baseFare": 210
+    },
+    {
+      "from": "l2_gateway",
+      "to": "mars_olympus",
+      "distanceKm": 54600000,
+      "travelSeconds": 34,
+      "baseFare": 1450
+    },
+    {
+      "from": "earth_leo",
+      "to": "earth_terminator_orbit",
+      "distanceKm": 1200,
+      "travelSeconds": 7,
+      "baseFare": 90
+    },
+    {
+      "from": "moon_tranquility",
+      "to": "moon_far_side",
+      "distanceKm": 2200,
+      "travelSeconds": 8,
+      "baseFare": 130
+    },
+    {
+      "from": "moon_tranquility",
+      "to": "mars_olympus",
+      "distanceKm": 54900000,
+      "travelSeconds": 34,
+      "baseFare": 1480
+    },
+    {
+      "from": "mars_olympus",
+      "to": "moon_tranquility",
+      "distanceKm": 54900000,
+      "travelSeconds": 34,
+      "baseFare": 1430
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_tq_l2_surveyor",
+      "from": "moon_tranquility",
+      "to": "l2_gateway",
+      "title": "静海 → 望舒：环月测绘员交接",
+      "client": "环月测绘员 · 何棠",
+      "quote": "“我这份月背地形图，只有望舒站的机房读得动。”",
+      "fareBonus": 60
+    },
+    {
+      "id": "ord_l2_tq_shift",
+      "from": "l2_gateway",
+      "to": "moon_tranquility",
+      "title": "望舒 → 静海：换班的技术员",
+      "client": "中转站夜班技师 · 陈默",
+      "quote": "“六个月的夜班结束了，我老婆在静海的穹顶下等我。”",
+      "fareBonus": 40
+    },
+    {
+      "id": "ord_leo_tq_graduate",
+      "from": "earth_leo",
+      "to": "moon_tranquility",
+      "title": "地月摆渡：去静海看地出的研究生",
+      "client": "天文研究生 · 陆沉",
+      "quote": "“想趁今夜猎户座中天，慢慢滑过静海边缘，不赶时间。”",
+      "fareBonus": 30,
+      "minCondition": 35
+    },
+    {
+      "id": "ord_tq_leo_home",
+      "from": "moon_tranquility",
+      "to": "earth_leo",
+      "title": "静海 → 地球：回家的值夜人",
+      "client": "静海港务值班员 · 罗青",
+      "quote": "“回地球办点事，顺路就好，我不挑船。”",
+      "fareBonus": 20,
+      "minCondition": 30
+    },
+    {
+      "id": "ord_leo_term_offshift",
+      "from": "earth_leo",
+      "to": "earth_terminator_orbit",
+      "title": "零号船坞 → 晨昏线：刚下班的人",
+      "client": "轨道电梯维修工 · 阿岚",
+      "quote": "“刚下班，脑子还在工位上。绕一圈再回去，行吗？”",
+      "fareBonus": 18
+    },
+    {
+      "id": "ord_leo_term_insomnia",
+      "from": "earth_leo",
+      "to": "earth_terminator_orbit",
+      "title": "零号船坞 → 晨昏线：失眠第三夜",
+      "client": "夜班调度 · 周野",
+      "quote": "“失眠第三天。想看看没有天花板的地方。”",
+      "fareBonus": 16
+    },
+    {
+      "id": "ord_leo_term_firstlook",
+      "from": "earth_leo",
+      "to": "earth_terminator_orbit",
+      "title": "零号船坞 → 晨昏线：第一次看自己的城市",
+      "client": "地勤实习生 · 小满",
+      "quote": "“第一次从天上看自己住的城市，别飞太快。”",
+      "fareBonus": 22
+    },
+    {
+      "id": "ord_leo_term_oranges",
+      "from": "earth_leo",
+      "to": "earth_terminator_orbit",
+      "title": "零号船坞 → 晨昏线：带了两个橘子",
+      "client": "食堂阿姨 · 秦姨",
+      "quote": "“带了两个橘子，分你一个。看完了就早点回去睡。”",
+      "fareBonus": 12
+    },
+    {
+      "id": "ord_tq_far_notifications",
+      "from": "moon_tranquility",
+      "to": "moon_far_side",
+      "title": "静海 → 月背：关掉提醒的人",
+      "client": "广告公司文案 · 林澈",
+      "quote": "“我刚把地球的消息提醒全关了。今晚谁也别想找到我。”",
+      "fareBonus": 20
+    },
+    {
+      "id": "ord_tq_far_signal",
+      "from": "moon_tranquility",
+      "to": "moon_far_side",
+      "title": "静海 → 月背：去没信号的地方",
+      "client": "夜班电台主播 · 苏眠",
+      "quote": "“到背面就彻底没信号了吧？那就好。”",
+      "fareBonus": 18
+    },
+    {
+      "id": "ord_tq_far_quiet",
+      "from": "moon_tranquility",
+      "to": "moon_far_side",
+      "title": "静海 → 月背：想安静一晚的人",
+      "client": "被群聊追着跑的产品经理 · 阿哲",
+      "quote": "“频道播报一停，世界终于安静了。就这一段，别叫我。”",
+      "fareBonus": 22
+    },
+    {
+      "id": "ord_tq_far_chestnuts",
+      "from": "moon_tranquility",
+      "to": "moon_far_side",
+      "title": "静海 → 月背：带了半袋冷栗子",
+      "client": "探亲回来的月面厨师 · 乔姨",
+      "quote": "“带了半袋冷掉的糖炒栗子，到背面再吃。你吃不吃？”",
+      "fareBonus": 12
+    },
+    {
+      "id": "ord_tq_mars_bluesunset",
+      "from": "moon_tranquility",
+      "to": "mars_olympus",
+      "title": "静海 → 奥林匹斯：想看一眼蓝色日落",
+      "client": "火星矿区机修工 · 尹向北",
+      "quote": "“在矿上待了七年，眼里全是锈红。就想看一眼火星的蓝日落，听说是地球天空的颜色。”",
+      "fareBonus": 120
+    },
+    {
+      "id": "ord_tq_mars_shift",
+      "from": "moon_tranquility",
+      "to": "mars_olympus",
+      "title": "静海 → 奥林匹斯：尘暴季换班",
+      "client": "尘暴季值守员 · 何勖",
+      "quote": "“轮值表换到奥林匹斯了。走之前，让我在静海多看一眼地球再上路。”",
+      "fareBonus": 90
+    },
+    {
+      "id": "ord_tq_mars_daughter",
+      "from": "moon_tranquility",
+      "to": "mars_olympus",
+      "title": "静海 → 奥林匹斯：去看女儿的气象站",
+      "client": "矿区食堂 · 麦禾",
+      "quote": "“女儿在奥林匹斯做气象观测，两年没回家了。这回我带了静海的土给她。”",
+      "fareBonus": 80
+    },
+    {
+      "id": "ord_tq_mars_firstjob",
+      "from": "moon_tranquility",
+      "to": "mars_olympus",
+      "title": "静海 → 奥林匹斯：第一份矿区合同",
+      "client": "刚签下的钻机学徒 · 阿犁",
+      "quote": "“第一次出这么远的门。家里人说火星没有蓝天空，我想自己去看一眼。”",
+      "fareBonus": 70
+    }
+  ],
+  "visuals": {
+    "bodies": [
+      {
+        "block": "earth_city_lights",
+        "body": "earth",
+        "atmosphere": "0xFF63E6FF"
+      },
+      {
+        "block": "rocky_crater",
+        "body": "moon"
+      },
+      {
+        "block": "rocky_crater",
+        "body": "mars",
+        "color": "0xFFB4552B"
+      },
+      {
+        "block": "blue_sunset_rim",
+        "body": "mars",
+        "atmosphere": "0xFF6FA8FF"
+      }
+    ],
+    "windowGlow": {
+      "node": "mars_olympus",
+      "color": "0xFFB4552B",
+      "from": 0.62,
+      "strength": 0.32
+    },
+    "environments": [
+      {
+        "block": "radio_silence",
+        "from": 0.5,
+        "to": 1.0,
+        "node": "moon_far_side"
+      }
+    ],
+    "arrival": {
+      "lookBack": true,
+      "label": "回望太阳"
+    }
+  },
+  "scope": "solar"
+}

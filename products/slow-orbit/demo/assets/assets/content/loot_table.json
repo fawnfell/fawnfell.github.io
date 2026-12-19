@@ -1,0 +1,405 @@
+{
+  "schemaVersion": 1,
+  "byTier": {
+    "innerSolar": [
+      {
+        "material": "scrap",
+        "min": 6,
+        "max": 14,
+        "weight": 10
+      },
+      {
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 5,
+        "weight": 6
+      },
+      {
+        "material": "mliFoil",
+        "min": 1,
+        "max": 3,
+        "weight": 5
+      },
+      {
+        "material": "propellant",
+        "min": 1,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "regolith",
+        "min": 2,
+        "max": 6,
+        "weight": 3
+      }
+    ],
+    "outerSolar": [
+      {
+        "material": "scrap",
+        "min": 5,
+        "max": 11,
+        "weight": 8
+      },
+      {
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 6,
+        "weight": 5
+      },
+      {
+        "material": "ice",
+        "min": 3,
+        "max": 8,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 1,
+        "max": 3,
+        "weight": 4
+      },
+      {
+        "material": "propellant",
+        "min": 1,
+        "max": 3,
+        "weight": 3
+      },
+      {
+        "material": "rareMetal",
+        "min": 1,
+        "max": 3,
+        "weight": 2
+      }
+    ],
+    "nearStar": [
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 6,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 5,
+        "weight": 5
+      },
+      {
+        "material": "scrap",
+        "min": 3,
+        "max": 8,
+        "weight": 4
+      },
+      {
+        "material": "alloyPlate",
+        "min": 1,
+        "max": 4,
+        "weight": 3
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 1,
+        "weight": 1
+      }
+    ],
+    "deepSpace": [
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 6,
+        "weight": 5
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 2,
+        "weight": 2
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 5,
+        "weight": 4
+      },
+      {
+        "material": "alloyPlate",
+        "min": 1,
+        "max": 3,
+        "weight": 2
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 6,
+        "weight": 2
+      }
+    ]
+  },
+  "nodeOverrides": {
+    "earth_leo": [
+      {
+        "material": "mliFoil",
+        "min": 2,
+        "max": 5,
+        "weight": 6
+      },
+      {
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "scrap",
+        "min": 4,
+        "max": 9,
+        "weight": 5
+      },
+      {
+        "material": "propellant",
+        "min": 1,
+        "max": 2,
+        "weight": 2
+      }
+    ],
+    "moon_tranquility": [
+      {
+        "material": "regolith",
+        "min": 4,
+        "max": 10,
+        "weight": 9
+      },
+      {
+        "material": "mliFoil",
+        "min": 1,
+        "max": 3,
+        "weight": 3
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      }
+    ],
+    "mars_olympus": [
+      {
+        "material": "alloyPlate",
+        "min": 3,
+        "max": 7,
+        "weight": 7
+      },
+      {
+        "material": "scrap",
+        "min": 4,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "regolith",
+        "min": 2,
+        "max": 6,
+        "weight": 4
+      },
+      {
+        "material": "propellant",
+        "min": 1,
+        "max": 3,
+        "weight": 2
+      }
+    ],
+    "ceres_belt_station": [
+      {
+        "material": "ice",
+        "min": 3,
+        "max": 8,
+        "weight": 9
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 5,
+        "weight": 7
+      },
+      {
+        "material": "regolith",
+        "min": 2,
+        "max": 5,
+        "weight": 4
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 6,
+        "weight": 3
+      }
+    ],
+    "jupiter_cloudtops": [
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 5,
+        "weight": 8
+      },
+      {
+        "material": "propellant",
+        "min": 2,
+        "max": 5,
+        "weight": 5
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      }
+    ],
+    "europa_ice_orbit": [
+      {
+        "material": "ice",
+        "min": 4,
+        "max": 9,
+        "weight": 8
+      },
+      {
+        "material": "crystal",
+        "min": 1,
+        "max": 4,
+        "weight": 5
+      },
+      {
+        "material": "rareMetal",
+        "min": 1,
+        "max": 2,
+        "weight": 2
+      }
+    ],
+    "saturn_ring_gap": [
+      {
+        "material": "ice",
+        "min": 5,
+        "max": 11,
+        "weight": 9
+      },
+      {
+        "material": "crystal",
+        "min": 1,
+        "max": 3,
+        "weight": 4
+      },
+      {
+        "material": "rareMetal",
+        "min": 1,
+        "max": 2,
+        "weight": 2
+      }
+    ],
+    "titan_haze_orbit": [
+      {
+        "material": "propellant",
+        "min": 3,
+        "max": 7,
+        "weight": 8
+      },
+      {
+        "material": "ice",
+        "min": 2,
+        "max": 5,
+        "weight": 4
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 4,
+        "weight": 3
+      }
+    ],
+    "pluto_kuiper_outpost": [
+      {
+        "material": "ice",
+        "min": 3,
+        "max": 7,
+        "weight": 7
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 6,
+        "weight": 6
+      },
+      {
+        "material": "scrap",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      }
+    ],
+    "proxima_port": [
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 5,
+        "weight": 5
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 5,
+        "weight": 4
+      },
+      {
+        "material": "scrap",
+        "min": 3,
+        "max": 7,
+        "weight": 4
+      },
+      {
+        "material": "alloyPlate",
+        "min": 1,
+        "max": 3,
+        "weight": 2
+      }
+    ],
+    "sirius_port": [
+      {
+        "material": "crystal",
+        "min": 3,
+        "max": 6,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 2,
+        "max": 5,
+        "weight": 5
+      },
+      {
+        "material": "alloyPlate",
+        "min": 1,
+        "max": 3,
+        "weight": 3
+      }
+    ],
+    "vega_port": [
+      {
+        "material": "crystal",
+        "min": 3,
+        "max": 7,
+        "weight": 7
+      },
+      {
+        "material": "rareMetal",
+        "min": 1,
+        "max": 4,
+        "weight": 3
+      },
+      {
+        "material": "alloyPlate",
+        "min": 1,
+        "max": 3,
+        "weight": 3
+      }
+    ]
+  }
+}

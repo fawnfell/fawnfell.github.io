@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/products/slow-orbit/demo/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Slow Orbit is a calm focus timer set in orbit: drift past planets, stargaze, and work to a quiet cockpit soundscape.">
+  <meta name="theme-color" content="#050811">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Slow Orbit">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Slow Orbit — Orbital Focus & Stargazing</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #050811;
+      min-height: 100%;
+    }
+    #slow-orbit-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background: #050811;
+      color: #EDE9DF;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      pointer-events: none;
+      -webkit-user-select: none;
+      user-select: none;
+      opacity: 1;
+      transition: opacity 400ms ease;
+    }
+    #slow-orbit-loader.is-hidden {
+      opacity: 0;
+    }
+    #slow-orbit-loader .loader-mark {
+      color: #EDE9DF;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.5em;
+      padding-left: 0.5em;
+    }
+    #slow-orbit-loader .loader-line {
+      position: relative;
+      width: 104px;
+      height: 1px;
+      overflow: hidden;
+      background: rgba(138, 151, 166, 0.35);
+    }
+    #slow-orbit-loader .loader-line::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 34px;
+      background: #FFC24B;
+      animation: slow-orbit-scan 2.4s ease-in-out infinite;
+    }
+    #slow-orbit-loader .loader-note {
+      color: #8A97A6;
+      font-size: 10px;
+      letter-spacing: 0.3em;
+      padding-left: 0.3em;
+      text-transform: uppercase;
+    }
+    @keyframes slow-orbit-scan {
+      0% { transform: translateX(-36px); opacity: 0; }
+      25% { opacity: 1; }
+      75% { opacity: 1; }
+      100% { transform: translateX(106px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #slow-orbit-loader .loader-line::after {
+        animation: none;
+        opacity: 0.8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="slow-orbit-loader" role="status" aria-label="Loading Slow Orbit">
+    <div class="loader-mark">SLOW ORBIT</div>
+    <div class="loader-line"></div>
+    <div class="loader-note">Entering orbit</div>
+  </div>
+  <script>
+    (function () {
+      var loader = document.getElementById('slow-orbit-loader');
+      if (!loader) return;
+      var removed = false;
+      function removeLoader() {
+        if (removed) return;
+        removed = true;
+        if (loader.parentNode) loader.parentNode.removeChild(loader);
+      }
+      window.addEventListener('flutter-first-frame', function () {
+        loader.classList.add('is-hidden');
+        // Guarantee the overlay leaves the DOM even if the transition never
+        // fires (hidden tabs, interrupted animations).
+        window.setTimeout(removeLoader, 800);
+      }, { once: true });
+    })();
+  </script>
+  <!--
+    Loaded sync, in this order, before flutter_bootstrap.js: the debug web
+    runner installs RequireJS (define.amd), and the Emscripten UMD wrapper
+    inside libflutter_soloud_plugin.js would register an anonymous AMD module
+    and raise "Mismatched anonymous define()". Running both before the Flutter
+    bootstrap keeps them in the global-script path, so release and debug web
+    both get the same Module_soloud global.
+  -->
+  <script src="assets/packages/flutter_soloud/web/libflutter_soloud_plugin.js"></script>
+  <script src="assets/packages/flutter_soloud/web/init_module.dart.js"></script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

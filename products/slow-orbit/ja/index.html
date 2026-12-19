@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell</title>
+  <meta name="description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <link rel="canonical" href="https://fawnfell.com/products/slow-orbit/ja/">
+  <link rel="alternate" hreflang="en" href="https://fawnfell.com/products/slow-orbit/">
+  <link rel="alternate" hreflang="ja" href="https://fawnfell.com/products/slow-orbit/ja/">
+  <link rel="alternate" hreflang="ko" href="https://fawnfell.com/products/slow-orbit/ko/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/products/slow-orbit/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://fawnfell.com/products/slow-orbit/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130b">
+  <script src="/assets/i18n-nav.js?v=20261130a"></script>
+  <style>
+    /* Slow Orbit — page-local deep-space theme (does not modify global style.css) */
+    .banner-deckle.banner-so {
+      background-color: #070B12;
+      background-image:
+        radial-gradient(1.2px 1.2px at 24px 36px, rgba(255,255,255,.72) 50%, transparent 51%),
+        radial-gradient(1px 1px at 118px 142px, rgba(196,222,255,.55) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 212px 74px, rgba(255,255,255,.62) 50%, transparent 51%),
+        radial-gradient(1px 1px at 306px 198px, rgba(255,226,186,.55) 50%, transparent 51%),
+        radial-gradient(1px 1px at 62px 256px, rgba(255,255,255,.45) 50%, transparent 51%),
+        radial-gradient(1.4px 1.4px at 380px 128px, rgba(196,222,255,.5) 50%, transparent 51%),
+        radial-gradient(70% 90% at 84% 28%, rgba(40,96,140,.40), transparent 72%),
+        radial-gradient(55% 70% at 8% 100%, rgba(196,140,72,.16), transparent 72%),
+        linear-gradient(155deg, #0B1424 0%, #070C15 52%, #04070D 100%);
+      background-size: 420px 320px, 420px 320px, 420px 320px, 420px 320px, 420px 320px, 420px 320px, 100% 100%, 100% 100%, 100% 100%;
+    }
+    .banner-so::before {
+      background: linear-gradient(95deg, rgba(6,10,18,.94) 0%, rgba(6,10,18,.80) 42%, rgba(6,10,18,.24) 70%, transparent 100%);
+    }
+    .banner-so .banner-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: clamp(1rem, 4vw, 3rem);
+      padding-block: 2.6rem 3.2rem;
+    }
+    .banner-so .banner-copy { max-inline-size: 560px; }
+    .banner-so .eyebrow { color: #E6BE84; }
+    .banner-so .lead { color: rgba(238,242,248,.92); }
+    .banner-so .so-hero-art { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+    .banner-so .so-hero-art img {
+      display: block; inline-size: auto; border-radius: 22px;
+      border: 1px solid rgba(190, 222, 240, .28);
+      box-shadow: 0 24px 56px rgba(0,0,0,.55), 0 0 46px rgba(64,146,186,.16);
+    }
+    .banner-so .so-hero-art img:first-child { block-size: clamp(210px, 26vw, 310px); transform: translateY(12px) rotate(-2.5deg); opacity: .94; }
+    .banner-so .so-hero-art img:last-child { block-size: clamp(240px, 30vw, 356px); transform: rotate(2deg); }
+    .banner-so .so-badge {
+      display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 .55rem;
+      padding: .28rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 600;
+      color: #E9CC9A; background: rgba(8, 14, 24, .62); border: 1px solid rgba(227, 180, 105, .42);
+    }
+    .banner-so .btn-banner-primary { background: #E0A659; border-color: #E0A659; color: #14100A; }
+    .banner-so .btn-banner-ghost { border-color: rgba(238, 242, 248, .34); color: #F4F1E8; background: rgba(8, 14, 24, .55); }
+    .shot-rail.so-shots .phone-frame { aspect-ratio: 540 / 1169; border-radius: 24px; border-color: #232A36; background: #0A0F16; }
+    .shot-rail.so-shots .phone-frame img { object-fit: cover; }
+    .so-note { margin: .8rem 0 0; font-size: .86rem; color: rgba(232,238,246,.78); }
+    .so-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 640px) {
+      .so-features { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .banner-so .banner-inner { grid-template-columns: minmax(0, 1fr); padding-block: 2rem 2.4rem; }
+      .banner-so .so-hero-art { display: none; }
+    }
+    /* T1.4 — page-local Japanese typography hardening (does not modify global style.css) */
+    main h1,
+    main h2,
+    main h3,
+    main summary {
+      text-wrap: balance;
+      overflow-wrap: break-word;
+    }
+    main p,
+    main li,
+    main td,
+    main th,
+    main figcaption,
+    .banner-so .so-note {
+      text-wrap: pretty;
+      overflow-wrap: break-word;
+    }
+    main h1,
+    main h2,
+    main h3,
+    main p,
+    main li,
+    main td,
+    main th,
+    main summary,
+    main figcaption {
+      line-break: strict;
+    }
+    @supports (word-break: auto-phrase) {
+      main h1,
+      main h2,
+      main h3,
+      main p,
+      main li,
+      main td,
+      main th,
+      main summary,
+      main figcaption {
+        word-break: auto-phrase;
+      }
+    }
+    .so-nb { white-space: nowrap; }
+    .banner-so .title-main,
+    .banner-so .title-sep { white-space: nowrap; }
+    .banner-so h1 {
+      font-size: clamp(1.55rem, 4.4vw, 2.35rem);
+      line-height: 1.28;
+    }
+    .banner-so h1 .title-sub {
+      font-size: clamp(0.98rem, 1.7vw, 1.28rem);
+      line-height: 1.45;
+      text-wrap: pretty;
+      overflow-wrap: anywhere;
+    }
+    .banner-so h1 .title-sep { font-size: clamp(0.98rem, 1.7vw, 1.28rem); }
+    .banner-so .so-badge {
+      max-inline-size: 100%;
+      white-space: normal;
+      flex-wrap: wrap;
+    }
+    .banner-so .eyebrow { line-height: 1.7; }
+    .main-body h2 {
+      font-size: clamp(1.22rem, 2.4vw, 1.35rem);
+      line-height: 1.45;
+    }
+    @media (max-width: 720px) {
+      .banner-so h1 { font-size: clamp(1.45rem, 6vw, 1.85rem); }
+      .banner-so h1 .title-sep { display: none; }
+      .banner-so h1 .title-sub {
+        display: block;
+        margin-block-start: 0.35rem;
+        font-size: clamp(0.92rem, 3.5vw, 1.05rem);
+        line-height: 1.5;
+        overflow-wrap: break-word;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Slow Orbit",
+        "operatingSystem": "iOS, Web",
+        "applicationCategory": "ProductivityApplication",
+        "description": "Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。",
+        "inLanguage": ["en", "ja", "ko", "zh-Hant", "zh-Hans"],
+        "url": "https://fawnfell.com/products/slow-orbit/ja/",
+        "image": "https://fawnfell.com/assets/brand/og-slow-orbit.jpg",
+        "featureList": [
+          "J2000 星表に基づく12,000以上の恒星と深空の星雲を天球座標どおりに描画",
+          "船内の環境音とアンビエント音楽を独立して重ねるデュアルトラック・ミキサー",
+          "OLED ディープディムとゼロブラーUI、任意のロック画面・バックグラウンド再生",
+          "集中フライトで持ち帰った資材によるドック修理とサルベージ・ループ"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Slow Orbit",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/ja/"
+          },
+          {
+            "@type": "Offer",
+            "name": "船室サウンドパック",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "category": "買い切り（非消耗型）アプリ内課金"
+          },
+          {
+            "@type": "Offer",
+            "name": "深宇宙ライフタイムパス",
+            "price": "9.99",
+            "priceCurrency": "USD",
+            "category": "買い切り（非消耗型）アプリ内課金"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Slow Orbit にサブスクはありません。1日休んでも罰則はありますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。アプリ本体は無料で、有料オプションは Apple App Store で購入できる2種類の買い切りだけ：船室サウンドパック（$3.99）と深宇宙ライフタイムパス（$9.99）。休んだ日があっても記録がリセットされたり期限切れになったりすることはなく、集中セッションはそのまま残ります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Slow Orbit は一般的なポモドーロタイマーやホワイトノイズアプリと何が違いますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit は、25分・45分のポモドーロ集中タイマーに、J2000 星表に基づく12,000以上の実在する恒星を天球座標どおりに描いた星空を組み合わせています。作業中は、本物の恒星と深空の星雲が窓の外をゆっくり流れます。船内の環境音（Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth など）とアンビエント音楽を重ねるデュアルトラック・ミキサーを備え、集中を終えると回収した資材がドック修理に活かされます。連続記録やバッジで競う仕組みはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "無料版と、$3.99・$9.99 の買い切りには何が含まれますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "無料版には、集中タイマー一式、時代I（内太陽系）の航路、ドック修理、Hull Hum（エンジン音）と Viewport Rain（窓の雨）の2種のサウンドスケープが含まれます。船室サウンドパック（$3.99・買い切り）は全15種のデュアルトラック環境音＆音楽ループを解放し、深宇宙ライフタイムパス（$9.99・買い切り）は全15種のサウンドスケープ、造船所の全4時代、全5航路パック、今後の追加要素をすべて解放します。どちらも Apple App Store で決済される買い切り（非消耗型）のアプリ内課金で、サブスクはありません。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "オフラインでも使えますか？集中の記録はどこに保存されますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit はローカルファーストです。読み込み後の基本の集中タイマーと星空は、アカウントやクラウド同期、ネットワーク接続なしで動作します。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。任意の購入は Apple App Store で決済され、RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証します。ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくはプライバシーポリシーをご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Web 体験版と iOS 完全版の違いは何ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Web 体験版では、基本の集中タイマーと J2000 星表に基づく実在の星空をブラウザですぐに体験できます。?lang=en、?lang=ja、?lang=ko、?lang=zh-tw で表示言語を切り替えられます。iOS 完全版では、さらにロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED ディープディム表示、Apple App Store での買い切り購入、今後の追加要素が加わります。iOS 完全版は現在 App Store 配信に向けて準備中です。今すぐ無料の Web 体験版をお試しください。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fawnfell">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:title" content="Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell">
+  <meta property="og:description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <meta property="og:url" content="https://fawnfell.com/products/slow-orbit/ja/">
+  <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell">
+  <meta name="twitter:description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <!-- End Open Graph & Twitter Card -->
+<!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a href="#main-content" class="skip-link">本文へ移動</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ja/">
+        <svg class="brand-mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect width="120" height="120" rx="28" fill="#284638"/>
+          <circle cx="60" cy="60" r="42" fill="#f7f2e8" fill-opacity="0.08" stroke="#e0b36a" stroke-opacity="0.45" stroke-width="2"/>
+          <path d="M24 84 C44 76, 76 76, 96 84" stroke="#e0b36a" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="42" cy="34" r="4" fill="#e0b36a"/>
+          <path fill="#f7f2e8" d="M 39 58 C 42 54, 48 54, 57 54 C 61 54, 65 51, 68 44 L 72 34 C 70 30, 71 25, 73 22 C 74 25, 75 28, 76 31 C 78 27, 81 24, 83 24 C 83 28, 82 32, 80 34 L 87 37 C 88 38, 87 40, 84 41 L 77 41 L 75 54 C 75 59, 72 63, 70 66 L 77 83 L 73 84 L 66 67 L 64 84 L 60 84 L 61 67 C 56 67, 51 67, 48 66 L 45 84 L 41 84 L 43 66 L 36 82 L 33 80 L 38 63 C 36 60, 35 56, 37 53 C 39 54, 40 56, 39 58 Z"/>
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-wordmark">Fawnfell<span class="brand-dot" aria-hidden="true">.</span></span>
+          <span class="brand-sub" aria-hidden="true">Independent Studio</span>
+        </span>
+      </a>
+      <nav aria-label="メインナビゲーション">
+        <ul class="nav-links">
+          <li><a href="/ja/">スタジオ</a></li>
+          <li><a href="/products/ja/">プロダクト</a></li>
+          <li><a href="/products/slow-orbit/ja/" aria-current="page">Slow Orbit</a></li>
+          <li><a href="/products/slow-orbit/support/">サポート</a></li>
+        </ul>
+      </nav>
+      <div class="lang-picker">
+        <button type="button" class="lang-btn" popovertarget="lang-menu" aria-label="言語切替">
+          <span aria-hidden="true">🌐</span><span>日本語</span><span aria-hidden="true">▾</span>
+        </button>
+        <div id="lang-menu" class="lang-menu" popover="auto" aria-label="言語切替">
+          <a href="/products/slow-orbit/" hreflang="en" data-set-lang="en">English</a>
+          <a href="/products/slow-orbit/ja/" hreflang="ja" data-set-lang="ja" aria-current="page">日本語</a>
+          <a href="/products/slow-orbit/ko/" hreflang="ko" data-set-lang="ko">한국어</a>
+          <a href="/products/slow-orbit/zh-tw/" hreflang="zh-Hant" data-set-lang="zh-Hant">繁體中文</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="banner-page">
+    <div class="banner-deckle-wrap">
+      <section class="banner-deckle banner-so">
+        <div class="wrap banner-inner">
+          <div class="banner-copy">
+            <p class="eyebrow"><span class="keep-case">iOS</span> · App Store にてまもなく配信 · Web 体験版公開中</p>
+            <h1><span class="title-main">Slow Orbit</span><span class="title-sep" aria-hidden="true"> — </span><span class="title-sub">星空と<span class="so-nb">ホワイトノイズ</span>の宇宙<span class="so-nb">ポモドーロタイマー</span></span></h1>
+            <p class="lead">本物の星空を眺めながら、25分・45分のポモドーロで深く集中する。Slow Orbit は、J2000 星表に基づく12,000以上の実在する恒星が窓の外を流れる、勉強や作業のための静かな宇宙ポモドーロタイマーです。船内の環境音とアンビエント音楽を重ねられる<span class="so-nb">デュアルトラック・ミキサー</span>、OLED ディープディム表示、サブスクなしの買い切りアンロックも備えています。</p>
+            <p class="so-badge">iOS版 · App Store にてまもなく配信</p>
+            <div class="cta-row">
+              <a class="btn btn-banner-primary" href="/products/slow-orbit/demo/?lang=ja">Web 体験版を試す（無料）</a>
+              <a class="btn btn-banner-ghost" href="#unlocks">無料版と買い切りを比較</a>
+              <a class="btn btn-banner-ghost" href="/products/slow-orbit/support/">サポート</a>
+              <a class="btn btn-banner-ghost" href="/products/slow-orbit/privacy/">プライバシーポリシー</a>
+            </div>
+            <p class="so-note">アカウント不要・広告なし・サブスクなし。今すぐブラウザで試せます。iOS版は App Store 配信に向けて準備中です。</p>
+          </div>
+          <div class="so-hero-art" aria-hidden="true">
+            <img src="/assets/screenshots/slow-orbit/03_cockpit_cruise.webp" alt="" width="540" height="1169" decoding="async">
+            <img src="/assets/screenshots/slow-orbit/08_starmap.webp" alt="" width="540" height="1169" decoding="async">
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap main-body">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="/ja/">スタジオ</a></li>
+          <li><a href="/products/ja/">プロダクト</a></li>
+          <li aria-current="page">Slow Orbit</li>
+        </ol>
+      </nav>
+
+      <section id="screenshots">
+        <h2>Slow Orbit の画面プレビュー（実機<span class="so-nb">スクリーンショット</span> 6枚）</h2>
+        <p>ドックでの修理、打ち上げ準備、静かな集中航行、デュアルトラックのキャビン音響ミキサー、帰還と回収、そして J2000 星表の実星図まで。Slow Orbit の6画面は、スマホでは横にスワイプしてご覧いただけます。</p>
+        <div class="icon-strip">
+          <figure class="icon-card">
+            <div class="app-icon-squircle">
+              <img src="/assets/icons/slow-orbit/icon.webp" alt="Slow Orbit アプリアイコン：金色の軌道リングと暗い惑星、青く光る地平線" width="256" height="256" loading="lazy">
+            </div>
+            <figcaption>iOS版 Slow Orbit・App Store にてまもなく配信</figcaption>
+          </figure>
+        </div>
+        <div class="shot-rail so-shots" role="region" aria-label="Slow Orbit アプリ画面ギャラリー" tabindex="0">
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/01_drydock.webp" alt="Slow Orbit のドック画面：軌道ドック内で修理中の宇宙船、Build Main Truss の工程と Launch ボタン" width="540" height="1169">
+            </div>
+            <figcaption><strong>01 · ドック</strong>集中フライトの合間に船を修理・整備</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/02_launch.webp" alt="Slow Orbit の打ち上げ画面：集中時間と目的地の選択、HOLD TO IGNITE、Scenic／Haul モード" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>02 · 打ち上げ</strong>時間と目的地を選び、HOLD TO IGNITE で出発</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/03_cockpit_cruise.webp" alt="Slow Orbit の航海画面：集中フライト中、窓の外に実在の星と惑星が広がる" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>03 · 航海</strong>実在の星と惑星を眺める静かな集中航行</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/04_soundscape_sheet.webp" alt="Slow Orbit のキャビン音響ミキサー：Hull Hum／Viewport Rain／Night Thunder／Cabin Hearth の環境音と Deep Drift／Nebula Glow の音楽、ロック画面スイッチ" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>04 · キャビン音響ミキサー</strong>環境音と音楽を独立した2トラックでミックス</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/06_arrival_and_loot.webp" alt="Slow Orbit の帰還・回収画面：集中フライト後に回収した Scrap／Regolith／Alloy Plate を示す Salvage Manifest" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>05 · 帰還と回収</strong>Scrap・Regolith・Alloy Plate を持ち帰る</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/08_starmap.webp" alt="Slow Orbit の星図：M45 Alcyone などJ2000の実星表を表示" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>06 · 星図</strong>J2000の実星表と星雲を天球座標どおりに描画</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>静かな集中のための4つの工夫</h2>
+        <p>Slow Orbit のすべての要素は、ノイズを減らし、深い作業を静かな航行のように感じられるよう調整されています。</p>
+        <div class="grid-cards so-features">
+          <article class="card">
+            <div><span class="tag">星空</span><h3>実在のJ2000星表</h3></div>
+            <p>12,000以上の実在する恒星と深空の星雲を、天球座標どおりに描画。窓の外を流れる星空は、実際の夜空のようにゆっくりと動きます。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">キャビン音響</span><h3><span class="so-nb">デュアルトラック・ミキサー</span></h3></div>
+            <p>Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth といった船内の環境音と、穏やかなアンビエント音楽を2つの独立トラックでミックス。各サウンドスケープは固有のデュアルトラック・ループです。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">OLED・バッテリー</span><h3>OLED にやさしい省電力設計</h3></div>
+            <p>無操作時は自動でディープディム表示に切り替わり、UI はゼロブラー。画面ロック中も船内の環境音を聴き続けられる任意のバックグラウンド再生に対応しています。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">ドックの循環</span><h3>やさしい成長ループ</h3></div>
+            <p>集中フライトを終えると軌道から資材を持ち帰り、ドックで船を修復・装備できます。SNS のタイムラインも連続記録の罰則もなく、急かされることはありません。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="unlocks">
+        <h2>無料で使える・任意の買い切り<span class="so-nb">アンロック</span></h2>
+        <p>Slow Orbit の基本機能はずっと無料です。Hull Hum と Viewport Rain の2種のサウンドスケープ、集中タイマー、時代I（内太陽系）の航路、ドック修理を無料で使えます。もっと多くのサウンドスケープや時代、航路を解放したいときだけ、2種類の買い切りアップグレードを選べます。サブスクなし・アカウント不要・広告なしです。</p>
+        <div class="table-wrapper" role="region" aria-labelledby="unlocks-caption" tabindex="0">
+          <table>
+            <caption id="unlocks-caption">Slow Orbit 機能比較：無料版・船室サウンドパック・深宇宙ライフタイムパス</caption>
+            <thead>
+              <tr>
+                <th>機能</th>
+                <th>無料版</th>
+                <th>船室サウンドパック（$3.99・買い切り）</th>
+                <th>深宇宙ライフタイムパス（$9.99・買い切り）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>集中タイマー＆航路</th>
+                <td data-label="無料版">集中タイマー一式＋時代I（内太陽系）航路</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">無料版と同じ</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">無料版＋全5航路パック</td>
+              </tr>
+              <tr>
+                <th>サウンドスケープ＆音楽</th>
+                <td data-label="無料版">Hull Hum／Viewport Rain の2種</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">全15種のデュアルトラック環境音＆音楽ループ</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">全15種のサウンドスケープ</td>
+              </tr>
+              <tr>
+                <th>ドック＆造船所</th>
+                <td data-label="無料版">ドック修理</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">ドック修理</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">造船所の全4時代</td>
+              </tr>
+              <tr>
+                <th>今後の追加要素</th>
+                <td data-label="無料版">—</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">—</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">対象</td>
+              </tr>
+              <tr>
+                <th>課金方式</th>
+                <td data-label="無料版">ずっと無料</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">買い切り・非消耗型（Apple App Store）</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">買い切り・非消耗型（Apple App Store）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="font-size:0.85rem;margin-top:0.65rem;">※ 表示価格は米ドル建ての参考価格です。各地域の App Store 価格は、税金や為替レートにより変動する場合があります。サブスクはありません。購入の復元には、購入時と同じ Apple ID が必要です。</p>
+        <div class="cta-row" style="margin-top:1.15rem;">
+          <a class="btn btn-primary" href="/products/slow-orbit/demo/?lang=ja">Web 体験版を試す（無料）</a>
+          <a class="btn" href="/products/slow-orbit/support/">サポート・購入の復元</a>
+          <a class="btn" href="/products/slow-orbit/privacy/">プライバシーポリシー</a>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2><span class="so-nb">プライバシー・バイ・デザイン</span></h2>
+        <p>Slow Orbit はローカルファーストです。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。</p>
+        <p>任意の購入は Apple App Store で決済されます。RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証し、ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは<a href="/products/slow-orbit/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+      </section>
+
+      <section id="faq">
+        <h2>よくある質問</h2>
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>Slow Orbit にサブスクはありません。1日休んでも罰則はありますか？</summary>
+            <p>Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。アプリ本体は無料で、有料オプションは Apple App Store で購入できる2種類の買い切りだけ：船室サウンドパック（$3.99）と深宇宙ライフタイムパス（$9.99）。休んだ日があっても記録がリセットされたり期限切れになったりすることはなく、集中セッションはそのまま残ります。</p>
+          </details>
+          <details name="faq">
+            <summary>Slow Orbit は一般的なポモドーロタイマーやホワイトノイズアプリと何が違いますか？</summary>
+            <p>Slow Orbit は、25分・45分のポモドーロ集中タイマーに、J2000 星表に基づく12,000以上の実在する恒星を天球座標どおりに描いた星空を組み合わせています。作業中は、本物の恒星と深空の星雲が窓の外をゆっくり流れます。船内の環境音（Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth など）とアンビエント音楽を重ねるデュアルトラック・ミキサーを備え、集中を終えると回収した資材がドック修理に活かされます。連続記録やバッジで競う仕組みはありません。</p>
+          </details>
+          <details name="faq">
+            <summary>無料版と、$3.99・$9.99 の買い切りには何が含まれますか？</summary>
+            <p>無料版には、集中タイマー一式、時代I（内太陽系）の航路、ドック修理、Hull Hum（エンジン音）と Viewport Rain（窓の雨）の2種のサウンドスケープが含まれます。船室サウンドパック（$3.99・買い切り）は全15種のデュアルトラック環境音＆音楽ループを解放し、深宇宙ライフタイムパス（$9.99・買い切り）は全15種のサウンドスケープ、造船所の全4時代、全5航路パック、今後の追加要素をすべて解放します。どちらも Apple App Store で決済される買い切り（非消耗型）のアプリ内課金で、サブスクはありません。</p>
+          </details>
+          <details name="faq">
+            <summary>オフラインでも使えますか？集中の記録はどこに保存されますか？</summary>
+            <p>Slow Orbit はローカルファーストです。読み込み後の基本の集中タイマーと星空は、アカウントやクラウド同期、ネットワーク接続なしで動作します。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。任意の購入は Apple App Store で決済され、RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証します。ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは<a href="/products/slow-orbit/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+          </details>
+          <details name="faq">
+            <summary>Web 体験版と iOS 完全版の違いは何ですか？</summary>
+            <p>Web 体験版では、基本の集中タイマーと J2000 星表に基づく実在の星空をブラウザですぐに体験できます。?lang=en、?lang=ja、?lang=ko、?lang=zh-tw で表示言語を切り替えられます。iOS 完全版では、さらにロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED ディープディム表示、Apple App Store での買い切り購入、今後の追加要素が加わります。iOS 完全版は現在 App Store 配信に向けて準備中です。今すぐ無料の <a href="/products/slow-orbit/demo/?lang=ja">Web 体験版</a>をお試しください。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="hero">
+        <h2>今夜、静かな軌道へ</h2>
+        <p>ブラウザで基本の集中タイマーと実在の星空を無料でお試しいただけます。アカウント不要・広告なし・サブスクなし。ロック画面再生と OLED ディープディムを備えた iOS 完全版は、App Store での配信に向けて準備を進めています。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/products/slow-orbit/demo/?lang=ja">Web 体験版を試す（無料）</a>
+          <a class="btn" href="/products/slow-orbit/support/">サポート</a>
+          <a class="btn" href="/products/slow-orbit/privacy/">プライバシーポリシー</a>
+          <a class="btn" href="/products/ja/">プロダクト一覧へ</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Fawnfell</span>
+      <span><a href="/products/ja/">プロダクト一覧</a> · <a href="/products/slow-orbit/support/">サポート</a> · <a href="/products/slow-orbit/privacy/">プライバシーポリシー</a> · <a href="https://github.com/fawnfell">GitHub</a> · <a href="mailto:fawnfell@gmail.com">fawnfell@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>

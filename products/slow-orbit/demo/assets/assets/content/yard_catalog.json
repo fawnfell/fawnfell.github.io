@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "proj_truss_liner",
+      "slot": "vessel",
+      "eraIndex": 1,
+      "stageId": "stage1_inner_solar",
+      "shipArtId": "interplanetary-truss-liner",
+      "hullCode": "A-03",
+      "displayName": "行星际桁架班轮",
+      "blurb": "真空里没有对流，散热只能靠板；化学推进剂吃掉六成体积。",
+      "createsVessel": true,
+      "unlocksYardTier": 1,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "scrap": 330,
+            "alloyPlate": 80
+          },
+          "credits": 0,
+          "share": 0.34,
+          "logLine": "主桁架合拢，焊缝还是热的。"
+        },
+        {
+          "id": "n_tank",
+          "kind": "fuelTank",
+          "name": "燃料球罐",
+          "order": 1,
+          "materials": {
+            "mliFoil": 110,
+            "propellant": 110
+          },
+          "credits": 0,
+          "share": 0.22,
+          "logLine": "球罐包上多层箔，像裹了一件皱银外套。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "太阳能翼",
+          "order": 2,
+          "materials": {
+            "alloyPlate": 165,
+            "scrap": 165
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "双翼展开，桁架在灯下投出细长的影子。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 3,
+          "materials": {
+            "regolith": 140,
+            "alloyPlate": 80
+          },
+          "credits": 0,
+          "share": 0.2,
+          "logLine": "八边形气闸咬合，密封测试一次过。"
+        }
+      ]
+    },
+    {
+      "id": "proj_ring_freighter",
+      "slot": "vessel",
+      "eraIndex": 2,
+      "stageId": "stage2_outer_system",
+      "shipArtId": "nuclear-ring-freighter-a",
+      "hullCode": "B-05",
+      "displayName": "核动力环形货船",
+      "blurb": "要坐电梯上天，船就得瘦；要进轿厢，宽度就有上限。",
+      "createsVessel": true,
+      "unlocksYardTier": 2,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 480,
+            "scrap": 480
+          },
+          "credits": 0,
+          "share": 0.28,
+          "logLine": "长轴贯通，整船第一次有了方向。"
+        },
+        {
+          "id": "n_tank",
+          "kind": "fuelTank",
+          "name": "屏蔽水箱",
+          "order": 1,
+          "materials": {
+            "ice": 520,
+            "mliFoil": 260
+          },
+          "credits": 0,
+          "share": 0.22,
+          "logLine": "水箱贴舱壁注满，辐射读数掉了一半。"
+        },
+        {
+          "id": "n_ring",
+          "kind": "driveRing",
+          "name": "离心推进环",
+          "order": 2,
+          "materials": {
+            "rareMetal": 370,
+            "alloyPlate": 335
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "环套上轴，试转第一圈时地面在震。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "散热翼",
+          "order": 3,
+          "materials": {
+            "ice": 370,
+            "alloyPlate": 260
+          },
+          "credits": 0,
+          "share": 0.14,
+          "logLine": "百叶张开，边缘被余热烤成暗红。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 4,
+          "materials": {
+            "rareMetal": 185,
+            "scrap": 260
+          },
+          "credits": 0,
+          "share": 0.12,
+          "logLine": "对接环合拢，船艏第一次能对上天顶港。"
+        }
+      ]
+    },
+    {
+      "id": "proj_dual_ring",
+      "slot": "vessel",
+      "eraIndex": 3,
+      "stageId": "stage3_interstellar",
+      "shipArtId": "antimatter-dual-ring-a",
+      "hullCode": "C-01",
+      "displayName": "反物质双环巡洋舰",
+      "blurb": "反应堆的辐射不会自己消失，只能靠质量挡。",
+      "createsVessel": true,
+      "unlocksYardTier": 3,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 1055,
+            "rareMetal": 495
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "主桁架落地，整座船坞的灯都压暗了一档。"
+        },
+        {
+          "id": "n_ring",
+          "kind": "driveRing",
+          "name": "双曲率环",
+          "order": 1,
+          "materials": {
+            "rareMetal": 805,
+            "crystal": 435
+          },
+          "credits": 0,
+          "share": 0.26,
+          "logLine": "第一道曲率环闭合，仪表全偏了一格。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "散热翼",
+          "order": 2,
+          "materials": {
+            "ice": 805,
+            "alloyPlate": 620
+          },
+          "credits": 0,
+          "share": 0.18,
+          "logLine": "翼面张开，热流被排进真空。"
+        },
+        {
+          "id": "n_mast",
+          "kind": "sensorMast",
+          "name": "传感器桅杆",
+          "order": 3,
+          "materials": {
+            "crystal": 495,
+            "alloyPlate": 435
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "桅杆立起，星表在屏上自己对齐了。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 4,
+          "materials": {
+            "crystal": 310,
+            "scrap": 495
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "气闸咬合，这艘船终于能离开这张图纸。"
+        }
+      ]
+    }
+  ],
+  "mechProjects": []
+}

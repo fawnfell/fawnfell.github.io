@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell</title>
+  <meta name="description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <link rel="canonical" href="https://fawnfell.com/products/slow-orbit/zh-tw/">
+  <link rel="alternate" hreflang="en" href="https://fawnfell.com/products/slow-orbit/">
+  <link rel="alternate" hreflang="ja" href="https://fawnfell.com/products/slow-orbit/ja/">
+  <link rel="alternate" hreflang="ko" href="https://fawnfell.com/products/slow-orbit/ko/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/products/slow-orbit/zh-tw/">
+  <link rel="alternate" hreflang="x-default" href="https://fawnfell.com/products/slow-orbit/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130b">
+  <script src="/assets/i18n-nav.js?v=20261130a"></script>
+  <style>
+    /* Slow Orbit — page-local deep-space theme (does not modify global style.css) */
+    .banner-deckle.banner-so {
+      background-color: #070B12;
+      background-image:
+        radial-gradient(1.2px 1.2px at 24px 36px, rgba(255,255,255,.72) 50%, transparent 51%),
+        radial-gradient(1px 1px at 118px 142px, rgba(196,222,255,.55) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 212px 74px, rgba(255,255,255,.62) 50%, transparent 51%),
+        radial-gradient(1px 1px at 306px 198px, rgba(255,226,186,.55) 50%, transparent 51%),
+        radial-gradient(1px 1px at 62px 256px, rgba(255,255,255,.45) 50%, transparent 51%),
+        radial-gradient(1.4px 1.4px at 380px 128px, rgba(196,222,255,.5) 50%, transparent 51%),
+        radial-gradient(70% 90% at 84% 28%, rgba(40,96,140,.40), transparent 72%),
+        radial-gradient(55% 70% at 8% 100%, rgba(196,140,72,.16), transparent 72%),
+        linear-gradient(155deg, #0B1424 0%, #070C15 52%, #04070D 100%);
+      background-size: 420px 320px, 420px 320px, 420px 320px, 420px 320px, 420px 320px, 420px 320px, 100% 100%, 100% 100%, 100% 100%;
+    }
+    .banner-so::before {
+      background: linear-gradient(95deg, rgba(6,10,18,.94) 0%, rgba(6,10,18,.80) 42%, rgba(6,10,18,.24) 70%, transparent 100%);
+    }
+    .banner-so .banner-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: clamp(1rem, 4vw, 3rem);
+      padding-block: 2.6rem 3.2rem;
+    }
+    .banner-so .banner-copy { max-inline-size: 560px; }
+    .banner-so .eyebrow { color: #E6BE84; }
+    .banner-so .lead { color: rgba(238,242,248,.92); }
+    .banner-so .so-hero-art { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+    .banner-so .so-hero-art img {
+      display: block; inline-size: auto; border-radius: 22px;
+      border: 1px solid rgba(190, 222, 240, .28);
+      box-shadow: 0 24px 56px rgba(0,0,0,.55), 0 0 46px rgba(64,146,186,.16);
+    }
+    .banner-so .so-hero-art img:first-child { block-size: clamp(210px, 26vw, 310px); transform: translateY(12px) rotate(-2.5deg); opacity: .94; }
+    .banner-so .so-hero-art img:last-child { block-size: clamp(240px, 30vw, 356px); transform: rotate(2deg); }
+    .banner-so .so-badge {
+      display: inline-flex; align-items: center; gap: .4rem; margin: 0 0 .55rem;
+      padding: .28rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 600;
+      color: #E9CC9A; background: rgba(8, 14, 24, .62); border: 1px solid rgba(227, 180, 105, .42);
+    }
+    .banner-so .btn-banner-primary { background: #E0A659; border-color: #E0A659; color: #14100A; }
+    .banner-so .btn-banner-ghost { border-color: rgba(238, 242, 248, .34); color: #F4F1E8; background: rgba(8, 14, 24, .55); }
+    .shot-rail.so-shots .phone-frame { aspect-ratio: 540 / 1169; border-radius: 24px; border-color: #232A36; background: #0A0F16; }
+    .shot-rail.so-shots .phone-frame img { object-fit: cover; }
+    .so-note { margin: .8rem 0 0; font-size: .86rem; color: rgba(232,238,246,.78); }
+    .so-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 640px) {
+      .so-features { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .banner-so .banner-inner { grid-template-columns: minmax(0, 1fr); padding-block: 2rem 2.4rem; }
+      .banner-so .so-hero-art { display: none; }
+    }
+    /* Traditional Chinese copy: balance headings, avoid orphan characters, strict line breaking */
+    html[lang="zh-Hant"] { overflow-wrap: break-word; line-break: strict; }
+    html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2, html[lang="zh-Hant"] h3 {
+      overflow-wrap: break-word;
+      line-break: strict;
+      text-wrap: balance;
+    }
+    html[lang="zh-Hant"] p, html[lang="zh-Hant"] li, html[lang="zh-Hant"] summary,
+    html[lang="zh-Hant"] td, html[lang="zh-Hant"] th, html[lang="zh-Hant"] figcaption,
+    html[lang="zh-Hant"] .muted, html[lang="zh-Hant"] .so-note {
+      overflow-wrap: break-word;
+      line-break: strict;
+      text-wrap: pretty;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Slow Orbit",
+        "operatingSystem": "iOS, Web",
+        "applicationCategory": "ProductivityApplication",
+        "description": "《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。",
+        "inLanguage": ["en", "ja", "ko", "zh-Hant", "zh-Hans"],
+        "url": "https://fawnfell.com/products/slow-orbit/zh-tw/",
+        "image": "https://fawnfell.com/assets/brand/og-slow-orbit.jpg",
+        "featureList": [
+          "依真實 J2000 星表繪製的 12,000+ 顆恆星與深空星雲",
+          "雙軌艙內白噪音與深空氛圍樂混音器",
+          "OLED 深度變暗與零模糊介面，並可選擇鎖定畫面音訊",
+          "乾船塢修復與打撈回收的專注成就循環"
+        ],
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Slow Orbit",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/zh-tw/"
+          },
+          {
+            "@type": "Offer",
+            "name": "艙室聲景包",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "category": "一次性 App 內購買（非消耗型）"
+          },
+          {
+            "@type": "Offer",
+            "name": "深空終身通行證",
+            "price": "9.99",
+            "priceCurrency": "USD",
+            "category": "一次性 App 內購買（非消耗型）"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "沒有訂閱也能用嗎？連續紀錄中斷會有懲罰嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit 沒有訂閱制。免費功能永久免費；需要更多聲音與航線時，再從兩項一次性非消耗型 App 內購買中選一個：艙室聲景包（$3.99）或深空終身通行證（$9.99）。需要時一次買斷，就能長期使用。連續紀錄中斷不會扣分、不會清零，休息幾天後再回來也能照常繼續。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Slow Orbit 與一般番茄鐘或白噪音 App 有什麼不同？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit 將 25／45 分鐘番茄鐘專注節奏與真實 J2000 星表結合，依實際天球座標繪製 12,000+ 顆恆星與深空星雲，窗外的星空是來自觀測資料的天空，而不是裝飾用的隨機背景。再加上可獨立調整的艙室白噪音與深空氛圍樂雙軌混音，以及專注結束後回收物資、修復飛船的進度循環，讓專注不只是一個倒數計時器。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "免費版、艙室聲景包（$3.99）與深空終身通行證（$9.99）各包含什麼？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "免費版包含完整專注計時器、紀元 I 內太陽系航線、船塢修復與 Hull Hum、Viewport Rain 2 條精選聲景。艙室聲景包（$3.99）解鎖全部 15 條雙軌環境音與氛圍樂。深空終身通行證（$9.99）包含全部 15 條聲景，再加上全部 4 個造船廠紀元、全部 5 條深空航線包與後續擴充。兩項皆由 Apple App Store 處理付款，為一次性非消耗型購買，沒有訂閱。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "可以離線使用嗎？隱私如何保護？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Slow Orbit 採本地優先架構：專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳。沒有帳號，沒有廣告 SDK、第三方分析、IDFA 或跨 App 追蹤；核心計時器與內建聲景可在沒有網路時運作。選購的 App 內購買由 Apple App Store 處理付款，RevenueCat 僅驗證匿名購買紀錄，用於啟用 App 功能，不會與身分連結，也不用於追蹤。詳見隱私權政策。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Web 試玩版與 iOS 完整版有什麼不同？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Web 試玩版可在瀏覽器直接體驗核心專注計時器與真實星空，不需安裝；在網址加上 ?lang=en、?lang=ja、?lang=ko 或 ?lang=zh-tw 即可切換語言。iOS 完整版另外提供鎖定畫面背景音訊（UIBackgroundModes = audio）、OLED 深度變暗、App Store 一次性購買與後續擴充，目前 App Store 上架準備中。現在就免費體驗 Web 試玩版。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fawnfell">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:title" content="Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell">
+  <meta property="og:description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <meta property="og:url" content="https://fawnfell.com/products/slow-orbit/zh-tw/">
+  <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell">
+  <meta name="twitter:description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <!-- End Open Graph & Twitter Card -->
+<!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳至主要內容</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/zh-tw/">
+        <svg class="brand-mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect width="120" height="120" rx="28" fill="#284638"/>
+          <circle cx="60" cy="60" r="42" fill="#f7f2e8" fill-opacity="0.08" stroke="#e0b36a" stroke-opacity="0.45" stroke-width="2"/>
+          <path d="M24 84 C44 76, 76 76, 96 84" stroke="#e0b36a" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="42" cy="34" r="4" fill="#e0b36a"/>
+          <path fill="#f7f2e8" d="M 39 58 C 42 54, 48 54, 57 54 C 61 54, 65 51, 68 44 L 72 34 C 70 30, 71 25, 73 22 C 74 25, 75 28, 76 31 C 78 27, 81 24, 83 24 C 83 28, 82 32, 80 34 L 87 37 C 88 38, 87 40, 84 41 L 77 41 L 75 54 C 75 59, 72 63, 70 66 L 77 83 L 73 84 L 66 67 L 64 84 L 60 84 L 61 67 C 56 67, 51 67, 48 66 L 45 84 L 41 84 L 43 66 L 36 82 L 33 80 L 38 63 C 36 60, 35 56, 37 53 C 39 54, 40 56, 39 58 Z"/>
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-wordmark">Fawnfell<span class="brand-dot" aria-hidden="true">.</span></span>
+          <span class="brand-sub" aria-hidden="true">Independent Studio</span>
+        </span>
+      </a>
+      <nav aria-label="主導覽">
+        <ul class="nav-links">
+          <li><a href="/zh-tw/">工作室</a></li>
+          <li><a href="/products/zh-tw/">產品目錄</a></li>
+          <li><a href="/products/slow-orbit/zh-tw/" aria-current="page">Slow Orbit</a></li>
+          <li><a href="/products/slow-orbit/support/">技術支援</a></li>
+        </ul>
+      </nav>
+      <div class="lang-picker">
+        <button type="button" class="lang-btn" popovertarget="lang-menu" aria-label="語言切換">
+          <span aria-hidden="true">🌐</span><span>繁體中文</span><span aria-hidden="true">▾</span>
+        </button>
+        <div id="lang-menu" class="lang-menu" popover="auto" aria-label="語言切換">
+          <a href="/products/slow-orbit/" hreflang="en" data-set-lang="en">English</a>
+          <a href="/products/slow-orbit/ja/" hreflang="ja" data-set-lang="ja">日本語</a>
+          <a href="/products/slow-orbit/ko/" hreflang="ko" data-set-lang="ko">한국어</a>
+          <a href="/products/slow-orbit/zh-tw/" hreflang="zh-Hant" data-set-lang="zh-Hant" aria-current="page">繁體中文</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="banner-page">
+    <div class="banner-deckle-wrap">
+      <section class="banner-deckle banner-so">
+        <div class="wrap banner-inner">
+          <div class="banner-copy">
+            <p class="eyebrow"><span class="keep-case">iOS</span> · 上架準備中（App Store） · Web 試玩已上線</p>
+            <h1><span class="title-main">Slow Orbit</span><span class="title-sep" aria-hidden="true"> — </span><span class="title-sub">真實星空與白噪音番茄鐘計時器</span></h1>
+            <p class="lead">在安靜的軌道船塢裡把時間走成星海。Slow Orbit 支援 25／45 分鐘番茄鐘專注節奏，讓你選擇太陽系目的地後，看著真實 J2000 星表的 12,000+ 顆恆星與深空星雲在窗外靜靜流過；艙內白噪音與深空氛圍樂可雙軌混音，專注結束後帶回的物資則用來修復船塢裡的飛船。沒有帳號、沒有廣告、沒有訂閱。</p>
+            <p class="so-badge">iOS App · App Store 上架準備中</p>
+            <div class="cta-row">
+              <a class="btn btn-banner-primary" href="/products/slow-orbit/demo/?lang=zh-tw">免費線上試玩</a>
+              <a class="btn btn-banner-ghost" href="#unlocks">免費版與買斷比較</a>
+              <a class="btn btn-banner-ghost" href="/products/slow-orbit/support/">技術支援</a>
+              <a class="btn btn-banner-ghost" href="/products/slow-orbit/privacy/">隱私權政策</a>
+            </div>
+            <p class="so-note">無帳號、無廣告、無訂閱，瀏覽器開啟即可體驗；iOS 版上架準備中。</p>
+          </div>
+          <div class="so-hero-art" aria-hidden="true">
+            <img src="/assets/screenshots/slow-orbit/03_cockpit_cruise.webp" alt="" width="540" height="1169" decoding="async">
+            <img src="/assets/screenshots/slow-orbit/08_starmap.webp" alt="" width="540" height="1169" decoding="async">
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap main-body">
+      <nav class="breadcrumb" aria-label="導覽路徑">
+        <ol>
+          <li><a href="/zh-tw/">工作室</a></li>
+          <li><a href="/products/zh-tw/">產品目錄</a></li>
+          <li aria-current="page">Slow Orbit</li>
+        </ol>
+      </nav>
+
+      <section id="screenshots">
+        <h2>App 畫面預覽（共 6 個畫面）</h2>
+        <p>從實際 App 擷取的 6 張實機畫面：乾船塢的飛船修復、發射準備、穿越真實 J2000 星空的巡航、艙室雙軌聲景混音、抵達後的打撈回收，以及星圖。手機上可左右滑動瀏覽。</p>
+        <div class="icon-strip">
+          <figure class="icon-card">
+            <div class="app-icon-squircle">
+              <img src="/assets/icons/slow-orbit/icon.webp" alt="Slow Orbit 應用程式圖示：深色宇宙中的金色軌道、行星與星光" width="256" height="256" loading="lazy">
+            </div>
+            <figcaption>iOS 版 Slow Orbit — 上架準備中</figcaption>
+          </figure>
+        </div>
+        <div class="shot-rail so-shots" role="region" aria-label="Slow Orbit 應用畫面展示" tabindex="0">
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/01_drydock.webp" alt="Slow Orbit 乾船塢畫面：紀元 I 船塢中的 Starfisher 星艦、Build Main Truss 進度與 Launch 按鈕" width="540" height="1169">
+            </div>
+            <figcaption><strong>01 · 乾船塢</strong>星艦 Starfisher 停泊在紀元 I 乾船塢。架起主桁架（Build Main Truss），修復完成後以 Launch 出航。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/02_launch.webp" alt="Slow Orbit 發射畫面：Scenic 與 Haul 模式、目的地 L2 Gateway 與 HOLD TO IGNITE 按鈕" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>02 · 發射</strong>選擇 Scenic 或 Haul 模式、專注時長與目的地，再長按 HOLD TO IGNITE 開始專注航行。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/03_cockpit_cruise.webp" alt="Slow Orbit 駕駛艙巡航畫面：L2 Gateway 的 25:00 倒數計時、真實 J2000 星空與行星" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>03 · 駕駛艙巡航</strong>前往 L2 Gateway 的 25:00 專注航行；窗外是依真實天球座標流動的 J2000 星空與行星。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/04_soundscape_sheet.webp" alt="Slow Orbit 艙室聲景畫面：Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth 等環境音與 Deep Drift、Nebula Glow 等音樂的雙軌混音器，以及 Lock Screen 開關" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>04 · 艙室聲景</strong>將 Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth 等環境音，與 Deep Drift、Nebula Glow 等氛圍樂分軌混音，並可開啟 Lock Screen。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/06_arrival_and_loot.webp" alt="Slow Orbit 抵達結算畫面：Salvage Manifest 清單與回收的 Scrap、Regolith、Alloy Plate" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>05 · 抵達與回收</strong>抵達後開啟 Salvage Manifest，回收 Scrap、Regolith、Alloy Plate 等物資，帶回船塢儲存。</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="phone-frame">
+              <img src="/assets/screenshots/slow-orbit/08_starmap.webp" alt="Slow Orbit 星圖畫面：真實 J2000 星表、M45 Alcyone 與 NGC 1499，以及 HYG3D 12136" width="540" height="1169" loading="lazy" decoding="async">
+            </div>
+            <figcaption><strong>06 · 星圖</strong>翻開真實 J2000 星表：M45 Alcyone、NGC 1499 等天體與 HYG3D 12136 目錄。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>為安靜專注而生的四個設計</h2>
+        <p>真正的宇宙很安靜，專注也是。Slow Orbit 用真實星空、自己調配的艙室聲音、顧及電池的螢幕，以及小而確定的成就感，取代催促與壓迫感。</p>
+        <div class="grid-cards so-features">
+          <article class="card">
+            <div><span class="tag">星空</span><h3>真實 J2000 星空</h3></div>
+            <p>依真實 J2000 星表，以實際天球座標繪製 12,000+ 顆恆星與深空星雲。窗外的星光不是裝飾用的隨機背景，而是來自觀測資料的天空。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">艙室音訊</span><h3>雙軌艙室混音器</h3></div>
+            <p>引擎低鳴、舷窗細雨、爐火、潮汐等艙室環境音，與深空氛圍樂分軌自由混音，調出自己的工作聲景。免費版提供 Hull Hum 與 Viewport Rain 2 條精選聲景，需要時再解鎖全部 15 條。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">OLED 與電池</span><h3>對電池與 OLED 更友善</h3></div>
+            <p>閒置一段時間後螢幕會自動深度變暗，介面維持零模糊的清晰度；若想讓艙內白噪音與音樂在鎖定畫面後繼續播放，開啟背景音訊即可。</p>
+          </article>
+          <article class="card">
+            <div><span class="tag">乾船塢循環</span><h3>溫和的成長循環</h3></div>
+            <p>完成專注航行後，帶回軌道碎片、風化層與合金板等回收物資；在乾船塢修復並逐步擴充你的飛船。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="unlocks">
+        <h2>免費版與一次買斷比較</h2>
+        <p>免費版就能完整使用專注計時器、紀元 I 內太陽系航線與船塢修復。需要更多聲景與深空航線時，再選擇兩種零訂閱的一次性購買。</p>
+        <div class="table-wrapper" role="region" aria-labelledby="unlocks-caption" tabindex="0">
+          <table>
+            <caption id="unlocks-caption">Slow Orbit 免費版、艙室聲景包與深空終身通行證比較</caption>
+            <thead>
+              <tr>
+                <th>功能</th>
+                <th>免費</th>
+                <th>艙室聲景包（$3.99 一次買斷）</th>
+                <th>深空終身通行證（$9.99 一次買斷）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>專注計時器與航線</th>
+                <td data-label="免費">完整專注計時器 + 紀元 I 內太陽系航線</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">與免費版相同</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">相同 + 全部 5 條深空航線包</td>
+              </tr>
+              <tr>
+                <th>聲景與音樂</th>
+                <td data-label="免費">Hull Hum、Viewport Rain 2 條</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">全部 15 條雙軌環境音與氛圍樂</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">全部 15 條聲景</td>
+              </tr>
+              <tr>
+                <th>船塢與造船廠</th>
+                <td data-label="免費">船塢修復</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">船塢修復</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">全部 4 個造船廠紀元</td>
+              </tr>
+              <tr>
+                <th>後續擴充</th>
+                <td data-label="免費">—</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">—</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">包含在內</td>
+              </tr>
+              <tr>
+                <th>計費方式</th>
+                <td data-label="免費">永久免費</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">一次性非消耗型購買（Apple App Store）</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">一次性非消耗型購買（Apple App Store）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="font-size:0.85rem;margin-top:0.65rem;">※ 表內價格為美元參考價，區域 App Store 定價可能隨匯率與當地稅制變動；兩項皆為非訂閱的一次性非消耗型購買。恢復購買（Restore Purchases）請使用與購買時相同的 Apple ID。</p>
+        <div class="cta-row" style="margin-top:1.15rem;">
+          <a class="btn btn-primary" href="/products/slow-orbit/demo/?lang=zh-tw">免費線上試玩</a>
+          <a class="btn" href="/products/slow-orbit/support/">技術支援</a>
+          <a class="btn" href="/products/slow-orbit/privacy/">隱私權政策</a>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <h2>隱私與資料存放</h2>
+        <p>Slow Orbit 採本地優先（local-first）設計。專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳到伺服器。不需註冊帳號，沒有廣告 SDK、第三方分析工具、IDFA，也不做跨 App 追蹤。</p>
+        <p>選購的 App 內購買由 Apple App Store 處理付款，並由 RevenueCat 僅驗證匿名購買紀錄；這些資訊只用於解鎖 App 功能，不會與身分連結，也不用於追蹤。詳見<a href="/products/slow-orbit/privacy/">隱私權政策</a>。</p>
+      </section>
+
+      <section id="faq">
+        <h2>常見問題</h2>
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>沒有訂閱也能用嗎？連續紀錄中斷會有懲罰嗎？</summary>
+            <p>Slow Orbit 沒有訂閱制。免費功能永久免費；需要更多聲音與航線時，再從兩項一次性非消耗型 App 內購買中選一個：艙室聲景包（$3.99）或深空終身通行證（$9.99）。需要時一次買斷，就能長期使用。連續紀錄中斷不會扣分、不會清零，休息幾天後再回來也能照常繼續。</p>
+          </details>
+          <details name="faq">
+            <summary>Slow Orbit 與一般番茄鐘或白噪音 App 有什麼不同？</summary>
+            <p>Slow Orbit 將 25／45 分鐘番茄鐘專注節奏與真實 J2000 星表結合，依實際天球座標繪製 12,000+ 顆恆星與深空星雲，窗外的星空是來自觀測資料的天空，而不是裝飾用的隨機背景。再加上可獨立調整的艙室白噪音與深空氛圍樂雙軌混音，以及專注結束後回收物資、修復飛船的進度循環，讓專注不只是一個倒數計時器。</p>
+          </details>
+          <details name="faq">
+            <summary>免費版、艙室聲景包（$3.99）與深空終身通行證（$9.99）各包含什麼？</summary>
+            <p>免費版包含完整專注計時器、紀元 I 內太陽系航線、船塢修復與 Hull Hum、Viewport Rain 2 條精選聲景。艙室聲景包（$3.99）解鎖全部 15 條雙軌環境音與氛圍樂。深空終身通行證（$9.99）包含全部 15 條聲景，再加上全部 4 個造船廠紀元、全部 5 條深空航線包與後續擴充。兩項皆由 Apple App Store 處理付款，為一次性非消耗型購買，沒有訂閱。</p>
+          </details>
+          <details name="faq">
+            <summary>可以離線使用嗎？隱私如何保護？</summary>
+            <p>Slow Orbit 採本地優先架構：專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳。沒有帳號，沒有廣告 SDK、第三方分析、IDFA 或跨 App 追蹤；核心計時器與內建聲景可在沒有網路時運作。選購的 App 內購買由 Apple App Store 處理付款，RevenueCat 僅驗證匿名購買紀錄，用於啟用 App 功能，不會與身分連結，也不用於追蹤。詳見<a href="/products/slow-orbit/privacy/">隱私權政策</a>。</p>
+          </details>
+          <details name="faq">
+            <summary>Web 試玩版與 iOS 完整版有什麼不同？</summary>
+            <p>Web 試玩版可在瀏覽器直接體驗核心專注計時器與真實星空，不需安裝；在網址加上 ?lang=en、?lang=ja、?lang=ko 或 ?lang=zh-tw 即可切換語言。iOS 完整版另外提供鎖定畫面背景音訊（UIBackgroundModes = audio）、OLED 深度變暗、App Store 一次性購買與後續擴充，目前 App Store 上架準備中。現在就免費體驗 <a href="/products/slow-orbit/demo/?lang=zh-tw">Web 試玩版</a>。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="hero">
+        <h2>現在，就讓時間沿著軌道慢慢走</h2>
+        <p>Web 試玩版免安裝，在瀏覽器就能體驗核心專注計時器與真實星空；iOS 完整版 App Store 上架準備中。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/products/slow-orbit/demo/?lang=zh-tw">免費線上試玩</a>
+          <a class="btn" href="/products/slow-orbit/support/">技術支援</a>
+          <a class="btn" href="/products/slow-orbit/privacy/">隱私權政策</a>
+          <a class="btn" href="/products/zh-tw/">返回產品目錄</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Fawnfell</span>
+      <span><a href="/products/zh-tw/">產品目錄</a> · <a href="/products/slow-orbit/support/">技術支援</a> · <a href="/products/slow-orbit/privacy/">隱私權政策</a> · <a href="https://github.com/fawnfell">GitHub</a> · <a href="mailto:fawnfell@gmail.com">fawnfell@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
