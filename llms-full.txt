@@ -2,7 +2,7 @@
 
 
 
-> Fawnfell is an independent software studio building offline-first learning apps (Executive Reborn), atmospheric narrative games, and open-core project delivery tools (fawnfell/project-delivery).
+> Fawnfell is an independent software studio building offline-first learning apps (Executive Reborn) and quiet focus companions (Slow Orbit).
 
 
 
@@ -1448,7 +1448,7 @@ Independent Software Studio
 Fawnfell — Calm, Durable Software & Story Worlds
 
 Fawnfell
- is an independent software studio crafting offline-first learning applications, atmospheric narrative games, and open-core developer workflow tools. We design compact, self-contained products without bloat, dark patterns, or unnecessary noise.
+ is an independent software studio crafting offline-first learning applications and quiet focus companions. We design compact, self-contained products without bloat, dark patterns, or unnecessary noise.
 
 Browse Products
 
@@ -1464,13 +1464,13 @@ Story-driven learning apps and hand-crafted visual novels built to run offline o
 
 View Products
 
-Open Source
+Focus & Ambient
 
-Developer & Delivery Tools
+Slow Orbit
 
-Deterministic engineering calculators and AI agent workflows rooted in first-principles project delivery.
+A quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, dual-track cabin soundscapes, and zero subscriptions.
 
-Explore on GitHub
+Explore Slow Orbit
 
 
 --- FILE: ja/index.html (https://fawnfell.com/ja/index.html) ---
@@ -1503,9 +1503,7 @@ English
 Fawnfell — 静かで長く使えるアプリと物語を
 
 Fawnfell（フォーンフェル）
-は、オフライン完結型の語学アプリ、物語体験のある
-ゲーム
-、そして開発者向けワークフローツールを制作する独立スタジオです。各プロダクトの詳細・料金・サポートはプロダクト一覧からお選びいただけます。
+は、オフライン完結型の語学アプリと静かな集中タイマーを制作する独立スタジオです。広告や不要なノイズのない、長く寄り添えるプロダクトを届けています。
 
 プロダクト一覧を見る
 
@@ -1521,13 +1519,13 @@ Apps & Games
 
 プロダクトを選ぶ
 
-Open Source
+集中タイマー・環境音
 
-開発者向けオープンソースツール
+Slow Orbit
 
-第一原理のプロジェクト進行・定量リスク計算を行うオープンソースツール群を GitHub で公開しています。
+12,000以上の実在するJ2000の星々と、2トラックの船内ホワイトノイズ＆環境音を備えた、サブスク不要の宇宙ポモドーロ集中タイマー。
 
-GitHub を見る
+Slow Orbit を見る
 
 
 --- FILE: ko/index.html (https://fawnfell.com/ko/index.html) ---
@@ -1560,7 +1558,7 @@ English
 Fawnfell — 오래 곁에 두는 소프트웨어와 이야기
 
 Fawnfell
-은 오프라인 중심 학습 앱, 내러티브 게임, 그리고 오픈소스 개발 워크플로 도구를 제작하는 독립 소프트웨어 스튜디오입니다. 제품 디렉터리에서 각 앱과 도구를 살펴보실 수 있습니다.
+은 오프라인 중심 학습 앱과 고요한 집중 타이머를 제작하는 독립 소프트웨어 스튜디오입니다. 광고와 불필요한 소음 없이 오래 곁에 둘 수 있는 제품을 만듭니다.
 
 제품 둘러보기
 
@@ -1576,13 +1574,237 @@ Apps & Games
 
 제품 선택하기
 
-Open Source
+집중 타이머 · 환경음
 
-개발자·PM 오픈소스 도구
+Slow Orbit
 
-제1원리 기반 일정·리스크 정량 계산 도구를 GitHub 오픈소스로 공개하고 있습니다.
+12,000개 이상의 실제 J2000 별빛과 듀얼 트랙 선실 사운드스케이프를 담은, 구독 없는 우주 궤도 포모도로 집중 타이머.
 
-GitHub 보기
+Slow Orbit 보기
+
+
+--- FILE: privacy/index.html (https://fawnfell.com/privacy/index.html) ---
+
+# Privacy Policies
+
+Privacy Policies | Fawnfell
+
+Skip to content
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+EN
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+Privacy
+
+Privacy Policies
+
+Fawnfell apps are built local-first with zero ads, zero cross-app ad tracking, and no account required. Select a product below to read its full privacy policy.
+
+Available Now · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+Bilingual privacy policy covering local-first learning progress, optional Apple / RevenueCat purchase validation, and zero ad tracking.
+
+Executive Reborn Privacy
+
+Product Page
+
+iOS · Launching Soon
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+Bilingual privacy policy covering on-device focus records, zero account or ads, and anonymous RevenueCat purchase history checks.
+
+Slow Orbit Privacy
+
+Product Page
+
+
+--- FILE: privacy/ja/index.html (https://fawnfell.com/privacy/ja/index.html) ---
+
+# プライバシーポリシー
+
+プライバシーポリシー | Fawnfell
+
+本文へ移動
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+日本語
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+プライバシー
+
+プライバシーポリシー
+
+Fawnfell のアプリは端末内保存を基本とし、広告・クロスアプリ追跡・アカウント登録は一切ありません。各プロダクトのポリシーをお選びください。
+
+配信中 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+学習記録の端末内保存、Apple / RevenueCat による購入確認、広告トラッキングなしのプライバシーポリシー（英・日）。
+
+Executive Reborn ポリシー
+
+製品ページ
+
+iOS · まもなく配信
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+集中記録の端末内保存、アカウント・広告なし、匿名購入履歴の確認に関するプライバシーポリシー（英・日）。
+
+Slow Orbit ポリシー
+
+製品ページ
+
+
+--- FILE: privacy/ko/index.html (https://fawnfell.com/privacy/ko/index.html) ---
+
+# 개인정보처리방침
+
+개인정보처리방침 | Fawnfell
+
+본문으로 건너뛰기
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+한국어
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+개인정보 보호
+
+개인정보처리방침
+
+Fawnfell 앱은 기기 내 로컬 저장을 기본으로 하며 광고, 앱 간 추적, 회원가입이 없습니다. 아래에서 제품별 방침을 확인해 주세요.
+
+출시 완료 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+로컬 학습 기록, Apple / RevenueCat 영수증 확인 및 광고 추적 없음에 관한 정책(영문·일문).
+
+Executive Reborn 방침
+
+제품 페이지
+
+iOS · 곧 출시
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+기기 내 집중 기록, 계정·광고 없음 및 익명 구매 이력 확인에 관한 정책(영문·일문).
+
+Slow Orbit 방침
+
+제품 페이지
+
+
+--- FILE: privacy/zh-tw/index.html (https://fawnfell.com/privacy/zh-tw/index.html) ---
+
+# 隱私權政策
+
+隱私權政策 | Fawnfell
+
+跳至主要內容
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+繁體中文
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+隱私權
+
+隱私權政策
+
+Fawnfell 旗下應用採本機優先儲存，無廣告、無跨應用程式追蹤，也不需註冊帳號。請選擇產品以閱讀完整條款。
+
+已上架 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+說明本機學習進度、Apple / RevenueCat 購買驗證與零廣告追蹤的隱私權政策（英・日雙語）。
+
+Executive Reborn 政策
+
+產品頁面
+
+iOS · 即將推出
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+說明本機專注紀錄、零帳號零廣告與匿名購買紀錄驗證的隱私權政策（英・日雙語）。
+
+Slow Orbit 政策
+
+產品頁面
 
 
 --- FILE: products/executive-reborn/index.html (https://fawnfell.com/products/executive-reborn/index.html) ---
@@ -8355,7 +8577,7 @@ Catalog
 
 Fawnfell Products
 
-Select a product below to preview upcoming apps and games, read free curriculum samples, or browse open-source tools.
+Explore our calm, offline-first iOS apps below—read free curriculum samples for Executive Reborn or try the live Slow Orbit web demo.
 
 iOS Apps · Out Now & Launching Soon
 
@@ -8389,36 +8611,6 @@ Try Web Demo
 
 Open Slow Orbit
 
-In Development
-
-Interactive Fiction
-
-Project Gaslamp
-
-A multi-ending interactive mystery narrative currently in script polish and visual production.
-
-In Development
-
-Nature & Cozy
-
-Botanical & Birding Journals
-
-Quiet field-guide games inspired by 19th-century natural history plates and seasonal observation.
-
-In Development
-
-Open Source
-
-Open Source
-
-MIT + CC BY 4.0
-
-Project Delivery Skill
-
-First-principles AI engineering project delivery protocols paired with a fail-closed Pydantic calculator CLI for CPM, PERT, EVM, and contracts.
-
-Open Repository
-
 
 --- FILE: products/ja/index.html (https://fawnfell.com/products/ja/index.html) ---
 
@@ -8449,7 +8641,7 @@ English
 
 Fawnfell プロダクト
 
-配信中・まもなく配信のアプリやゲームの無料試読、開発中の作品、オープンソースツールをご覧いただけます。
+配信中・まもなく配信の iOS アプリをご覧いただけます。無料試読や Web 体験版からお試しください。
 
 iOS アプリ · 配信中・まもなく配信
 
@@ -8483,36 +8675,6 @@ Web 体験版を試す
 
 Slow Orbit を見る
 
-開発中の作品
-
-インタラクティブノベル
-
-Project Gaslamp
-
-複数エンディングを備えたミステリー叙事作品。現在、脚本の最終推敲およびビジュアル制作を進めています。
-
-開発中
-
-自然・図鑑
-
-植物標本＆野鳥観察ノート
-
-19世紀の博物図譜と四季のフィールドノートに着想を得た、静かな観察・収集ゲーム。
-
-開発中
-
-オープンソース
-
-Open Source
-
-MIT + CC BY 4.0
-
-Project Delivery Skill
-
-第一原理のエンジニアリング・プロジェクト進行プロトコルと、CPM・PERT・EVM・契約分析を行う Pydantic CLI 計算ツール。
-
-GitHub リポジトリ
-
 
 --- FILE: products/ko/index.html (https://fawnfell.com/products/ko/index.html) ---
 
@@ -8543,7 +8705,7 @@ English
 
 Fawnfell 제품 목록
 
-정식 출시된 앱의 상세 소개와 무료 커리큘럼 미리보기, 개발 중인 작품 및 오픈소스 도구를 확인하실 수 있습니다.
+정식 출시 및 곧 출시될 iOS 앱을 살펴보세요. 무료 커리큘럼 미리보기와 Slow Orbit 웹 체험판을 바로 실행할 수 있습니다.
 
 iOS 앱 · 정식 출시 및 곧 출시
 
@@ -8576,36 +8738,6 @@ Slow Orbit
 웹 체험판 실행
 
 Slow Orbit 보기
-
-개발 중인 작품
-
-인터랙티브 미스터리
-
-Project Gaslamp
-
-멀티 엔딩 구조의 추리 내러티브 게임으로, 현재 대본 교정 및 비주얼 제작을 진행하고 있습니다.
-
-개발 중
-
-자연·힐링
-
-식물·탐조 필드 저널
-
-19세기 박물학 도감과 사계절 관찰 기록에서 영감을 받은 고요한 수집형 필드 가이드 게임입니다.
-
-개발 중
-
-오픈소스
-
-Open Source
-
-MIT + CC BY 4.0
-
-Project Delivery Skill
-
-제1원리 기반 AI 엔지니어링 프로젝트 관리 프로토콜과 CPM·PERT·EVM·계약 정량 계산용 Pydantic CLI 도구입니다.
-
-GitHub 저장소 열기
 
 
 --- FILE: products/slow-orbit/index.html (https://fawnfell.com/products/slow-orbit/index.html) ---
@@ -9688,7 +9820,7 @@ English
 
 Fawnfell 產品一覽
 
-選擇下方產品以查看詳細規格、免費試讀前 3 集課程內容，或瀏覽開源專案。
+瀏覽我們現已上架與即將登場的 iOS 應用，可免費試讀前 3 集課程或線上試玩 Slow Orbit。
 
 iOS 應用程式 · 現已上架與即將登場
 
@@ -9722,35 +9854,237 @@ Slow Orbit
 
 查看 Slow Orbit
 
-開發中作品
 
-互動懸疑敘事
+--- FILE: support/index.html (https://fawnfell.com/support/index.html) ---
 
-Project Gaslamp
+# Choose a Product for Support
 
-多結局互動推理敘事作品，目前正進行劇本定稿與美術場景製作。
+Support | Fawnfell
 
-開發中
+Skip to content
 
-自然觀察・療癒
+Fawnfell
+.
 
-植物標本與觀鳥手札
+Independent Studio
 
-靈感源自十九世紀博物學圖譜與四季野外觀察的靜謐圖鑑收集遊戲。
+🌐
+EN
+▾
 
-開發中
+English
 
-開源工具
+日本語
 
-Open Source
+한국어
 
-MIT + CC BY 4.0
+繁體中文
 
-Project Delivery Skill
+Support Center
 
-基於第一性原理的 AI 工程專案交付協議，搭配用於 CPM、PERT、EVM 與合約風險驗算的 Pydantic CLI 工具。
+Choose a Product for Support
 
-開啟 GitHub 專案
+Select the app you need help with below. You can also reach Fawnfell directly at 
+fawnfell@gmail.com
+.
+
+Available Now · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+Restore purchases, manage subscriptions, switch between 4 languages, and troubleshoot offline episode audio.
+
+Executive Reborn Support
+
+Product Page
+
+iOS · Launching Soon
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+Restore one-time unlocks, lock-screen background audio, OLED deep-dim mode, and Web demo vs. iOS differences.
+
+Slow Orbit Support
+
+Product Page
+
+
+--- FILE: support/ja/index.html (https://fawnfell.com/support/ja/index.html) ---
+
+# サポート対象のプロダクトを選択
+
+サポート | Fawnfell
+
+本文へ移動
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+日本語
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+サポートセンター
+
+サポート対象のプロダクトを選択
+
+お困りのアプリをお選びください。直接のお問い合わせは 
+fawnfell@gmail.com
+ までお送りください。
+
+配信中 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+購入復元、サブスクリプション管理、言語切替、オフライン音声に関するよくある質問。
+
+Executive Reborn サポート
+
+製品ページ
+
+iOS · まもなく配信
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+買い切り購入の復元、ロック画面再生、OLED ディープディム表示、Web 体験版との違い。
+
+Slow Orbit サポート
+
+製品ページ
+
+
+--- FILE: support/ko/index.html (https://fawnfell.com/support/ko/index.html) ---
+
+# 지원이 필요한 제품 선택
+
+고객 지원 | Fawnfell
+
+본문으로 건너뛰기
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+한국어
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+고객 지원 센터
+
+지원이 필요한 제품 선택
+
+도움이 필요한 앱을 아래에서 선택해 주세요. 직접 문의는 
+fawnfell@gmail.com
+으로 보내실 수 있습니다.
+
+출시 완료 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+구매 복원, 구독 관리, 언어 전환 및 오프라인 에피소드 음성 안내.
+
+Executive Reborn 지원
+
+제품 페이지
+
+iOS · 곧 출시
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+일회성 구매 복원, 잠금 화면 오디오 재생, OLED 딥딤 모드 및 웹 체험판 차이 안내.
+
+Slow Orbit 지원
+
+제품 페이지
+
+
+--- FILE: support/zh-tw/index.html (https://fawnfell.com/support/zh-tw/index.html) ---
+
+# 選擇需要技術支援的產品
+
+技術支援 | Fawnfell
+
+跳至主要內容
+
+Fawnfell
+.
+
+Independent Studio
+
+🌐
+繁體中文
+▾
+
+English
+
+日本語
+
+한국어
+
+繁體中文
+
+支援中心
+
+選擇需要技術支援的產品
+
+請先選擇您要查詢的應用程式；如需直接聯繫，歡迎寄信至 
+fawnfell@gmail.com
+。
+
+已上架 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+回復購買、訂閱管理、多語切換與離線劇集音訊常見問題。
+
+Executive Reborn 支援
+
+產品頁面
+
+iOS · 即將推出
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+一次買斷回復購買、鎖定畫面背景音訊、OLED 深度變暗模式與網頁試玩差異說明。
+
+Slow Orbit 支援
+
+產品頁面
 
 
 --- FILE: zh-tw/index.html (https://fawnfell.com/zh-tw/index.html) ---
@@ -9783,7 +10117,7 @@ English
 Fawnfell — 專注耐用的應用軟體與敘事作品
 
 Fawnfell
- 是一間獨立軟體工作室，打造離線優先的語言學習應用、敘事遊戲與開源工程管理工具。您可以進入產品目錄選擇具體產品與方案。
+ 是一間獨立軟體工作室，打造離線優先的語言學習應用與靜謐專注工具。沒有廣告干擾，也沒有多餘噪音，只留下耐用的作品。
 
 瀏覽全部產品
 
@@ -9795,15 +10129,15 @@ Apps & Games
 
 語言學習與敘事遊戲
 
-涵蓋《Executive Reborn》等離線沉浸式商務英語應用，以及陸續打磨中的敘事與自然手札作品。
+涵蓋《Executive Reborn》等離線沉浸式商務英語應用，專注於沒有壓迫感的長期學習體驗。
 
 選擇產品
 
-Open Source
+專注計時與聲景
 
-開發者與專案交付工具
+Slow Orbit
 
-將第一性原理的排期計算與風險邊界驗證開源至 GitHub，服務獨立開發者與精實團隊。
+收錄 12,000+ 顆真實 J2000 恆星與雙軌艙內白噪音混音的靜謐軌道番茄鐘計時器，零訂閱、零廣告。
 
-前往 GitHub
+查看 Slow Orbit
 

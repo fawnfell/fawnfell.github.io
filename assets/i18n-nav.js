@@ -94,6 +94,18 @@
       ko: '/products/slow-orbit/ko/',
       'zh-Hant': '/products/slow-orbit/zh-tw/',
     },
+    '/support/': {
+      en: '/support/',
+      ja: '/support/ja/',
+      ko: '/support/ko/',
+      'zh-Hant': '/support/zh-tw/',
+    },
+    '/privacy/': {
+      en: '/privacy/',
+      ja: '/privacy/ja/',
+      ko: '/privacy/ko/',
+      'zh-Hant': '/privacy/zh-tw/',
+    },
   };
 
   function rewriteInternalLinks(lang) {

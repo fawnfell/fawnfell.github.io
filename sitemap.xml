@@ -309,4 +309,76 @@
     <loc>https://fawnfell.com/products/slow-orbit/privacy/</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
+  <url>
+    <loc>https://fawnfell.com/support/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/support/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/support/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/support/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/support/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/support/ja/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/support/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/support/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/support/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/support/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/support/ko/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/support/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/support/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/support/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/support/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/support/zh-tw/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/support/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/support/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/support/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/support/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/support/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/privacy/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/privacy/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/privacy/ja/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/privacy/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/privacy/ko/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/privacy/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/privacy/"/>
+  </url>
+  <url>
+    <loc>https://fawnfell.com/privacy/zh-tw/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fawnfell.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fawnfell.com/privacy/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://fawnfell.com/privacy/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/privacy/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fawnfell.com/privacy/"/>
+  </url>
 </urlset>
