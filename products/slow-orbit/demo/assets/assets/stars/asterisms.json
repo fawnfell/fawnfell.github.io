@@ -1,0 +1,1674 @@
+{
+  "schemaVersion": 1,
+  "figures": [
+    {
+      "id": "ari",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.ari",
+      "anchorHygId": 9861,
+      "anchorName": "Hamal (α Ari)",
+      "segments": [
+        [
+          9861,
+          8884
+        ],
+        [
+          8884,
+          8813
+        ],
+        [
+          9861,
+          14802
+        ],
+        [
+          14802,
+          13176
+        ]
+      ]
+    },
+    {
+      "id": "tau",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.tau",
+      "anchorHygId": 21368,
+      "anchorName": "Aldebaran (α Tau)",
+      "segments": [
+        [
+          20155,
+          20405
+        ],
+        [
+          20405,
+          20837
+        ],
+        [
+          20155,
+          21368
+        ],
+        [
+          21368,
+          20833
+        ],
+        [
+          21368,
+          26386
+        ],
+        [
+          26386,
+          25364
+        ]
+      ]
+    },
+    {
+      "id": "gem",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.gem",
+      "anchorHygId": 37718,
+      "anchorName": "Pollux (β Gem)",
+      "segments": [
+        [
+          36744,
+          37718
+        ],
+        [
+          36744,
+          32161
+        ],
+        [
+          32161,
+          30270
+        ],
+        [
+          30270,
+          29582
+        ],
+        [
+          37718,
+          35453
+        ],
+        [
+          35453,
+          31601
+        ],
+        [
+          32161,
+          34000
+        ]
+      ]
+    },
+    {
+      "id": "cnc",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cnc",
+      "anchorHygId": 40411,
+      "anchorName": "Tarf (β Cnc)",
+      "segments": [
+        [
+          40411,
+          43939
+        ],
+        [
+          40411,
+          42792
+        ],
+        [
+          42792,
+          42687
+        ],
+        [
+          42687,
+          42984
+        ],
+        [
+          43939,
+          42792
+        ]
+      ]
+    },
+    {
+      "id": "leo",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.leo",
+      "anchorHygId": 49528,
+      "anchorName": "Regulus (α Leo)",
+      "segments": [
+        [
+          49528,
+          49441
+        ],
+        [
+          49441,
+          50440
+        ],
+        [
+          50440,
+          50193
+        ],
+        [
+          50193,
+          48318
+        ],
+        [
+          48318,
+          47772
+        ],
+        [
+          50440,
+          54712
+        ],
+        [
+          54712,
+          57459
+        ],
+        [
+          57459,
+          54718
+        ]
+      ]
+    },
+    {
+      "id": "vir",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.vir",
+      "anchorHygId": 65269,
+      "anchorName": "Spica (α Vir)",
+      "segments": [
+        [
+          57584,
+          59945
+        ],
+        [
+          59945,
+          61748
+        ],
+        [
+          61748,
+          62890
+        ],
+        [
+          62890,
+          63405
+        ],
+        [
+          61748,
+          66040
+        ],
+        [
+          66040,
+          65269
+        ]
+      ]
+    },
+    {
+      "id": "lib",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.lib",
+      "anchorHygId": 74556,
+      "anchorName": "Zubeneschamali (β Lib)",
+      "segments": [
+        [
+          72396,
+          74556
+        ],
+        [
+          72396,
+          73486
+        ],
+        [
+          74556,
+          76100
+        ],
+        [
+          74556,
+          73246
+        ],
+        [
+          73246,
+          76100
+        ]
+      ]
+    },
+    {
+      "id": "sco",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.sco",
+      "anchorHygId": 80519,
+      "anchorName": "Antares (α Sco)",
+      "segments": [
+        [
+          78580,
+          78165
+        ],
+        [
+          78165,
+          78029
+        ],
+        [
+          78165,
+          79870
+        ],
+        [
+          79870,
+          80519
+        ],
+        [
+          80519,
+          82144
+        ],
+        [
+          82144,
+          82263
+        ],
+        [
+          82263,
+          85965
+        ],
+        [
+          85965,
+          85665
+        ],
+        [
+          85665,
+          85436
+        ]
+      ]
+    },
+    {
+      "id": "sgr",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.sgr",
+      "anchorHygId": 89906,
+      "anchorName": "Kaus Australis (ε Sgr)",
+      "segments": [
+        [
+          88361,
+          89653
+        ],
+        [
+          89653,
+          89906
+        ],
+        [
+          89653,
+          90217
+        ],
+        [
+          90217,
+          91754
+        ],
+        [
+          91754,
+          93213
+        ],
+        [
+          93213,
+          92564
+        ],
+        [
+          92564,
+          93569
+        ],
+        [
+          92564,
+          93846
+        ]
+      ]
+    },
+    {
+      "id": "cap",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cap",
+      "anchorHygId": 107213,
+      "anchorName": "Deneb Algedi (δ Cap)",
+      "segments": [
+        [
+          99743,
+          100020
+        ],
+        [
+          99743,
+          103804
+        ],
+        [
+          103804,
+          105175
+        ],
+        [
+          105175,
+          106642
+        ],
+        [
+          106642,
+          107213
+        ],
+        [
+          107213,
+          105540
+        ],
+        [
+          105540,
+          102647
+        ]
+      ]
+    },
+    {
+      "id": "aqr",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.aqr",
+      "anchorHygId": 105936,
+      "anchorName": "Sadalsuud (β Aqr)",
+      "segments": [
+        [
+          105936,
+          108728
+        ],
+        [
+          108728,
+          110049
+        ],
+        [
+          110049,
+          110614
+        ],
+        [
+          110614,
+          111147
+        ],
+        [
+          111147,
+          110326
+        ],
+        [
+          110326,
+          110049
+        ],
+        [
+          110049,
+          112601
+        ],
+        [
+          112601,
+          112776
+        ],
+        [
+          112776,
+          114493
+        ]
+      ]
+    },
+    {
+      "id": "psc",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.psc",
+      "anchorHygId": 9467,
+      "anchorName": "Alrescha (α Psc)",
+      "segments": [
+        [
+          114609,
+          115376
+        ],
+        [
+          115376,
+          116562
+        ],
+        [
+          116562,
+          116405
+        ],
+        [
+          116405,
+          115465
+        ],
+        [
+          115465,
+          114609
+        ],
+        [
+          9467,
+          117900
+        ],
+        [
+          117900,
+          114609
+        ],
+        [
+          9467,
+          8183
+        ],
+        [
+          8183,
+          4896
+        ],
+        [
+          4896,
+          3778
+        ],
+        [
+          3778,
+          5725
+        ],
+        [
+          5725,
+          6993
+        ],
+        [
+          6993,
+          7869
+        ],
+        [
+          7869,
+          8183
+        ]
+      ]
+    },
+    {
+      "id": "uma",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.uma",
+      "anchorHygId": 53905,
+      "anchorName": "Dubhe (α UMa)",
+      "segments": [
+        [
+          53905,
+          53754
+        ],
+        [
+          53754,
+          57828
+        ],
+        [
+          57828,
+          59592
+        ],
+        [
+          59592,
+          53905
+        ],
+        [
+          59592,
+          62757
+        ],
+        [
+          62757,
+          65173
+        ],
+        [
+          65173,
+          67088
+        ]
+      ]
+    },
+    {
+      "id": "umi",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.umi",
+      "anchorHygId": 11734,
+      "anchorName": "Polaris (α UMi)",
+      "segments": [
+        [
+          11734,
+          85560
+        ],
+        [
+          85560,
+          81830
+        ],
+        [
+          81830,
+          76819
+        ],
+        [
+          76819,
+          72380
+        ],
+        [
+          72380,
+          74868
+        ],
+        [
+          74868,
+          79580
+        ],
+        [
+          79580,
+          76819
+        ]
+      ]
+    },
+    {
+      "id": "ori",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.ori",
+      "anchorHygId": 27919,
+      "anchorName": "Betelgeuse (α Ori)",
+      "segments": [
+        [
+          27919,
+          25273
+        ],
+        [
+          27919,
+          26662
+        ],
+        [
+          25273,
+          25865
+        ],
+        [
+          25865,
+          26246
+        ],
+        [
+          26246,
+          26662
+        ],
+        [
+          26662,
+          27298
+        ],
+        [
+          25865,
+          24378
+        ],
+        [
+          26142,
+          27919
+        ]
+      ]
+    },
+    {
+      "id": "cas",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cas",
+      "anchorHygId": 3172,
+      "anchorName": "Schedar (α Cas)",
+      "segments": [
+        [
+          744,
+          3172
+        ],
+        [
+          3172,
+          4417
+        ],
+        [
+          4417,
+          6672
+        ],
+        [
+          6672,
+          8867
+        ]
+      ]
+    },
+    {
+      "id": "cyg",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cyg",
+      "anchorHygId": 101767,
+      "anchorName": "Deneb (α Cyg)",
+      "segments": [
+        [
+          101767,
+          100128
+        ],
+        [
+          100128,
+          95648
+        ],
+        [
+          100128,
+          102157
+        ],
+        [
+          100128,
+          96858
+        ]
+      ]
+    },
+    {
+      "id": "lyr",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.lyr",
+      "anchorHygId": 90979,
+      "anchorName": "Vega (α Lyr)",
+      "segments": [
+        [
+          90979,
+          91633
+        ],
+        [
+          91633,
+          91684
+        ],
+        [
+          91684,
+          92133
+        ],
+        [
+          92133,
+          92902
+        ],
+        [
+          92902,
+          92502
+        ],
+        [
+          92502,
+          91684
+        ]
+      ]
+    },
+    {
+      "id": "aql",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.aql",
+      "anchorHygId": 97338,
+      "anchorName": "Altair (α Aql)",
+      "segments": [
+        [
+          97338,
+          96970
+        ],
+        [
+          97338,
+          97725
+        ],
+        [
+          97338,
+          95207
+        ],
+        [
+          95207,
+          93452
+        ],
+        [
+          95207,
+          97493
+        ],
+        [
+          97493,
+          99156
+        ],
+        [
+          99156,
+          96165
+        ],
+        [
+          96165,
+          93510
+        ]
+      ]
+    },
+    {
+      "id": "cma",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cma",
+      "anchorHygId": 32263,
+      "anchorName": "Sirius (α CMa)",
+      "segments": [
+        [
+          32263,
+          30251
+        ],
+        [
+          32263,
+          30049
+        ],
+        [
+          30049,
+          33492
+        ],
+        [
+          33492,
+          34354
+        ],
+        [
+          34354,
+          35806
+        ]
+      ]
+    },
+    {
+      "id": "cmi",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cmi",
+      "anchorHygId": 37173,
+      "anchorName": "Procyon (α CMi)",
+      "segments": [
+        [
+          37173,
+          36087
+        ],
+        [
+          37173,
+          36182
+        ],
+        [
+          36087,
+          36182
+        ]
+      ]
+    },
+    {
+      "id": "cru",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.cru",
+      "anchorHygId": 60530,
+      "anchorName": "Acrux (α¹ Cru)",
+      "segments": [
+        [
+          60530,
+          60893
+        ],
+        [
+          62239,
+          59565
+        ],
+        [
+          59565,
+          60075
+        ]
+      ]
+    },
+    {
+      "id": "and",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.and",
+      "anchorHygId": 676,
+      "anchorName": "Alpheratz (α And)",
+      "segments": [
+        [
+          676,
+          5436
+        ],
+        [
+          5436,
+          9618
+        ],
+        [
+          5436,
+          4426
+        ],
+        [
+          676,
+          3086
+        ]
+      ]
+    },
+    {
+      "id": "per",
+      "group": "constellation",
+      "quadrant": "",
+      "nameKey": "sky.con.per",
+      "anchorHygId": 15824,
+      "anchorName": "Mirfak (α Per)",
+      "segments": [
+        [
+          15824,
+          14540
+        ],
+        [
+          15824,
+          14292
+        ],
+        [
+          14292,
+          13234
+        ],
+        [
+          15824,
+          17316
+        ],
+        [
+          17316,
+          18485
+        ],
+        [
+          18485,
+          18201
+        ],
+        [
+          14540,
+          14632
+        ]
+      ]
+    },
+    {
+      "id": "jiao",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.jiao",
+      "anchorHygId": 65269,
+      "anchorName": "Spica (α Vir · 角宿一)",
+      "segments": [
+        [
+          65269,
+          66040
+        ]
+      ]
+    },
+    {
+      "id": "kang",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.kang",
+      "anchorHygId": 69205,
+      "anchorName": "Kang (κ Vir · 亢宿一)",
+      "segments": [
+        [
+          69205,
+          69479
+        ],
+        [
+          69479,
+          70532
+        ],
+        [
+          69751,
+          69205
+        ]
+      ]
+    },
+    {
+      "id": "di",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.di",
+      "anchorHygId": 72396,
+      "anchorName": "Zubenelgenubi (α² Lib · 氐宿一)",
+      "segments": [
+        [
+          72396,
+          74164
+        ],
+        [
+          74164,
+          76100
+        ],
+        [
+          76100,
+          74556
+        ]
+      ]
+    },
+    {
+      "id": "fang",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.fang",
+      "anchorHygId": 78029,
+      "anchorName": "Fang (π Sco · 房宿一)",
+      "segments": [
+        [
+          78029,
+          77868
+        ],
+        [
+          77868,
+          78165
+        ],
+        [
+          78165,
+          78580
+        ]
+      ]
+    },
+    {
+      "id": "xin",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.xin",
+      "anchorHygId": 80519,
+      "anchorName": "Antares (α Sco · 心宿二)",
+      "segments": [
+        [
+          79870,
+          80519
+        ],
+        [
+          80519,
+          81020
+        ]
+      ]
+    },
+    {
+      "id": "wei_e",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.wei_e",
+      "anchorHygId": 82263,
+      "anchorName": "Xamidimura (μ¹ Sco · 尾宿一)",
+      "segments": [
+        [
+          82263,
+          82144
+        ],
+        [
+          82144,
+          82477
+        ],
+        [
+          82477,
+          83885
+        ],
+        [
+          83885,
+          85965
+        ],
+        [
+          85965,
+          86804
+        ],
+        [
+          86804,
+          86403
+        ],
+        [
+          86403,
+          85665
+        ],
+        [
+          85665,
+          85436
+        ]
+      ]
+    },
+    {
+      "id": "ji",
+      "group": "mansion",
+      "quadrant": "east",
+      "nameKey": "sky.man.ji",
+      "anchorHygId": 88361,
+      "anchorName": "Alnasl (γ Sgr · 箕宿一)",
+      "segments": [
+        [
+          88361,
+          89653
+        ],
+        [
+          89653,
+          89906
+        ],
+        [
+          89906,
+          89364
+        ]
+      ]
+    },
+    {
+      "id": "dou",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.dou",
+      "anchorHygId": 91754,
+      "anchorName": "φ Sgr (斗宿一)",
+      "segments": [
+        [
+          91754,
+          90217
+        ],
+        [
+          90217,
+          92564
+        ],
+        [
+          92564,
+          93569
+        ],
+        [
+          93569,
+          93213
+        ]
+      ]
+    },
+    {
+      "id": "niu",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.niu",
+      "anchorHygId": 100020,
+      "anchorName": "Dabih (β Cap · 牛宿一)",
+      "segments": [
+        [
+          100020,
+          99743
+        ],
+        [
+          99743,
+          99254
+        ],
+        [
+          99254,
+          100555
+        ],
+        [
+          100555,
+          100797
+        ],
+        [
+          100797,
+          100701
+        ]
+      ]
+    },
+    {
+      "id": "nv",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.nv",
+      "anchorHygId": 102287,
+      "anchorName": "Albali (ε Aqr · 女宿一)",
+      "segments": [
+        [
+          102287,
+          102714
+        ],
+        [
+          102714,
+          102614
+        ],
+        [
+          102614,
+          102293
+        ]
+      ]
+    },
+    {
+      "id": "xu",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.xu",
+      "anchorHygId": 105936,
+      "anchorName": "Sadalsuud (β Aqr · 虚宿一)",
+      "segments": [
+        [
+          105936,
+          104649
+        ]
+      ]
+    },
+    {
+      "id": "wei_n",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.wei_n",
+      "anchorHygId": 108728,
+      "anchorName": "Sadalmelik (α Aqr · 危宿一)",
+      "segments": [
+        [
+          108728,
+          109081
+        ],
+        [
+          109081,
+          106972
+        ]
+      ]
+    },
+    {
+      "id": "shi",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.shi",
+      "anchorHygId": 113603,
+      "anchorName": "Markab (α Peg · 室宿一)",
+      "segments": [
+        [
+          113603,
+          113521
+        ]
+      ]
+    },
+    {
+      "id": "bi_n",
+      "group": "mansion",
+      "quadrant": "north",
+      "nameKey": "sky.man.bi_n",
+      "anchorHygId": 1065,
+      "anchorName": "Algenib (γ Peg · 壁宿一)",
+      "segments": [
+        [
+          1065,
+          676
+        ]
+      ]
+    },
+    {
+      "id": "kui",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.kui",
+      "anchorHygId": 4453,
+      "anchorName": "Kui (η And · 奎宿一)",
+      "segments": [
+        [
+          4453,
+          3685
+        ],
+        [
+          3685,
+          3025
+        ],
+        [
+          3025,
+          3086
+        ],
+        [
+          3086,
+          2906
+        ],
+        [
+          2906,
+          3871
+        ],
+        [
+          3871,
+          4426
+        ],
+        [
+          4426,
+          5436
+        ]
+      ]
+    },
+    {
+      "id": "lou",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.lou",
+      "anchorHygId": 8884,
+      "anchorName": "Sheratan (β Ari · 娄宿一)",
+      "segments": [
+        [
+          9861,
+          8884
+        ],
+        [
+          8884,
+          8813
+        ]
+      ]
+    },
+    {
+      "id": "wei_w",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.wei_w",
+      "anchorHygId": 12686,
+      "anchorName": "35 Ari (胃宿一)",
+      "segments": [
+        [
+          12686,
+          13028
+        ],
+        [
+          13028,
+          13176
+        ]
+      ]
+    },
+    {
+      "id": "mao",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.mao",
+      "anchorHygId": 17457,
+      "anchorName": "Electra (17 Tau · 昴宿一)",
+      "segments": [
+        [
+          17457,
+          17489
+        ],
+        [
+          17489,
+          17537
+        ],
+        [
+          17537,
+          17532
+        ],
+        [
+          17532,
+          17566
+        ],
+        [
+          17566,
+          17661
+        ],
+        [
+          17661,
+          17805
+        ]
+      ]
+    },
+    {
+      "id": "bi_w",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.bi_w",
+      "anchorHygId": 20837,
+      "anchorName": "Ain (ε Tau · 毕宿一)",
+      "segments": [
+        [
+          18677,
+          20155
+        ],
+        [
+          20155,
+          20405
+        ],
+        [
+          20405,
+          20597
+        ],
+        [
+          20597,
+          20837
+        ],
+        [
+          21368,
+          20833
+        ],
+        [
+          20833,
+          20661
+        ],
+        [
+          20661,
+          20155
+        ]
+      ]
+    },
+    {
+      "id": "zui",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.zui",
+      "anchorHygId": 26142,
+      "anchorName": "Meissa (λ Ori · 觜宿一)",
+      "segments": [
+        [
+          26142,
+          26111
+        ],
+        [
+          26111,
+          26301
+        ],
+        [
+          26301,
+          26142
+        ]
+      ]
+    },
+    {
+      "id": "shen",
+      "group": "mansion",
+      "quadrant": "west",
+      "nameKey": "sky.man.shen",
+      "anchorHygId": 26662,
+      "anchorName": "Alnitak (ζ Ori · 参宿一)",
+      "segments": [
+        [
+          26662,
+          26246
+        ],
+        [
+          26246,
+          25865
+        ],
+        [
+          26662,
+          27919
+        ],
+        [
+          27919,
+          25273
+        ],
+        [
+          25273,
+          25865
+        ],
+        [
+          26662,
+          27298
+        ],
+        [
+          25865,
+          24378
+        ]
+      ]
+    },
+    {
+      "id": "jing",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.jing",
+      "anchorHygId": 30270,
+      "anchorName": "Tejat (μ Gem · 井宿一)",
+      "segments": [
+        [
+          30270,
+          30810
+        ],
+        [
+          30810,
+          31601
+        ],
+        [
+          31601,
+          32276
+        ],
+        [
+          32161,
+          34000
+        ],
+        [
+          34000,
+          35253
+        ],
+        [
+          30270,
+          32161
+        ],
+        [
+          30810,
+          34000
+        ],
+        [
+          31601,
+          35253
+        ]
+      ]
+    },
+    {
+      "id": "gui",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.gui",
+      "anchorHygId": 41704,
+      "anchorName": "θ Cnc (鬼宿一)",
+      "segments": [
+        [
+          41704,
+          41790
+        ],
+        [
+          41790,
+          42687
+        ],
+        [
+          42687,
+          42792
+        ],
+        [
+          42792,
+          41704
+        ]
+      ]
+    },
+    {
+      "id": "liu",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.liu",
+      "anchorHygId": 42195,
+      "anchorName": "δ Hya (柳宿一)",
+      "segments": [
+        [
+          42195,
+          42283
+        ],
+        [
+          42283,
+          42680
+        ],
+        [
+          42680,
+          43113
+        ],
+        [
+          43113,
+          42990
+        ],
+        [
+          42990,
+          43689
+        ],
+        [
+          43689,
+          44531
+        ],
+        [
+          44531,
+          45204
+        ]
+      ]
+    },
+    {
+      "id": "xing",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.xing",
+      "anchorHygId": 46259,
+      "anchorName": "Alphard (α Hya · 星宿一)",
+      "segments": [
+        [
+          45620,
+          45679
+        ],
+        [
+          45679,
+          46259
+        ],
+        [
+          46259,
+          46611
+        ],
+        [
+          46259,
+          46376
+        ],
+        [
+          46376,
+          46643
+        ],
+        [
+          46643,
+          47297
+        ]
+      ]
+    },
+    {
+      "id": "zhang",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.zhang",
+      "anchorHygId": 48219,
+      "anchorName": "Zhang (υ¹ Hya · 张宿一)",
+      "segments": [
+        [
+          47318,
+          48219
+        ],
+        [
+          48219,
+          49181
+        ],
+        [
+          49181,
+          50924
+        ],
+        [
+          50924,
+          49700
+        ],
+        [
+          49700,
+          48219
+        ]
+      ]
+    },
+    {
+      "id": "yi",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.yi",
+      "anchorHygId": 53584,
+      "anchorName": "Alkes (α Crt · 翼宿一)",
+      "segments": [
+        [
+          53584,
+          54522
+        ],
+        [
+          54522,
+          57111
+        ],
+        [
+          57111,
+          55539
+        ],
+        [
+          55539,
+          53584
+        ],
+        [
+          55539,
+          55118
+        ],
+        [
+          55118,
+          55521
+        ],
+        [
+          55521,
+          56464
+        ],
+        [
+          56464,
+          56633
+        ],
+        [
+          56633,
+          57111
+        ],
+        [
+          53584,
+          52789
+        ],
+        [
+          57111,
+          58014
+        ]
+      ]
+    },
+    {
+      "id": "zhen",
+      "group": "mansion",
+      "quadrant": "south",
+      "nameKey": "sky.man.zhen",
+      "anchorHygId": 59621,
+      "anchorName": "Gienah (γ Crv · 轸宿一)",
+      "segments": [
+        [
+          59621,
+          60776
+        ],
+        [
+          60776,
+          61166
+        ],
+        [
+          61166,
+          59134
+        ],
+        [
+          59134,
+          59621
+        ]
+      ]
+    },
+    {
+      "id": "beidou",
+      "group": "mansion",
+      "quadrant": "circumpolar",
+      "nameKey": "sky.man.beidou",
+      "anchorHygId": 53905,
+      "anchorName": "Dubhe (α UMa · 天枢)",
+      "segments": [
+        [
+          53905,
+          53754
+        ],
+        [
+          53754,
+          57828
+        ],
+        [
+          57828,
+          59592
+        ],
+        [
+          59592,
+          53905
+        ],
+        [
+          59592,
+          62757
+        ],
+        [
+          62757,
+          65173
+        ],
+        [
+          65173,
+          67088
+        ]
+      ],
+      "dashedSegments": [
+        [
+          53754,
+          53905
+        ],
+        [
+          53905,
+          11734
+        ]
+      ]
+    },
+    {
+      "id": "beiji",
+      "group": "mansion",
+      "quadrant": "circumpolar",
+      "nameKey": "sky.man.beiji",
+      "anchorHygId": 11734,
+      "anchorName": "Polaris (α UMi · 勾陈一)",
+      "segments": []
+    }
+  ]
+}
