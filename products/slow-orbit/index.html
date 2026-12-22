@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>Slow Orbit — Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky | Fawnfell</title>
-  <meta name="description" content="Slow Orbit by Fawnfell is a quiet orbital Pomodoro focus timer and white noise app with 12,000+ real J2000 stars, a dual-track cabin mixer, OLED deep-dim mode, and optional one-time unlocks—no subscriptions, no ads, no account.">
+  <meta name="description" content="Slow Orbit: subscription-free Pomodoro timer with 12,000+ real J2000 stars, 24 destinations, 9 free ships, 15 soundscapes, OLED dim &amp; iCloud sync.">
   <link rel="canonical" href="https://fawnfell.com/products/slow-orbit/">
   <link rel="alternate" hreflang="en" href="https://fawnfell.com/products/slow-orbit/">
   <link rel="alternate" hreflang="ja" href="https://fawnfell.com/products/slow-orbit/ja/">
@@ -62,6 +62,16 @@
     .shot-rail.so-shots .phone-frame { aspect-ratio: 540 / 1169; border-radius: 24px; border-color: #232A36; background: #0A0F16; }
     .shot-rail.so-shots .phone-frame img { object-fit: cover; }
     .so-note { margin: .8rem 0 0; font-size: .86rem; color: rgba(232,238,246,.78); }
+    .so-quote {
+      margin: 1.25rem 0 0;
+      padding: .9rem 1.15rem;
+      border-inline-start: 3px solid #E0A659;
+      background: rgba(224, 166, 89, .08);
+      border-radius: 0 10px 10px 0;
+      font-size: .95rem;
+      line-height: 1.65;
+    }
+    .so-quote cite { display: block; margin-top: .45rem; font-size: .82rem; font-style: normal; opacity: .78; }
     .so-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @media (max-width: 640px) {
       .so-features { grid-template-columns: minmax(0, 1fr); }
@@ -117,22 +127,41 @@
       {
         "@type": "SoftwareApplication",
         "name": "Slow Orbit",
-        "operatingSystem": "iOS, Web",
+        "operatingSystem": "iOS, iPadOS, Web",
         "applicationCategory": "ProductivityApplication",
-        "description": "Slow Orbit by Fawnfell is a quiet orbital Pomodoro focus timer and white noise app with 12,000+ real J2000 stars, a dual-track cabin mixer, OLED deep-dim mode, and optional one-time unlocks—no subscriptions, no ads, no account.",
+        "description": "Slow Orbit by Fawnfell is a quiet, subscription-free orbital Pomodoro focus timer with 12,000+ real J2000 stars (HYG v4.2 & OpenNGC), 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track soundscapes, OLED deep-dim mode, and personal iCloud sync.",
         "inLanguage": ["en", "ja", "ko", "zh-Hant", "zh-Hans"],
         "url": "https://fawnfell.com/products/slow-orbit/",
         "image": "https://fawnfell.com/assets/brand/og-slow-orbit.jpg",
+        "screenshot": [
+          "https://fawnfell.com/assets/screenshots/slow-orbit/01_drydock.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/02_launch.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/03_cockpit_cruise.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/04_soundscape_sheet.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/06_arrival_and_loot.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/08_starmap.webp"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
         "featureList": [
-          "Real J2000 star sky with 12,000+ stars and deep-sky nebulae in true celestial coordinates",
-          "Dual-track cabin mixer blending white-noise ambience with ambient music",
-          "OLED deep-dim and zero-blur UI with optional lock-screen audio",
-          "Drydock repairs and salvage loop from completed focus flights"
+          "Real J2000 star sky with 12,000+ catalogued stars and deep-sky nebulae mapped from HYG v4.2 (ESA Hipparcos/Tycho) and OpenNGC",
+          "24 real celestial destinations: 7 free Era I inner-solar ports plus 17 deep-space ports including Saturn, Proxima Centauri, Orion, and Polaris",
+          "9-ship fleet across 4 eras (starter vessel plus 8 buildable starships) completely free to build with unlimited drydock berths",
+          "Dual-track cabin audio mixer with 15 loops (10 ambient noise tracks and 5 original deep-space music tracks) plus optional lock-screen playback",
+          "OLED deep-dim mode, 100% offline-first local storage with optional personal iCloud Key-Value sync, zero ads, and zero subscriptions"
         ],
         "offers": [
           {
             "@type": "Offer",
-            "name": "Slow Orbit",
+            "name": "Slow Orbit (Free Forever)",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
@@ -143,6 +172,8 @@
             "name": "Cabin Soundscape Pack",
             "price": "3.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/#unlocks",
             "category": "One-time non-consumable in-app purchase"
           },
           {
@@ -150,6 +181,8 @@
             "name": "Deep Space Lifetime Pass",
             "price": "9.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/#unlocks",
             "category": "One-time non-consumable in-app purchase"
           }
         ]
@@ -162,7 +195,7 @@
             "name": "Why is Slow Orbit subscription-free—and what happens if I miss a day?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit is a calm, ADHD-friendly Pomodoro timer with no subscription, no recurring charges, and no streak penalties. The app is free to use, and the only paid options are two optional one-time purchases on the Apple App Store: the Cabin Soundscape Pack ($3.99) and the Deep Space Lifetime Pass ($9.99). If you skip a day, nothing resets or expires; your focus sessions simply wait where you left them."
+              "text": "Slow Orbit is a calm, ADHD-friendly Pomodoro timer with zero subscriptions, zero recurring fees, and zero streak penalties. Core focus sessions, all 9 starships, and 7 Era I routes are free forever; optional upgrades are two one-time Apple App Store purchases ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass). Skip a day and nothing resets or breaks—your fleet simply waits where you left it."
             }
           },
           {
@@ -170,7 +203,7 @@
             "name": "What makes Slow Orbit different from a plain Pomodoro, study timer, or white-noise app?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit pairs a 25- or 45-minute Pomodoro focus timer with a 12,000+ star J2000 sky mapped in true celestial coordinates, so real stars and deep-sky nebulae drift past your viewport while you work. A dual-track cabin mixer blends ambience—Hull Hum, Viewport Rain, Night Thunder, and Cabin Hearth—with ambient music, and completed sessions feed a drydock repair loop instead of streaks or badges."
+              "text": "Slow Orbit pairs 25- or 45-minute focus sessions with 12,000+ real stars and deep-sky nebulae mapped in true J2000 coordinates from the HYG v4.2 (ESA Hipparcos/Tycho) and OpenNGC catalogues, plus NASA/ESA public-domain planetary textures. A dual-track mixer blends 10 cabin ambient loops with 5 original deep-space music tracks, and every finished flight brings back salvage to build a 9-ship fleet across 4 eras—without streaks or social noise."
             }
           },
           {
@@ -178,7 +211,7 @@
             "name": "What do I get for free, and what do the $3.99 and $9.99 one-time unlocks include?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The free version includes the full focus timer, Era I inner-system routes, drydock repairs, and two signature soundscapes: Hull Hum (engine hum) and Viewport Rain (window rain). The Cabin Soundscape Pack ($3.99 one-time) unlocks all 15 dual-track ambient and music loops. The Deep Space Lifetime Pass ($9.99 one-time) adds all 15 soundscapes, all 4 shipyard eras, all 5 deep-space route packs, and future expansions. Both are one-time, non-consumable purchases billed by the Apple App Store—no subscriptions."
+              "text": "Free Forever includes the full Pomodoro timer, 7 Era I inner-solar destinations, all 9 starships (starter plus 8 buildable) with unlimited berths, and 2 signature soundscapes (Hull Hum and Viewport Rain) with dual-track mixing and lock-screen audio. The Cabin Soundscape Pack ($3.99 one-time) unlocks the remaining 13 premium loops (15 total). The Deep Space Lifetime Pass ($9.99 one-time) unlocks all 24 celestial destinations (Saturn, Proxima Centauri, Orion, Polaris, and more), all 4 era drydock backdrops, deep-space high-yield sampling (about 2-3x yield), all 15 soundscapes, and future expansions."
             }
           },
           {
@@ -186,7 +219,7 @@
             "name": "Does Slow Orbit work offline, and where is my focus data stored?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit is local-first: once loaded, the core focus timer and star sky run without an account, cloud sync, or a network connection, and your focus records, drydock progress, and settings are stored only on your device (UserDefaults on iOS, SharedPreferences in the web build). There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking. Optional purchases are billed by the Apple App Store, and RevenueCat verifies anonymous purchase history only to unlock app features—never linked to your identity or used for tracking. Read the full Privacy Policy."
+              "text": "Yes. Slow Orbit is 100% offline-first: the focus timer, J2000 star sky, drydock, and bundled soundscapes run without an internet connection or account. Focus history, fleet progress, and preferences stay on your device (UserDefaults on iOS, SharedPreferences in the web demo) and, on Apple devices signed in to iCloud, sync across your own devices via personal iCloud Key-Value Storage (NSUbiquitousKeyValueStore)—never sent to Fawnfell servers. There are no ads, analytics SDKs, or IDFA; RevenueCat verifies anonymous purchase history only."
             }
           },
           {
@@ -194,7 +227,23 @@
             "name": "What is the difference between the web demo and the full iOS app?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The web demo runs the core focus timer and real J2000 star sky directly in your browser and supports ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS version adds background lock-screen audio (UIBackgroundModes = audio), OLED deep-dim mode, Apple App Store one-time purchases, and future expansions. The full iOS app is in final App Store prep; you can try the free web demo now."
+              "text": "The free web demo runs the core focus timer (including a 1-minute preview preset), Era I inner-solar routes, and the real J2000 star sky directly in your browser with ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS app adds optional lock-screen background audio (UIBackgroundModes = audio), automatic OLED deep-dim mode, personal iCloud sync across iPhone and iPad, and optional one-time App Store unlocks for all 24 destinations, 4 era drydock backdrops, and 15 soundscapes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Slow Orbit suitable for ADHD, late-night studying, or iPad desk focus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Slow Orbit is designed specifically for low-friction deep work, ADHD-friendly pacing, and late-night study sessions. There are no streak penalties or distracting feeds, OLED deep-dim mode automatically dims idle screens to prevent glare and burn-in, dual-track audio blends steady engine hum or window rain with soft ambient music, and iPad supports full landscape and portrait desk layouts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I build all 9 starships for free without buying the Deep Space Pass?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All 8 buildable starships across Eras I through IV (9 vessels total including your starter ship) are 100% free to build with unlimited drydock berths and zero ship paywalls. Inner-solar frontier stations provide fallback sources for every material tier so free players can complete the full fleet without deadlocks; the $9.99 Deep Space Lifetime Pass adds 24 celestial destinations, 4 era drydock backdrops, all 15 soundscapes, and roughly 2-3x higher deep-space sampling efficiency."
             }
           }
         ]
@@ -210,18 +259,18 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:title" content="Slow Orbit — Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky | Fawnfell">
-  <meta property="og:description" content="Slow Orbit by Fawnfell is a quiet orbital Pomodoro focus timer and white noise app with 12,000+ real J2000 stars, a dual-track cabin mixer, OLED deep-dim mode, and optional one-time unlocks—no subscriptions, no ads, no account.">
+  <meta property="og:description" content="Slow Orbit: subscription-free Pomodoro timer with 12,000+ real J2000 stars, 24 destinations, 9 free ships, 15 soundscapes, OLED dim &amp; iCloud sync.">
   <meta property="og:url" content="https://fawnfell.com/products/slow-orbit/">
   <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta property="og:image:alt" content="Slow Orbit — Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Slow Orbit — Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky | Fawnfell">
-  <meta name="twitter:description" content="Slow Orbit by Fawnfell is a quiet orbital Pomodoro focus timer and white noise app with 12,000+ real J2000 stars, a dual-track cabin mixer, OLED deep-dim mode, and optional one-time unlocks—no subscriptions, no ads, no account.">
+  <meta name="twitter:description" content="Slow Orbit: subscription-free Pomodoro timer with 12,000+ real J2000 stars, 24 destinations, 9 free ships, 15 soundscapes, OLED dim &amp; iCloud sync.">
   <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
-  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
   <!-- End Open Graph & Twitter Card -->
 <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -270,7 +319,7 @@
           <div class="banner-copy">
             <p class="eyebrow"><span class="keep-case">iOS</span> · Launching Soon on the App Store · Web Demo Live</p>
             <h1><span class="title-main">Slow Orbit</span><span class="title-sep" aria-hidden="true"> — </span><span class="title-sub">Orbital Pomodoro Focus Timer &amp; Real J2000 Star Sky</span></h1>
-            <p class="lead">Drift past real stars while you work or study. Slow Orbit is a quiet orbital Pomodoro focus timer with 25- or 45-minute sessions, 12,000+ real J2000 stars, a dual-track white noise and ambient music mixer, OLED deep-dim mode, and zero subscriptions—pay once only if you want more.</p>
+            <p class="lead">Slow Orbit is a quiet, subscription-free orbital Pomodoro focus timer for iPhone, iPad, and Web. Pick a 25- or 45-minute session and drift past 12,000+ real J2000 stars (HYG v4.2 &amp; OpenNGC), mix cabin white noise with deep-space music, and build a 9-ship fleet for free—with OLED deep-dim, personal iCloud sync, and optional one-time unlocks ($3.99 / $9.99).</p>
             <p class="so-badge">iOS App · Launching Soon on the App Store</p>
             <div class="cta-row">
               <a class="btn btn-banner-primary" href="/products/slow-orbit/demo/?lang=en">Try Web Demo (Free)</a>
@@ -350,71 +399,144 @@
 
       <section id="features">
         <h2>Built for Calm Concentration</h2>
-        <p>Every part of Slow Orbit is tuned to lower noise and make deep work feel like a quiet flight.</p>
+        <p>Slow Orbit combines catalogued astronomy, independent dual-track acoustics, OLED power discipline, and a zero-paywall 9-ship drydock loop so long study or work sessions feel like a quiet voyage.</p>
         <div class="grid-cards so-features">
           <article class="card">
-            <div><span class="tag">Star Sky</span><h3>Real J2000 Star Sky</h3></div>
-            <p>12,000+ real stars and deep-sky nebulae are mapped in true celestial coordinates, so the sky outside your viewport drifts past the way the night sky actually does.</p>
+            <div><span class="tag">Real Astronomy</span><h3>12,000+ Real J2000 Stars &amp; 24 Destinations</h3></div>
+            <p>Mapped in true equatorial coordinates from the <a href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer"><strong>HYG v4.2</strong></a> (<a href="https://www.cosmos.esa.int/web/hipparcos" target="_blank" rel="noopener noreferrer">ESA Hipparcos &amp; Tycho SP-1200</a>) and <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer"><strong>OpenNGC</strong></a> deep-sky catalogues, paired with NASA and ESA/Hubble public-domain celestial textures across 24 real solar and interstellar destinations.</p>
           </article>
           <article class="card">
-            <div><span class="tag">Cabin Audio</span><h3>Dual-Track Cabin Mixer</h3></div>
-            <p>Blend cabin ambience—Hull Hum, Viewport Rain, Night Thunder, and Cabin Hearth—with gentle ambient music on two independent tracks. Each soundscape is its own dual-track loop.</p>
+            <div><span class="tag">Cabin Audio</span><h3>15-Loop Dual-Track Cabin Mixer</h3></div>
+            <p>Independently balance 10 ambient cabin tracks (Hull Hum, Viewport Rain, Night Thunder, Cabin Hearth, and more) with 5 original deep-space music loops. Dual-track mixing and optional lock-screen audio work on the 2 free starter tracks right away.</p>
           </article>
           <article class="card">
-            <div><span class="tag">OLED &amp; Battery</span><h3>Battery &amp; OLED Friendly</h3></div>
-            <p>Slow Orbit automatically deep-dims after idle time and uses a zero-blur interface. Optional lock-screen background audio lets cabin ambience keep playing while your screen is off.</p>
+            <div><span class="tag">OLED &amp; Offline</span><h3>OLED Deep-Dim, Offline &amp; Personal iCloud</h3></div>
+            <p>Automatic deep-dim mode protects OLED panels and tired eyes during late-night focus, with a crisp zero-blur interface on iPhone and iPad. Works 100% offline with local storage and optional personal iCloud Key-Value sync across your own Apple devices.</p>
           </article>
           <article class="card">
-            <div><span class="tag">Drydock Loop</span><h3>Gentle Progress Loop</h3></div>
-            <p>Completed focus flights bring orbital salvage home. Spend it in the drydock to repair and outfit your ship—no social feeds, no streak penalties, no pressure.</p>
+            <div><span class="tag">9-Ship Fleet</span><h3>Build All 9 Starships Free · Zero Streaks</h3></div>
+            <p>Completed focus flights return orbital salvage to construct all 8 unlockable starships across 4 eras (9 vessels total with your starter ship) with unlimited drydock berths. Zero ship paywalls, zero social feeds, and zero streak penalties.</p>
           </article>
+        </div>
+        <blockquote class="so-quote">
+          “A focus timer should feel like a quiet room, not a debt collector. Skip a day and nothing breaks—all 9 starships remain free to build at your own pace, while the real J2000 sky waits outside the viewport.”
+          <cite>— Fawnfell Studio Design Note · Built on HYG v4.2 (ESA SP-1200) &amp; OpenNGC</cite>
+        </blockquote>
+      </section>
+
+      <section id="comparison">
+        <h2>How Slow Orbit Compares to Typical Focus &amp; White-Noise Apps</h2>
+        <p>Instead of charging $30–$60 every year or punishing missed days with broken streaks, Slow Orbit pairs real astronomical visuals and a free 9-ship drydock loop with optional one-time ownership.</p>
+        <div class="table-wrapper" role="region" aria-labelledby="compare-caption" tabindex="0">
+          <table>
+            <caption id="compare-caption">Quantitative comparison: Slow Orbit vs. subscription focus apps, plain white-noise apps, and built-in timers</caption>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Slow Orbit</th>
+                <th>Subscription Focus Apps</th>
+                <th>Plain White-Noise Apps</th>
+                <th>System Clock / Timer</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>Pricing model</th>
+                <td data-label="Slow Orbit"><strong>$0 free forever</strong> · optional $3.99 or $9.99 one-time</td>
+                <td data-label="Subscription Focus Apps">$30–$60 / year recurring</td>
+                <td data-label="Plain White-Noise Apps">Freemium or $20–$40 / year</td>
+                <td data-label="System Clock / Timer">Free</td>
+              </tr>
+              <tr>
+                <th>Streak &amp; social pressure</th>
+                <td data-label="Slow Orbit"><strong>0 streak penalties</strong> · 0 social feeds</td>
+                <td data-label="Subscription Focus Apps">Daily streak loss &amp; leaderboards</td>
+                <td data-label="Plain White-Noise Apps">None</td>
+                <td data-label="System Clock / Timer">None</td>
+              </tr>
+              <tr>
+                <th>Visuals &amp; star sky</th>
+                <td data-label="Slow Orbit"><strong>12,000+ real J2000 stars</strong> (HYG v4.2 / OpenNGC) · 24 destinations</td>
+                <td data-label="Subscription Focus Apps">Static illustrations or generic animations</td>
+                <td data-label="Plain White-Noise Apps">Static wallpaper or audio only</td>
+                <td data-label="System Clock / Timer">Plain digits</td>
+              </tr>
+              <tr>
+                <th>Long-term motivation</th>
+                <td data-label="Slow Orbit"><strong>9 starships across 4 eras</strong> free to build · unlimited berths</td>
+                <td data-label="Subscription Focus Apps">Badges or paywalled cosmetics</td>
+                <td data-label="Plain White-Noise Apps">None</td>
+                <td data-label="System Clock / Timer">None</td>
+              </tr>
+              <tr>
+                <th>Audio &amp; OLED care</th>
+                <td data-label="Slow Orbit"><strong>15 dual-track loops</strong> + lock-screen audio + auto OLED deep-dim</td>
+                <td data-label="Subscription Focus Apps">Basic single track; bright UI</td>
+                <td data-label="Plain White-Noise Apps">Audio mixer; no Pomodoro loop</td>
+                <td data-label="System Clock / Timer">No ambient audio</td>
+              </tr>
+              <tr>
+                <th>Offline &amp; privacy</th>
+                <td data-label="Slow Orbit"><strong>100% offline</strong> · 0 accounts · 0 ads · personal iCloud sync</td>
+                <td data-label="Subscription Focus Apps">Cloud account &amp; analytics tracking</td>
+                <td data-label="Plain White-Noise Apps">Often ad-supported or account-gated</td>
+                <td data-label="System Clock / Timer">Offline</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section id="unlocks">
-        <h2>Free to Use · Optional One-Time Unlocks</h2>
-        <p>Slow Orbit is free forever, including the full focus timer, Era I inner-system routes, drydock repairs, and two signature soundscapes: Hull Hum and Viewport Rain. If you want more soundscapes, eras, or routes, two one-time purchases unlock them—no subscription, no account, no ads.</p>
+        <h2>Free Forever · Optional One-Time Unlocks</h2>
+        <p>Every player can use the full Pomodoro focus timer, fly 7 Era I inner-solar destinations, build all 9 starships across 4 eras with unlimited berths, and mix 2 starter soundscapes (with lock-screen audio) free forever. Two optional one-time purchases expand audio, destinations, drydock backdrops, and deep-space sampling efficiency—no subscriptions, no accounts, no ads.</p>
         <div class="table-wrapper" role="region" aria-labelledby="unlocks-caption" tabindex="0">
           <table>
-            <caption id="unlocks-caption">Slow Orbit feature comparison: Free, Cabin Soundscape Pack, and Deep Space Lifetime Pass</caption>
+            <caption id="unlocks-caption">Slow Orbit feature comparison: Free Forever, Cabin Soundscape Pack ($3.99), and Deep Space Lifetime Pass ($9.99)</caption>
             <thead>
               <tr>
                 <th>Feature</th>
-                <th>Free</th>
+                <th>Free Forever ($0)</th>
                 <th>Cabin Soundscape Pack ($3.99 one-time)</th>
                 <th>Deep Space Lifetime Pass ($9.99 one-time)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th>Focus timer &amp; routes</th>
-                <td data-label="Free">Full focus timer + Era I inner-system routes</td>
-                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">Same as Free</td>
-                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">Same + all 5 deep-space route packs</td>
+                <th>Focus timer &amp; destinations</th>
+                <td data-label="Free Forever ($0)">Full Pomodoro timer + <strong>7 Era I</strong> inner-solar destinations</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">Same as Free (7 Era I destinations)</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)"><strong>All 24 real destinations</strong> (Saturn, Proxima Centauri, Orion, Polaris &amp; more)</td>
+              </tr>
+              <tr>
+                <th>Starship fleet &amp; berths</th>
+                <td data-label="Free Forever ($0)"><strong>All 9 starships</strong> (starter + 8 buildable) free · unlimited berths</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">All 9 starships free · unlimited berths</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">All 9 starships free · unlimited berths</td>
+              </tr>
+              <tr>
+                <th>Drydock era backdrops</th>
+                <td data-label="Free Forever ($0)">Era I industrial berth backdrop</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">Era I industrial berth backdrop</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)"><strong>All 4 era backdrops</strong> (Industrial, Night, Orbital Ring &amp; Sky Berth)</td>
+              </tr>
+              <tr>
+                <th>Material sampling yield</th>
+                <td data-label="Free Forever ($0)">Inner-solar baseline (1×, zero deadlocks across all 9 materials)</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">Inner-solar baseline (1×)</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)"><strong>Deep-space high-yield zones (~2–3×)</strong></td>
               </tr>
               <tr>
                 <th>Soundscapes &amp; music</th>
-                <td data-label="Free">2 signature soundscapes (Hull Hum &amp; Viewport Rain)</td>
-                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">All 15 dual-track ambient &amp; music loops</td>
-                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">All 15 soundscapes</td>
+                <td data-label="Free Forever ($0)">2 starter loops (Hull Hum &amp; Viewport Rain) + dual-track mixer &amp; lock-screen audio</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)"><strong>All 15 dual-track loops</strong> (10 ambient + 5 original music)</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)"><strong>All 15 dual-track loops included</strong></td>
               </tr>
               <tr>
-                <th>Drydock &amp; shipyard</th>
-                <td data-label="Free">Drydock repairs</td>
-                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">Drydock repairs</td>
-                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">All 4 shipyard eras</td>
-              </tr>
-              <tr>
-                <th>Future expansions</th>
-                <td data-label="Free">—</td>
-                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">—</td>
-                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">Included</td>
-              </tr>
-              <tr>
-                <th>Billing</th>
-                <td data-label="Free">Free forever</td>
-                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">One-time, non-consumable (Apple App Store)</td>
-                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)">One-time, non-consumable (Apple App Store)</td>
+                <th>Future expansions &amp; billing</th>
+                <td data-label="Free Forever ($0)">Free forever · no subscription</td>
+                <td data-label="Cabin Soundscape Pack ($3.99 one-time)">One-time non-consumable (Apple App Store)</td>
+                <td data-label="Deep Space Lifetime Pass ($9.99 one-time)"><strong>Future expansions included</strong> · one-time non-consumable</td>
               </tr>
             </tbody>
           </table>
@@ -429,7 +551,7 @@
 
       <section id="privacy">
         <h2>Private by Design</h2>
-        <p>Slow Orbit is local-first. Your focus sessions, drydock progress, and settings are stored only on your device—UserDefaults on iOS and SharedPreferences in the web build. There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking.</p>
+        <p>Slow Orbit is local-first. Your focus records, drydock progress, and settings are stored on your device (<code>UserDefaults</code> on iOS and <code>SharedPreferences</code> in the web demo). On Apple devices signed in to iCloud, progress may also sync across your own devices through Apple’s personal iCloud Key-Value Storage (<code>NSUbiquitousKeyValueStore</code>), which Fawnfell cannot access. There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking.</p>
         <p>Optional purchases are billed by the Apple App Store. RevenueCat verifies anonymous purchase history solely to unlock app features; it is not linked to your identity and is never used for tracking. Read the full <a href="/products/slow-orbit/privacy/">Privacy Policy</a>.</p>
       </section>
 
@@ -438,23 +560,31 @@
         <div class="faq-list">
           <details name="faq" open>
             <summary>Why is Slow Orbit subscription-free—and what happens if I miss a day?</summary>
-            <p>Slow Orbit is a calm, ADHD-friendly Pomodoro timer with no subscription, no recurring charges, and no streak penalties. The app is free to use, and the only paid options are two optional one-time purchases on the Apple App Store: the Cabin Soundscape Pack ($3.99) and the Deep Space Lifetime Pass ($9.99). If you skip a day, nothing resets or expires; your focus sessions simply wait where you left them.</p>
+            <p>Slow Orbit is a calm, ADHD-friendly Pomodoro timer with zero subscriptions, zero recurring fees, and zero streak penalties. Core focus sessions, all 9 starships, and 7 Era I routes are free forever; optional upgrades are two one-time Apple App Store purchases ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass). Skip a day and nothing resets or breaks—your fleet simply waits where you left it.</p>
           </details>
           <details name="faq">
             <summary>What makes Slow Orbit different from a plain Pomodoro, study timer, or white-noise app?</summary>
-            <p>Slow Orbit pairs a 25- or 45-minute Pomodoro focus timer with a 12,000+ star J2000 sky mapped in true celestial coordinates, so real stars and deep-sky nebulae drift past your viewport while you work. A dual-track cabin mixer blends ambience—Hull Hum, Viewport Rain, Night Thunder, and Cabin Hearth—with ambient music, and completed sessions feed a drydock repair loop instead of streaks or badges.</p>
+            <p>Slow Orbit pairs 25- or 45-minute focus sessions with 12,000+ real stars and deep-sky nebulae mapped in true J2000 coordinates from the HYG v4.2 (ESA Hipparcos/Tycho) and OpenNGC catalogues, plus NASA/ESA public-domain planetary textures. A dual-track mixer blends 10 cabin ambient loops with 5 original deep-space music tracks, and every finished flight brings back salvage to build a 9-ship fleet across 4 eras—without streaks or social noise.</p>
           </details>
           <details name="faq">
             <summary>What do I get for free, and what do the $3.99 and $9.99 one-time unlocks include?</summary>
-            <p>The free version includes the full focus timer, Era I inner-system routes, drydock repairs, and two signature soundscapes: Hull Hum (engine hum) and Viewport Rain (window rain). The Cabin Soundscape Pack ($3.99 one-time) unlocks all 15 dual-track ambient and music loops. The Deep Space Lifetime Pass ($9.99 one-time) adds all 15 soundscapes, all 4 shipyard eras, all 5 deep-space route packs, and future expansions. Both are one-time, non-consumable purchases billed by the Apple App Store—no subscriptions.</p>
+            <p>Free Forever includes the full Pomodoro timer, 7 Era I inner-solar destinations, all 9 starships (starter plus 8 buildable) with unlimited berths, and 2 signature soundscapes (Hull Hum and Viewport Rain) with dual-track mixing and lock-screen audio. The Cabin Soundscape Pack ($3.99 one-time) unlocks the remaining 13 premium loops (15 total). The Deep Space Lifetime Pass ($9.99 one-time) unlocks all 24 celestial destinations (Saturn, Proxima Centauri, Orion, Polaris, and more), all 4 era drydock backdrops, deep-space high-yield sampling (about 2–3× yield), all 15 soundscapes, and future expansions.</p>
           </details>
           <details name="faq">
             <summary>Does Slow Orbit work offline, and where is my focus data stored?</summary>
-            <p>Slow Orbit is local-first: once loaded, the core focus timer and star sky run without an account, cloud sync, or a network connection, and your focus records, drydock progress, and settings are stored only on your device (UserDefaults on iOS, SharedPreferences in the web build). There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking. Optional purchases are billed by the Apple App Store, and RevenueCat verifies anonymous purchase history only to unlock app features—never linked to your identity or used for tracking. Read the full <a href="/products/slow-orbit/privacy/">Privacy Policy</a>.</p>
+            <p>Yes. Slow Orbit is 100% offline-first: the focus timer, J2000 star sky, drydock, and bundled soundscapes run without an internet connection or account. Focus history, fleet progress, and preferences stay on your device (UserDefaults on iOS, SharedPreferences in the web demo) and, on Apple devices signed in to iCloud, sync across your own devices via personal iCloud Key-Value Storage (NSUbiquitousKeyValueStore)—never sent to Fawnfell servers. There are no ads, analytics SDKs, or IDFA; RevenueCat verifies anonymous purchase history only. Read the full <a href="/products/slow-orbit/privacy/">Privacy Policy</a>.</p>
           </details>
           <details name="faq">
             <summary>What is the difference between the web demo and the full iOS app?</summary>
-            <p>The web demo runs the core focus timer and real J2000 star sky directly in your browser and supports ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS version adds background lock-screen audio (UIBackgroundModes = audio), OLED deep-dim mode, Apple App Store one-time purchases, and future expansions. The full iOS app is in final App Store prep; you can try the <a href="/products/slow-orbit/demo/?lang=en">free web demo</a> now.</p>
+            <p>The free web demo runs the core focus timer (including a 1-minute preview preset), Era I inner-solar routes, and the real J2000 star sky directly in your browser with ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS app adds optional lock-screen background audio (UIBackgroundModes = audio), automatic OLED deep-dim mode, personal iCloud sync across iPhone and iPad, and optional one-time App Store unlocks for all 24 destinations, 4 era drydock backdrops, and 15 soundscapes. Try the <a href="/products/slow-orbit/demo/?lang=en">free web demo</a> now.</p>
+          </details>
+          <details name="faq">
+            <summary>Is Slow Orbit suitable for ADHD, late-night studying, or iPad desk focus?</summary>
+            <p>Yes. Slow Orbit is designed specifically for low-friction deep work, ADHD-friendly pacing, and late-night study sessions. There are no streak penalties or distracting feeds, OLED deep-dim mode automatically dims idle screens to prevent glare and burn-in, dual-track audio blends steady engine hum or window rain with soft ambient music, and iPad supports full landscape and portrait desk layouts.</p>
+          </details>
+          <details name="faq">
+            <summary>Can I build all 9 starships for free without buying the Deep Space Pass?</summary>
+            <p>Yes. All 8 buildable starships across Eras I through IV (9 vessels total including your starter ship) are 100% free to build with unlimited drydock berths and zero ship paywalls. Inner-solar frontier stations provide fallback sources for every material tier so free players can complete the full fleet without deadlocks; the $9.99 Deep Space Lifetime Pass adds 24 celestial destinations, 4 era drydock backdrops, all 15 soundscapes, and roughly 2–3× higher deep-space sampling efficiency.</p>
           </details>
         </div>
       </section>

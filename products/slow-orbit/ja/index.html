@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell</title>
-  <meta name="description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <meta name="description" content="サブスク不要の宇宙ポモドーロ『Slow Orbit』。12,000+実在J2000星空・全24目的地・全9隻無料建造・15種デュアル音源・OLED省電力・iCloud同期対応。">
   <link rel="canonical" href="https://fawnfell.com/products/slow-orbit/ja/">
   <link rel="alternate" hreflang="en" href="https://fawnfell.com/products/slow-orbit/">
   <link rel="alternate" hreflang="ja" href="https://fawnfell.com/products/slow-orbit/ja/">
@@ -62,6 +62,16 @@
     .shot-rail.so-shots .phone-frame { aspect-ratio: 540 / 1169; border-radius: 24px; border-color: #232A36; background: #0A0F16; }
     .shot-rail.so-shots .phone-frame img { object-fit: cover; }
     .so-note { margin: .8rem 0 0; font-size: .86rem; color: rgba(232,238,246,.78); }
+    .so-quote {
+      margin: 1.25rem 0 0;
+      padding: .9rem 1.15rem;
+      border-inline-start: 3px solid #E0A659;
+      background: rgba(224, 166, 89, .08);
+      border-radius: 0 10px 10px 0;
+      font-size: .95rem;
+      line-height: 1.65;
+    }
+    .so-quote cite { display: block; margin-top: .45rem; font-size: .82rem; font-style: normal; opacity: .78; }
     .so-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @media (max-width: 640px) {
       .so-features { grid-template-columns: minmax(0, 1fr); }
@@ -154,22 +164,41 @@
       {
         "@type": "SoftwareApplication",
         "name": "Slow Orbit",
-        "operatingSystem": "iOS, Web",
+        "operatingSystem": "iOS, iPadOS, Web",
         "applicationCategory": "ProductivityApplication",
-        "description": "Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。",
+        "description": "Fawnfellの『Slow Orbit』は、HYG v4.2・OpenNGCに基づく12,000以上の実在するJ2000恒星、全24の天体目的地、無料で建造できる4紀元・全9隻の艦隊、全15種のデュアル音響ミキサー、OLEDディープディム、個人iCloud同期を備えたサブスク不要の宇宙ポモドーロタイマーです。",
         "inLanguage": ["en", "ja", "ko", "zh-Hant", "zh-Hans"],
         "url": "https://fawnfell.com/products/slow-orbit/ja/",
         "image": "https://fawnfell.com/assets/brand/og-slow-orbit.jpg",
+        "screenshot": [
+          "https://fawnfell.com/assets/screenshots/slow-orbit/01_drydock.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/02_launch.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/03_cockpit_cruise.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/04_soundscape_sheet.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/06_arrival_and_loot.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/08_starmap.webp"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
         "featureList": [
-          "J2000 星表に基づく12,000以上の恒星と深空の星雲を天球座標どおりに描画",
-          "船内の環境音とアンビエント音楽を独立して重ねるデュアルトラック・ミキサー",
-          "OLED ディープディムとゼロブラーUI、任意のロック画面・バックグラウンド再生",
-          "集中フライトで持ち帰った資材によるドック修理とサルベージ・ループ"
+          "HYG v4.2（ESA Hipparcos/Tycho）とOpenNGC星表に基づく12,000以上の実在J2000恒星と深空星雲",
+          "全24の実在天体目的地（無料の紀元I内太陽系7か所＋土星・プロキシマ・オリオン座・北極星など深宇宙17か所）",
+          "初期艇を含む4紀元・全9隻の宇宙船をすべて無料で建造可能・バース数無制限・艦船課金なし",
+          "船内環境音10種と深宇宙アンビエント音楽5種を重ねる全15種のデュアルトラック・ミキサーとロック画面再生",
+          "OLEDディープディム、100%オフライン動作＋個人iCloudキー値同期、広告なし・サブスクなし"
         ],
         "offers": [
           {
             "@type": "Offer",
-            "name": "Slow Orbit",
+            "name": "Slow Orbit（ずっと無料）",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
@@ -180,6 +209,8 @@
             "name": "船室サウンドパック",
             "price": "3.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/ja/#unlocks",
             "category": "買い切り（非消耗型）アプリ内課金"
           },
           {
@@ -187,6 +218,8 @@
             "name": "深宇宙ライフタイムパス",
             "price": "9.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/ja/#unlocks",
             "category": "買い切り（非消耗型）アプリ内課金"
           }
         ]
@@ -199,7 +232,7 @@
             "name": "Slow Orbit にサブスクはありません。1日休んでも罰則はありますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。アプリ本体は無料で、有料オプションは Apple App Store で購入できる2種類の買い切りだけ：船室サウンドパック（$3.99）と深宇宙ライフタイムパス（$9.99）。休んだ日があっても記録がリセットされたり期限切れになったりすることはなく、集中セッションはそのまま残ります。"
+              "text": "Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。基本タイマー、紀元Iの7目的地、全9隻の艦船建造はずっと無料。有料オプションは Apple App Store で購入できる2種類の買い切り（船室サウンドパック $3.99・深宇宙ライフタイムパス $9.99）だけです。休んだ日があっても記録がリセットされることはなく、艦隊はそのまま待っています。"
             }
           },
           {
@@ -207,7 +240,7 @@
             "name": "Slow Orbit は一般的なポモドーロタイマーやホワイトノイズアプリと何が違いますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit は、25分・45分のポモドーロ集中タイマーに、J2000 星表に基づく12,000以上の実在する恒星を天球座標どおりに描いた星空を組み合わせています。作業中は、本物の恒星と深空の星雲が窓の外をゆっくり流れます。船内の環境音（Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth など）とアンビエント音楽を重ねるデュアルトラック・ミキサーを備え、集中を終えると回収した資材がドック修理に活かされます。連続記録やバッジで競う仕組みはありません。"
+              "text": "Slow Orbit は25分・45分の集中タイマーに、HYG v4.2（ESA Hipparcos/Tycho）と OpenNGC 星表に基づく12,000以上の実在 J2000 恒星・星雲と、NASA/ESA パブリックドメインの天体テクスチャを組み合わせています。船内環境音10種と深宇宙アンビエント音楽5種を重ねるデュアルトラック・ミキサーを備え、集中を終えて持ち帰った資材で4紀元・全9隻の艦隊を無料で育てられます。連続記録のプレッシャーやSNS機能はありません。"
             }
           },
           {
@@ -215,7 +248,7 @@
             "name": "無料版と、$3.99・$9.99 の買い切りには何が含まれますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "無料版には、集中タイマー一式、時代I（内太陽系）の航路、ドック修理、Hull Hum（エンジン音）と Viewport Rain（窓の雨）の2種のサウンドスケープが含まれます。船室サウンドパック（$3.99・買い切り）は全15種のデュアルトラック環境音＆音楽ループを解放し、深宇宙ライフタイムパス（$9.99・買い切り）は全15種のサウンドスケープ、造船所の全4時代、全5航路パック、今後の追加要素をすべて解放します。どちらも Apple App Store で決済される買い切り（非消耗型）のアプリ内課金で、サブスクはありません。"
+              "text": "無料版には、集中タイマー一式、紀元I（内太陽系）の7つの目的地、全9隻（初期艇＋建造艦8隻）の無料建造・無制限バース、基本サウンド2種（Hull Hum・Viewport Rain、デュアルミックスとロック画面再生対応）が永久無料で含まれます。船室サウンドパック（$3.99・買い切り）は残り13種のプレミアム音源を解放（全15種）。深宇宙ライフタイムパス（$9.99・買い切り）は全24の実在天体目的地（土星・プロキシマ・オリオン座・北極星など）、全4紀元のドックバース背景、深宇宙の高産出採取域（約2〜3倍効率）、全15種の音源、今後の追加要素を即時解放します。"
             }
           },
           {
@@ -223,7 +256,7 @@
             "name": "オフラインでも使えますか？集中の記録はどこに保存されますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit はローカルファーストです。読み込み後の基本の集中タイマーと星空は、アカウントやクラウド同期、ネットワーク接続なしで動作します。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。任意の購入は Apple App Store で決済され、RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証します。ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくはプライバシーポリシーをご覧ください。"
+              "text": "はい、100%オフラインファーストです。読み込み後の集中タイマー、J2000星空、ドック、収録サウンドはアカウントや通信なしで動作します。集中の記録、艦隊の進行状況、設定は端末内（iOS は UserDefaults、Web体験版は SharedPreferences）に保存され、iCloud にサインインした Apple 端末では Apple の個人用 iCloud キー値ストレージ（NSUbiquitousKeyValueStore）を通じてご自身の端末間でのみ同期されます（当方サーバーには送信しません）。広告 SDK・第三者解析・IDFA はなく、RevenueCat は匿名の購入履歴のみを検証します。"
             }
           },
           {
@@ -231,7 +264,23 @@
             "name": "Web 体験版と iOS 完全版の違いは何ですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Web 体験版では、基本の集中タイマーと J2000 星表に基づく実在の星空をブラウザですぐに体験できます。?lang=en、?lang=ja、?lang=ko、?lang=zh-tw で表示言語を切り替えられます。iOS 完全版では、さらにロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED ディープディム表示、Apple App Store での買い切り購入、今後の追加要素が加わります。iOS 完全版は現在 App Store 配信に向けて準備中です。今すぐ無料の Web 体験版をお試しください。"
+              "text": "無料の Web 体験版では、1分試飛プリセットを含む基本の集中タイマー、紀元I内太陽系航路、J2000実在星空をブラウザで体験でき、?lang=en・?lang=ja・?lang=ko・?lang=zh-tw で言語を切り替えられます。iOS 完全版では、ロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED 自動ディープディム、iPhone・iPad間の個人 iCloud 同期、そして全24目的地・全4紀元ドック背景・全15音源の買い切りアンロックが加わります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ADHD傾向の集中、受験・深夜の自習、iPadでのデスク作業にも向いていますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。連続記録の罰則やSNS通知を排し、深夜の受験勉強や読書でも目にやさしい OLED 自動ディープディム（焼き付き軽減）とゼロブラーUIを採用しています。機関の低音や窓の雨音と穏やかな音楽を重ねるデュアルトラック音響、さらに iPad の横向き・縦向き両対応レイアウトにより、机に置いたまま静かに集中できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "深宇宙ライフタイムパスを買わなくても、全9隻の宇宙船を無料で建造できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。初期艇を含む紀元I〜IVの全9隻（建造可能艦8隻）は、すべて無料のまま建造でき、ドックのバース数にも上限はありません。内太陽系の辺境ステーションでも全9種の資材が採取できるため、無料版でも詰むことなく全艦隊を完成させられます。$9.99 の深宇宙ライフタイムパスは、全24の深宇宙目的地、全4紀元のドック背景、全15種の音源、そして約2〜3倍の高産出採取効率を解放する任意の買い切りアップグレードです。"
             }
           }
         ]
@@ -247,18 +296,18 @@
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:title" content="Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell">
-  <meta property="og:description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <meta property="og:description" content="サブスク不要の宇宙ポモドーロ『Slow Orbit』。12,000+実在J2000星空・全24目的地・全9隻無料建造・15種デュアル音源・OLED省電力・iCloud同期対応。">
   <meta property="og:url" content="https://fawnfell.com/products/slow-orbit/ja/">
   <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta property="og:image:alt" content="Slow Orbit — 実在J2000星空とホワイトノイズの宇宙ポモドーロ集中タイマー（Fawnfell）">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell">
-  <meta name="twitter:description" content="Fawnfellの『Slow Orbit』は、J2000 星表に基づく12,000以上の実在する恒星、デュアルトラックの船室ホワイトノイズ＆環境音ミキサー、OLED ディープディム表示、買い切りの追加アンロックを備えた、静かな宇宙ポモドーロタイマーです。サブスクなし・広告なし・アカウント不要。">
+  <meta name="twitter:description" content="サブスク不要の宇宙ポモドーロ『Slow Orbit』。12,000+実在J2000星空・全24目的地・全9隻無料建造・15種デュアル音源・OLED省電力・iCloud同期対応。">
   <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
-  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta name="twitter:image:alt" content="Slow Orbit — 実在J2000星空とホワイトノイズの宇宙ポモドーロ集中タイマー（Fawnfell）">
   <!-- End Open Graph & Twitter Card -->
 <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -307,7 +356,7 @@
           <div class="banner-copy">
             <p class="eyebrow"><span class="keep-case">iOS</span> · App Store にてまもなく配信 · Web 体験版公開中</p>
             <h1><span class="title-main">Slow Orbit</span><span class="title-sep" aria-hidden="true"> — </span><span class="title-sub">星空と<span class="so-nb">ホワイトノイズ</span>の宇宙<span class="so-nb">ポモドーロタイマー</span></span></h1>
-            <p class="lead">本物の星空を眺めながら、25分・45分のポモドーロで深く集中する。Slow Orbit は、J2000 星表に基づく12,000以上の実在する恒星が窓の外を流れる、勉強や作業のための静かな宇宙ポモドーロタイマーです。船内の環境音とアンビエント音楽を重ねられる<span class="so-nb">デュアルトラック・ミキサー</span>、OLED ディープディム表示、サブスクなしの買い切りアンロックも備えています。</p>
+            <p class="lead">Slow Orbit は、iPhone・iPad・Web で使えるサブスク不要の宇宙ポモドーロ集中タイマーです。25分・45分の集中セッションを選び、HYG v4.2・OpenNGC に基づく12,000以上の実在 J2000 星空を眺めながら、<span class="so-nb">デュアルトラック音響</span>と無料建造できる全9隻の艦隊ループで静かに作業へ没頭できます。OLED ディープディム、個人 iCloud 同期、買い切りアンロック（$3.99／$9.99）に対応しています。</p>
             <p class="so-badge">iOS版 · App Store にてまもなく配信</p>
             <div class="cta-row">
               <a class="btn btn-banner-primary" href="/products/slow-orbit/demo/?lang=ja">Web 体験版を試す（無料）</a>
@@ -387,71 +436,144 @@
 
       <section id="features">
         <h2>静かな集中のための4つの工夫</h2>
-        <p>Slow Orbit のすべての要素は、ノイズを減らし、深い作業を静かな航行のように感じられるよう調整されています。</p>
+        <p>実在の天文データ、独立2トラック音響、OLED 省電力設計、そして全9隻を無料で建造できるドック循環を組み合わせ、長時間の勉強や仕事を穏やかな航行に変えます。</p>
         <div class="grid-cards so-features">
           <article class="card">
-            <div><span class="tag">星空</span><h3>実在のJ2000星表</h3></div>
-            <p>12,000以上の実在する恒星と深空の星雲を、天球座標どおりに描画。窓の外を流れる星空は、実際の夜空のようにゆっくりと動きます。</p>
+            <div><span class="tag">実在天文データ</span><h3>12,000+ 実在J2000星空・全24目的地</h3></div>
+            <p><a href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer"><strong>HYG v4.2</strong></a>（<a href="https://www.cosmos.esa.int/web/hipparcos" target="_blank" rel="noopener noreferrer">ESA Hipparcos / Tycho SP-1200</a>）と <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer"><strong>OpenNGC</strong></a> 星表にもとづき、12,000以上の恒星・星雲を正確な赤経赤緯で描画。NASA・ESA/Hubble パブリックドメイン天体テクスチャとともに、太陽系から恒星間まで全24の実在目的地を巡航できます。</p>
           </article>
           <article class="card">
-            <div><span class="tag">キャビン音響</span><h3><span class="so-nb">デュアルトラック・ミキサー</span></h3></div>
-            <p>Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth といった船内の環境音と、穏やかなアンビエント音楽を2つの独立トラックでミックス。各サウンドスケープは固有のデュアルトラック・ループです。</p>
+            <div><span class="tag">キャビン音響</span><h3>全15種 <span class="so-nb">デュアルトラック・ミキサー</span></h3></div>
+            <p>船内環境音10種（機関の低音・窓を打つ雨・夜雷・暖炉など）と深宇宙オリジナル音楽5種を2つの独立トラックで自在にミックス。無料の2種からすでにデュアルミックスとロック画面再生に対応しています。</p>
           </article>
           <article class="card">
-            <div><span class="tag">OLED・バッテリー</span><h3>OLED にやさしい省電力設計</h3></div>
-            <p>無操作時は自動でディープディム表示に切り替わり、UI はゼロブラー。画面ロック中も船内の環境音を聴き続けられる任意のバックグラウンド再生に対応しています。</p>
+            <div><span class="tag">OLED・オフライン</span><h3>OLED 省電力・オフライン・個人 iCloud 同期</h3></div>
+            <p>無操作時は自動でディープディム表示へ移行し、深夜の勉強でも焼き付きと眩しさを軽減。100% オフライン動作に加え、iCloud にサインインした Apple 端末間では個人の iCloud キー値ストレージで記録を安全に同期します。</p>
           </article>
           <article class="card">
-            <div><span class="tag">ドックの循環</span><h3>やさしい成長ループ</h3></div>
-            <p>集中フライトを終えると軌道から資材を持ち帰り、ドックで船を修復・装備できます。SNS のタイムラインも連続記録の罰則もなく、急かされることはありません。</p>
+            <div><span class="tag">全9隻の艦隊</span><h3>全9隻を無料で建造・連続記録の罰則なし</h3></div>
+            <p>集中フライトで持ち帰った軌道資材で、初期艇を含む4紀元・全9隻の宇宙船をすべて無料で建造・整備。バース数無制限、艦船への課金壁なし、SNS や連続記録プレッシャーもありません。</p>
           </article>
+        </div>
+        <blockquote class="so-quote">
+          「集中タイマーは、人を追い立てる督促状ではなく静かな部屋であるべきです。1日休んでも記録は壊れず、全9隻の艦船はずっと自分のペースで建造できます。」
+          <cite>— Fawnfell 設計ノート · HYG v4.2（ESA SP-1200）＆ OpenNGC 星表準拠</cite>
+        </blockquote>
+      </section>
+
+      <section id="comparison">
+        <h2>一般的な集中タイマーやホワイトノイズアプリと何が違う？</h2>
+        <p>年額 $30〜$60 のサブスクリプションや連続記録のプレッシャーを排し、実在の天文星空と無料建造できる全9隻の艦隊ループを買い切りモデルで提供します。</p>
+        <div class="table-wrapper" role="region" aria-labelledby="compare-caption" tabindex="0">
+          <table>
+            <caption id="compare-caption">Slow Orbit とサブスク型集中アプリ・単体ホワイトノイズアプリ・標準タイマーの定量比較</caption>
+            <thead>
+              <tr>
+                <th>比較項目</th>
+                <th>Slow Orbit</th>
+                <th>サブスク型集中アプリ</th>
+                <th>単体ホワイトノイズアプリ</th>
+                <th>標準タイマー</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>料金体系</th>
+                <td data-label="Slow Orbit"><strong>$0 ずっと無料</strong>・任意買い切り $3.99／$9.99</td>
+                <td data-label="サブスク型集中アプリ">年額 $30〜$60 の継続課金</td>
+                <td data-label="単体ホワイトノイズアプリ">広告付きまたは年額 $20〜$40</td>
+                <td data-label="標準タイマー">無料</td>
+              </tr>
+              <tr>
+                <th>連続記録の圧迫</th>
+                <td data-label="Slow Orbit"><strong>罰則ゼロ</strong>・SNS 機能なし</td>
+                <td data-label="サブスク型集中アプリ">連続記録途切れ・ランキング圧迫</td>
+                <td data-label="単体ホワイトノイズアプリ">なし</td>
+                <td data-label="標準タイマー">なし</td>
+              </tr>
+              <tr>
+                <th>星空・ビジュアル</th>
+                <td data-label="Slow Orbit"><strong>12,000+ 実在 J2000 恒星</strong>（HYG v4.2 / OpenNGC）・全24目的地</td>
+                <td data-label="サブスク型集中アプリ">固定イラスト・汎用アニメ</td>
+                <td data-label="単体ホワイトノイズアプリ">静止画または音声のみ</td>
+                <td data-label="標準タイマー">数字のみ</td>
+              </tr>
+              <tr>
+                <th>長期の達成感</th>
+                <td data-label="Slow Orbit"><strong>4紀元・全9隻</strong>を無料建造・バース無制限</td>
+                <td data-label="サブスク型集中アプリ">バッジや有料スキン中心</td>
+                <td data-label="単体ホワイトノイズアプリ">なし</td>
+                <td data-label="標準タイマー">なし</td>
+              </tr>
+              <tr>
+                <th>音響と OLED 配慮</th>
+                <td data-label="Slow Orbit"><strong>全15種デュアル音源</strong>＋ロック画面再生＋OLED 自動ディープディム</td>
+                <td data-label="サブスク型集中アプリ">単一トラック・明るい画面</td>
+                <td data-label="単体ホワイトノイズアプリ">音響のみ・集中ループなし</td>
+                <td data-label="標準タイマー">環境音なし</td>
+              </tr>
+              <tr>
+                <th>オフラインとプライバシー</th>
+                <td data-label="Slow Orbit"><strong>100% オフライン</strong>・アカウント不要・広告なし・個人 iCloud 同期</td>
+                <td data-label="サブスク型集中アプリ">アカウント必須・解析追跡あり</td>
+                <td data-label="単体ホワイトノイズアプリ">広告 SDK・ログイン要求が多い</td>
+                <td data-label="標準タイマー">オフライン</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section id="unlocks">
-        <h2>無料で使える・任意の買い切り<span class="so-nb">アンロック</span></h2>
-        <p>Slow Orbit の基本機能はずっと無料です。Hull Hum と Viewport Rain の2種のサウンドスケープ、集中タイマー、時代I（内太陽系）の航路、ドック修理を無料で使えます。もっと多くのサウンドスケープや時代、航路を解放したいときだけ、2種類の買い切りアップグレードを選べます。サブスクなし・アカウント不要・広告なしです。</p>
+        <h2>ずっと無料・任意の買い切り<span class="so-nb">アンロック</span></h2>
+        <p>Slow Orbit の無料版には、集中タイマー一式、紀元I（内太陽系）の7つの目的地、4紀元・全9隻の無料建造と無制限バース、そして基本サウンド2種（デュアルミックス・ロック画面再生対応）が永久に含まれます。さらに多くの音源や深宇宙目的地・ドック背景・高産出採取域を楽しみたいときだけ、サブスクなしの買い切りを選べます。</p>
         <div class="table-wrapper" role="region" aria-labelledby="unlocks-caption" tabindex="0">
           <table>
-            <caption id="unlocks-caption">Slow Orbit 機能比較：無料版・船室サウンドパック・深宇宙ライフタイムパス</caption>
+            <caption id="unlocks-caption">Slow Orbit 機能比較：無料版・船室サウンドパック（$3.99）・深宇宙ライフタイムパス（$9.99）</caption>
             <thead>
               <tr>
                 <th>機能</th>
-                <th>無料版</th>
+                <th>無料版（$0）</th>
                 <th>船室サウンドパック（$3.99・買い切り）</th>
                 <th>深宇宙ライフタイムパス（$9.99・買い切り）</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th>集中タイマー＆航路</th>
-                <td data-label="無料版">集中タイマー一式＋時代I（内太陽系）航路</td>
-                <td data-label="船室サウンドパック（$3.99・買い切り）">無料版と同じ</td>
-                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">無料版＋全5航路パック</td>
+                <th>集中タイマー＆目的地</th>
+                <td data-label="無料版（$0）">集中タイマー一式＋<strong>紀元I 内太陽系 7 目的地</strong></td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">無料版と同じ（紀元I 7 目的地）</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）"><strong>全24の実在天体目的地</strong>（土星・プロキシマ・オリオン座・北極星など）</td>
+              </tr>
+              <tr>
+                <th>艦隊建造＆バース</th>
+                <td data-label="無料版（$0）"><strong>全9隻</strong>（初期艇＋建造艦8隻）無料建造・無制限バース</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">全9隻無料建造・無制限バース</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">全9隻無料建造・無制限バース</td>
+              </tr>
+              <tr>
+                <th>ドック紀元背景</th>
+                <td data-label="無料版（$0）">紀元I 工業バース背景</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">紀元I 工業バース背景</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）"><strong>全4紀元のドック背景</strong>（工業・夜間・軌道環・空中バース）</td>
+              </tr>
+              <tr>
+                <th>資材採取効率</th>
+                <td data-label="無料版（$0）">内太陽系ベース（1倍・全9資材を詰みなく採取可能）</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）">内太陽系ベース（1倍）</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）"><strong>深宇宙の高産出採取域（約2〜3倍）</strong></td>
               </tr>
               <tr>
                 <th>サウンドスケープ＆音楽</th>
-                <td data-label="無料版">Hull Hum／Viewport Rain の2種</td>
-                <td data-label="船室サウンドパック（$3.99・買い切り）">全15種のデュアルトラック環境音＆音楽ループ</td>
-                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">全15種のサウンドスケープ</td>
+                <td data-label="無料版（$0）">基本2種（Hull Hum／Viewport Rain）・デュアルミックス＆ロック画面再生対応</td>
+                <td data-label="船室サウンドパック（$3.99・買い切り）"><strong>全15種のデュアル音源</strong>（環境音10＋音楽5）</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）"><strong>全15種のデュアル音源を収録</strong></td>
               </tr>
               <tr>
-                <th>ドック＆造船所</th>
-                <td data-label="無料版">ドック修理</td>
-                <td data-label="船室サウンドパック（$3.99・買い切り）">ドック修理</td>
-                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">造船所の全4時代</td>
-              </tr>
-              <tr>
-                <th>今後の追加要素</th>
-                <td data-label="無料版">—</td>
-                <td data-label="船室サウンドパック（$3.99・買い切り）">—</td>
-                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">対象</td>
-              </tr>
-              <tr>
-                <th>課金方式</th>
-                <td data-label="無料版">ずっと無料</td>
+                <th>今後の拡張＆課金方式</th>
+                <td data-label="無料版（$0）">ずっと無料・サブスクなし</td>
                 <td data-label="船室サウンドパック（$3.99・買い切り）">買い切り・非消耗型（Apple App Store）</td>
-                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）">買い切り・非消耗型（Apple App Store）</td>
+                <td data-label="深宇宙ライフタイムパス（$9.99・買い切り）"><strong>今後の追加要素込み</strong>・買い切り非消耗型</td>
               </tr>
             </tbody>
           </table>
@@ -466,7 +588,7 @@
 
       <section id="privacy">
         <h2><span class="so-nb">プライバシー・バイ・デザイン</span></h2>
-        <p>Slow Orbit はローカルファーストです。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。</p>
+        <p>Slow Orbit はローカルファーストです。集中の記録、艦隊の進行状況、設定は端末内（iOS は <code>UserDefaults</code>、Web 体験版は <code>SharedPreferences</code>）に保存されます。iCloud にサインインした Apple 端末では、Apple の個人用 iCloud キー値ストレージ（<code>NSUbiquitousKeyValueStore</code>）を通じてご自身の端末間でのみ同期される場合があり、当方からアクセスすることはできません。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングは一切ありません。</p>
         <p>任意の購入は Apple App Store で決済されます。RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証し、ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは<a href="/products/slow-orbit/privacy/">プライバシーポリシー</a>をご覧ください。</p>
       </section>
 
@@ -475,23 +597,31 @@
         <div class="faq-list">
           <details name="faq" open>
             <summary>Slow Orbit にサブスクはありません。1日休んでも罰則はありますか？</summary>
-            <p>Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。アプリ本体は無料で、有料オプションは Apple App Store で購入できる2種類の買い切りだけ：船室サウンドパック（$3.99）と深宇宙ライフタイムパス（$9.99）。休んだ日があっても記録がリセットされたり期限切れになったりすることはなく、集中セッションはそのまま残ります。</p>
+            <p>Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。基本タイマー、紀元Iの7目的地、全9隻の艦船建造はずっと無料。有料オプションは Apple App Store で購入できる2種類の買い切り（船室サウンドパック $3.99・深宇宙ライフタイムパス $9.99）だけです。休んだ日があっても記録がリセットされることはなく、艦隊はそのまま待っています。</p>
           </details>
           <details name="faq">
             <summary>Slow Orbit は一般的なポモドーロタイマーやホワイトノイズアプリと何が違いますか？</summary>
-            <p>Slow Orbit は、25分・45分のポモドーロ集中タイマーに、J2000 星表に基づく12,000以上の実在する恒星を天球座標どおりに描いた星空を組み合わせています。作業中は、本物の恒星と深空の星雲が窓の外をゆっくり流れます。船内の環境音（Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth など）とアンビエント音楽を重ねるデュアルトラック・ミキサーを備え、集中を終えると回収した資材がドック修理に活かされます。連続記録やバッジで競う仕組みはありません。</p>
+            <p>Slow Orbit は25分・45分の集中タイマーに、HYG v4.2（ESA Hipparcos/Tycho）と OpenNGC 星表に基づく12,000以上の実在 J2000 恒星・星雲と、NASA/ESA パブリックドメインの天体テクスチャを組み合わせています。船内環境音10種と深宇宙アンビエント音楽5種を重ねるデュアルトラック・ミキサーを備え、集中を終えて持ち帰った資材で4紀元・全9隻の艦隊を無料で育てられます。連続記録のプレッシャーやSNS機能はありません。</p>
           </details>
           <details name="faq">
             <summary>無料版と、$3.99・$9.99 の買い切りには何が含まれますか？</summary>
-            <p>無料版には、集中タイマー一式、時代I（内太陽系）の航路、ドック修理、Hull Hum（エンジン音）と Viewport Rain（窓の雨）の2種のサウンドスケープが含まれます。船室サウンドパック（$3.99・買い切り）は全15種のデュアルトラック環境音＆音楽ループを解放し、深宇宙ライフタイムパス（$9.99・買い切り）は全15種のサウンドスケープ、造船所の全4時代、全5航路パック、今後の追加要素をすべて解放します。どちらも Apple App Store で決済される買い切り（非消耗型）のアプリ内課金で、サブスクはありません。</p>
+            <p>無料版には、集中タイマー一式、紀元I（内太陽系）の7つの目的地、全9隻（初期艇＋建造艦8隻）の無料建造・無制限バース、基本サウンド2種（Hull Hum・Viewport Rain、デュアルミックスとロック画面再生対応）が永久無料で含まれます。船室サウンドパック（$3.99・買い切り）は残り13種のプレミアム音源を解放（全15種）。深宇宙ライフタイムパス（$9.99・買い切り）は全24の実在天体目的地（土星・プロキシマ・オリオン座・北極星など）、全4紀元のドックバース背景、深宇宙の高産出採取域（約2〜3倍効率）、全15種の音源、今後の追加要素を即時解放します。</p>
           </details>
           <details name="faq">
             <summary>オフラインでも使えますか？集中の記録はどこに保存されますか？</summary>
-            <p>Slow Orbit はローカルファーストです。読み込み後の基本の集中タイマーと星空は、アカウントやクラウド同期、ネットワーク接続なしで動作します。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。任意の購入は Apple App Store で決済され、RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証します。ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは<a href="/products/slow-orbit/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+            <p>はい、100%オフラインファーストです。読み込み後の集中タイマー、J2000星空、ドック、収録サウンドはアカウントや通信なしで動作します。集中の記録、艦隊の進行状況、設定は端末内（iOS は UserDefaults、Web体験版は SharedPreferences）に保存され、iCloud にサインインした Apple 端末では Apple の個人用 iCloud キー値ストレージ（NSUbiquitousKeyValueStore）を通じてご自身の端末間でのみ同期されます（当方サーバーには送信しません）。広告 SDK・第三者解析・IDFA はなく、RevenueCat は匿名の購入履歴のみを検証します。詳しくは<a href="/products/slow-orbit/privacy/">プライバシーポリシー</a>をご覧ください。</p>
           </details>
           <details name="faq">
             <summary>Web 体験版と iOS 完全版の違いは何ですか？</summary>
-            <p>Web 体験版では、基本の集中タイマーと J2000 星表に基づく実在の星空をブラウザですぐに体験できます。?lang=en、?lang=ja、?lang=ko、?lang=zh-tw で表示言語を切り替えられます。iOS 完全版では、さらにロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED ディープディム表示、Apple App Store での買い切り購入、今後の追加要素が加わります。iOS 完全版は現在 App Store 配信に向けて準備中です。今すぐ無料の <a href="/products/slow-orbit/demo/?lang=ja">Web 体験版</a>をお試しください。</p>
+            <p>無料の Web 体験版では、1分試飛プリセットを含む基本の集中タイマー、紀元I内太陽系航路、J2000実在星空をブラウザで体験でき、?lang=en・?lang=ja・?lang=ko・?lang=zh-tw で言語を切り替えられます。iOS 完全版では、ロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED 自動ディープディム、iPhone・iPad間の個人 iCloud 同期、そして全24目的地・全4紀元ドック背景・全15音源の買い切りアンロックが加わります。今すぐ無料の <a href="/products/slow-orbit/demo/?lang=ja">Web 体験版</a>をお試しください。</p>
+          </details>
+          <details name="faq">
+            <summary>ADHD傾向の集中、受験・深夜の自習、iPadでのデスク作業にも向いていますか？</summary>
+            <p>はい。連続記録の罰則やSNS通知を排し、深夜の受験勉強や読書でも目にやさしい OLED 自動ディープディム（焼き付き軽減）とゼロブラーUIを採用しています。機関の低音や窓の雨音と穏やかな音楽を重ねるデュアルトラック音響、さらに iPad の横向き・縦向き両対応レイアウトにより、机に置いたまま静かに集中できます。</p>
+          </details>
+          <details name="faq">
+            <summary>深宇宙ライフタイムパスを買わなくても、全9隻の宇宙船を無料で建造できますか？</summary>
+            <p>はい。初期艇を含む紀元I〜IVの全9隻（建造可能艦8隻）は、すべて無料のまま建造でき、ドックのバース数にも上限はありません。内太陽系の辺境ステーションでも全9種の資材が採取できるため、無料版でも詰むことなく全艦隊を完成させられます。$9.99 の深宇宙ライフタイムパスは、全24の深宇宙目的地、全4紀元のドック背景、全15種の音源、そして約2〜3倍の高産出採取効率を解放する任意の買い切りアップグレードです。</p>
           </details>
         </div>
       </section>

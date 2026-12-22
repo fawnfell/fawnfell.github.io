@@ -6,7 +6,7 @@
 
 
 
---- FILE: articles/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/akita-marshal-tail-and-valentine-chocolate/index.html) ---
+--- FILE: articles/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/akita-marshal-tail-and-valentine-chocolate/) ---
 
 # The Day Marshal the Akita Lost His Tail—and Why We Removed Chocolates from Valentine's Day
 
@@ -130,7 +130,7 @@ Read Free Episodes 1–3
 Open Executive Reborn
 
 
---- FILE: articles/index.html (https://fawnfell.com/articles/index.html) ---
+--- FILE: articles/index.html (https://fawnfell.com/articles/) ---
 
 # Fawnfell Engineering & Design Devlog
 
@@ -180,7 +180,7 @@ Padding an 832px sprite canvas with --wide, editing out dog-toxic chocolates via
 Read Devlog #02
 
 
---- FILE: articles/ja/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/ja/akita-marshal-tail-and-valentine-chocolate/index.html) ---
+--- FILE: articles/ja/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/ja/akita-marshal-tail-and-valentine-chocolate/) ---
 
 # 秋田犬のしっぽが切れた日、そしてバレンタイン背景からチョコを消した理由
 
@@ -316,7 +316,7 @@ Fawnfell公式サイトにて、インストール不要で本編第1〜3話と�
 Executive Reborn 製品ページへ
 
 
---- FILE: articles/ja/index.html (https://fawnfell.com/articles/ja/index.html) ---
+--- FILE: articles/ja/index.html (https://fawnfell.com/articles/ja/) ---
 
 # Fawnfell 開発日記・設計ノート
 
@@ -375,7 +375,7 @@ FSRS-6
 記事を読む (#02)
 
 
---- FILE: articles/ja/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ja/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+--- FILE: articles/ja/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ja/toeic-vocabulary-tsl-story-vs-anki/) ---
 
 # なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 語彙リスト × 職場ストーリー vs. 従来の単語帳・Anki
 
@@ -530,7 +530,7 @@ Dr. Charles Browne・Dr. Brent Culligan らの CC BY-SA 4.0 公開リストに�
 Executive Reborn 製品ページへ
 
 
---- FILE: articles/ja/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/ja/why-flashcard-apps-fail-latency-fsrs/index.html) ---
+--- FILE: articles/ja/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/ja/why-flashcard-apps-fail-latency-fsrs/) ---
 
 # なぜ単語アプリは3週間で三日坊主になるのか？「忘れた / 簡単」4択を捨て、回答速度で自動判定するFSRS-6を作った話
 
@@ -648,7 +648,7 @@ Executive Reborn の仕様
 Executive Reborn 製品ページを見る
 
 
---- FILE: articles/ko/index.html (https://fawnfell.com/articles/ko/index.html) ---
+--- FILE: articles/ko/index.html (https://fawnfell.com/articles/ko/) ---
 
 # Fawnfell 개발 일지 · 설계 노트
 
@@ -689,7 +689,7 @@ Anki 비교
 글 읽기 (#03)
 
 
---- FILE: articles/ko/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ko/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+--- FILE: articles/ko/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/ko/toeic-vocabulary-tsl-story-vs-anki/) ---
 
 # 토익(TOEIC®) 영단어가 늘 작심삼일로 끝나는 이유: TSL 1.2 × 오피스 스토리 vs. 기존 단어장·Anki
 
@@ -844,7 +844,7 @@ TSL 1.2 어휘 출처와 목록을 직접 볼 수 있나요?
 Executive Reborn 제품 페이지
 
 
---- FILE: articles/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/why-flashcard-apps-fail-latency-fsrs/index.html) ---
+--- FILE: articles/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/why-flashcard-apps-fail-latency-fsrs/) ---
 
 # Why Flashcard Apps Fail in 3 Weeks: Replacing 4 Manual Rating Buttons with Reaction-Latency FSRS-6
 
@@ -954,7 +954,7 @@ Read Free Episodes 1–3
 Explore Executive Reborn
 
 
---- FILE: articles/zh-tw/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/zh-tw/akita-marshal-tail-and-valentine-chocolate/index.html) ---
+--- FILE: articles/zh-tw/akita-marshal-tail-and-valentine-chocolate/index.html (https://fawnfell.com/articles/zh-tw/akita-marshal-tail-and-valentine-chocolate/) ---
 
 # 秋田犬的尾巴被畫框切掉那天，以及我為什麼從情人節背景裡刪掉了巧克力
 
@@ -1090,7 +1090,7 @@ Marshal 的犬種確定是秋田犬嗎？
 查看 Executive Reborn 產品頁
 
 
---- FILE: articles/zh-tw/index.html (https://fawnfell.com/articles/zh-tw/index.html) ---
+--- FILE: articles/zh-tw/index.html (https://fawnfell.com/articles/zh-tw/) ---
 
 # Fawnfell 開發日誌與設計筆記
 
@@ -1149,7 +1149,7 @@ FSRS-6
 閱讀日誌 (#02)
 
 
---- FILE: articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/index.html) ---
+--- FILE: articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/index.html (https://fawnfell.com/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/) ---
 
 # 為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki
 
@@ -1304,7 +1304,7 @@ TSL 1.2 詞表的來源與授權可以查證嗎？
 查看 Executive Reborn 詳情
 
 
---- FILE: articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/index.html) ---
+--- FILE: articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/index.html (https://fawnfell.com/articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/) ---
 
 # 為什麼背單字 App 總是撐不過 3 週？我砍掉「忘記 / 簡單」4 個自評按鈕，改用反應速度驅動 FSRS-6
 
@@ -1473,7 +1473,7 @@ A quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, dual-track c
 Explore Slow Orbit
 
 
---- FILE: ja/index.html (https://fawnfell.com/ja/index.html) ---
+--- FILE: ja/index.html (https://fawnfell.com/ja/) ---
 
 # Fawnfell — 静かで長く使えるアプリと物語を
 
@@ -1507,8 +1507,6 @@ Fawnfell（フォーンフェル）
 
 プロダクト一覧を見る
 
-Executive Reborn へ
-
 制作領域
 
 Apps & Games
@@ -1528,7 +1526,7 @@ Slow Orbit
 Slow Orbit を見る
 
 
---- FILE: ko/index.html (https://fawnfell.com/ko/index.html) ---
+--- FILE: ko/index.html (https://fawnfell.com/ko/) ---
 
 # Fawnfell — 오래 곁에 두는 소프트웨어와 이야기
 
@@ -1562,8 +1560,6 @@ Fawnfell
 
 제품 둘러보기
 
-Executive Reborn 바로가기
-
 스튜디오 영역
 
 Apps & Games
@@ -1583,7 +1579,7 @@ Slow Orbit
 Slow Orbit 보기
 
 
---- FILE: privacy/index.html (https://fawnfell.com/privacy/index.html) ---
+--- FILE: privacy/index.html (https://fawnfell.com/privacy/) ---
 
 # Privacy Policies
 
@@ -1639,7 +1635,7 @@ Slow Orbit Privacy
 Product Page
 
 
---- FILE: privacy/ja/index.html (https://fawnfell.com/privacy/ja/index.html) ---
+--- FILE: privacy/ja/index.html (https://fawnfell.com/privacy/ja/) ---
 
 # プライバシーポリシー
 
@@ -1695,7 +1691,7 @@ Slow Orbit ポリシー
 製品ページ
 
 
---- FILE: privacy/ko/index.html (https://fawnfell.com/privacy/ko/index.html) ---
+--- FILE: privacy/ko/index.html (https://fawnfell.com/privacy/ko/) ---
 
 # 개인정보처리방침
 
@@ -1751,7 +1747,7 @@ Slow Orbit 방침
 제품 페이지
 
 
---- FILE: privacy/zh-tw/index.html (https://fawnfell.com/privacy/zh-tw/index.html) ---
+--- FILE: privacy/zh-tw/index.html (https://fawnfell.com/privacy/zh-tw/) ---
 
 # 隱私權政策
 
@@ -1807,7 +1803,7 @@ Slow Orbit 政策
 產品頁面
 
 
---- FILE: products/executive-reborn/index.html (https://fawnfell.com/products/executive-reborn/index.html) ---
+--- FILE: products/executive-reborn/index.html (https://fawnfell.com/products/executive-reborn/) ---
 
 # Executive Reborn — Learn Real Workplace English Through Story
 
@@ -2452,7 +2448,7 @@ December 15, 2026
 ). You can also keep reading Episodes 1–3 and Prologue SP00–SP01 free in your browser.
 
 
---- FILE: products/executive-reborn/ja/index.html (https://fawnfell.com/products/executive-reborn/ja/index.html) ---
+--- FILE: products/executive-reborn/ja/index.html (https://fawnfell.com/products/executive-reborn/ja/) ---
 
 # Executive Reborn — ドラマ×FSRSで続くビジネス英語
 
@@ -3056,7 +3052,7 @@ Apple App Store
  で配信開始済みで、今すぐダウンロードできます。あわせて無料試読ページから本編第1〜3話と序章（SP00–SP01）をブラウザでそのまま無料試読いただけます。
 
 
---- FILE: products/executive-reborn/ja/preview/index.html (https://fawnfell.com/products/executive-reborn/ja/preview/index.html) ---
+--- FILE: products/executive-reborn/ja/preview/index.html (https://fawnfell.com/products/executive-reborn/ja/preview/) ---
 
 # Executive Reborn カリキュラム体験：本編第1〜3話＋Reading全文
 
@@ -4058,7 +4054,7 @@ Executive Reborn 詳細ページを見る
 窓景色・Marshal衣装一覧
 
 
---- FILE: products/executive-reborn/ko/index.html (https://fawnfell.com/products/executive-reborn/ko/index.html) ---
+--- FILE: products/executive-reborn/ko/index.html (https://fawnfell.com/products/executive-reborn/ko/) ---
 
 # Executive Reborn — 스토리에 몰입하며 익히는 실전 비즈니스 영어
 
@@ -4661,7 +4657,7 @@ Apple App Store
 에서 내려받을 수 있습니다. 브라우저에서는 무료 미리보기 페이지에서 본편 1–3화와 프롤로그(SP00–SP01)를 계속 무료로 읽어 보실 수 있습니다.
 
 
---- FILE: products/executive-reborn/ko/preview/index.html (https://fawnfell.com/products/executive-reborn/ko/preview/index.html) ---
+--- FILE: products/executive-reborn/ko/preview/index.html (https://fawnfell.com/products/executive-reborn/ko/preview/) ---
 
 # Executive Reborn 커리큘럼 미리보기: 본편 1–3화 & 리딩 전문
 
@@ -5663,7 +5659,7 @@ Executive Reborn 소개 페이지 보기
 자주 묻는 질문
 
 
---- FILE: products/executive-reborn/licenses/index.html (https://fawnfell.com/products/executive-reborn/licenses/index.html) ---
+--- FILE: products/executive-reborn/licenses/index.html (https://fawnfell.com/products/executive-reborn/licenses/) ---
 
 # Executive Reborn — Open Wordlist Licenses & Attribution
 
@@ -5851,7 +5847,7 @@ CC BY-SA 4.0 applies only to the derived wordlists and rankings listed above. Or
 > examples written for this app; Chinese, Japanese and Korean glosses added.
 
 
---- FILE: products/executive-reborn/preview/index.html (https://fawnfell.com/products/executive-reborn/preview/index.html) ---
+--- FILE: products/executive-reborn/preview/index.html (https://fawnfell.com/products/executive-reborn/preview/) ---
 
 # Executive Reborn Curriculum Architecture & Free Sample (EP01–EP03)
 
@@ -6787,7 +6783,7 @@ View Full Executive Reborn Page
 Window Scenes & Outfits
 
 
---- FILE: products/executive-reborn/privacy/index.html (https://fawnfell.com/products/executive-reborn/privacy/index.html) ---
+--- FILE: products/executive-reborn/privacy/index.html (https://fawnfell.com/products/executive-reborn/privacy/) ---
 
 # Executive Reborn — Privacy Policy
 
@@ -6882,7 +6878,7 @@ RevenueCat
 fawnfell@gmail.com
 
 
---- FILE: products/executive-reborn/support/index.html (https://fawnfell.com/products/executive-reborn/support/index.html) ---
+--- FILE: products/executive-reborn/support/index.html (https://fawnfell.com/products/executive-reborn/support/) ---
 
 # Executive Reborn — Support & Help
 
@@ -6942,7 +6938,7 @@ fawnfell@gmail.com
  までお送りください。
 
 
---- FILE: products/executive-reborn/zh-tw/index.html (https://fawnfell.com/products/executive-reborn/zh-tw/index.html) ---
+--- FILE: products/executive-reborn/zh-tw/index.html (https://fawnfell.com/products/executive-reborn/zh-tw/) ---
 
 # Executive Reborn — 邊追職場懸疑劇邊練商務英語
 
@@ -7546,7 +7542,7 @@ Apple App Store
  下載。也可在瀏覽器透過官網免費試讀正篇第 1–3 集與序幕（SP00–SP01）。
 
 
---- FILE: products/executive-reborn/zh-tw/preview/index.html (https://fawnfell.com/products/executive-reborn/zh-tw/preview/index.html) ---
+--- FILE: products/executive-reborn/zh-tw/preview/index.html (https://fawnfell.com/products/executive-reborn/zh-tw/preview/) ---
 
 # Executive Reborn 課程架構與免費試讀（第 1–3 集全文）
 
@@ -8548,7 +8544,7 @@ $24.99
 常見問題
 
 
---- FILE: products/index.html (https://fawnfell.com/products/index.html) ---
+--- FILE: products/index.html (https://fawnfell.com/products/) ---
 
 # Fawnfell Products
 
@@ -8612,7 +8608,7 @@ Try Web Demo
 Open Slow Orbit
 
 
---- FILE: products/ja/index.html (https://fawnfell.com/products/ja/index.html) ---
+--- FILE: products/ja/index.html (https://fawnfell.com/products/ja/) ---
 
 # Fawnfell プロダクト
 
@@ -8676,7 +8672,7 @@ Web 体験版を試す
 Slow Orbit を見る
 
 
---- FILE: products/ko/index.html (https://fawnfell.com/products/ko/index.html) ---
+--- FILE: products/ko/index.html (https://fawnfell.com/products/ko/) ---
 
 # Fawnfell 제품 목록
 
@@ -8740,7 +8736,7 @@ Slow Orbit
 Slow Orbit 보기
 
 
---- FILE: products/slow-orbit/index.html (https://fawnfell.com/products/slow-orbit/index.html) ---
+--- FILE: products/slow-orbit/index.html (https://fawnfell.com/products/slow-orbit/) ---
 
 # Slow Orbit — Orbital Pomodoro Focus Timer & Real J2000 Star Sky
 
@@ -8769,7 +8765,7 @@ iOS · Launching Soon on the App Store · Web Demo Live
 
 Slow Orbit — Orbital Pomodoro Focus Timer & Real J2000 Star Sky
 
-Drift past real stars while you work or study. Slow Orbit is a quiet orbital Pomodoro focus timer with 25- or 45-minute sessions, 12,000+ real J2000 stars, a dual-track white noise and ambient music mixer, OLED deep-dim mode, and zero subscriptions—pay once only if you want more.
+Slow Orbit is a quiet, subscription-free orbital Pomodoro focus timer for iPhone, iPad, and Web. Pick a 25- or 45-minute session and drift past 12,000+ real J2000 stars (HYG v4.2 & OpenNGC), mix cabin white noise with deep-space music, and build a 9-ship fleet for free—with OLED deep-dim, personal iCloud sync, and optional one-time unlocks ($3.99 / $9.99).
 
 iOS App · Launching Soon on the App Store
 
@@ -8809,81 +8805,188 @@ Real J2000 stars and nebulae in true celestial coordinates
 
 Built for Calm Concentration
 
-Every part of Slow Orbit is tuned to lower noise and make deep work feel like a quiet flight.
+Slow Orbit combines catalogued astronomy, independent dual-track acoustics, OLED power discipline, and a zero-paywall 9-ship drydock loop so long study or work sessions feel like a quiet voyage.
 
-Star Sky
-Real J2000 Star Sky
+Real Astronomy
+12,000+ Real J2000 Stars & 24 Destinations
 
-12,000+ real stars and deep-sky nebulae are mapped in true celestial coordinates, so the sky outside your viewport drifts past the way the night sky actually does.
+Mapped in true equatorial coordinates from the 
+HYG v4.2
+ (
+ESA Hipparcos & Tycho SP-1200
+) and 
+OpenNGC
+ deep-sky catalogues, paired with NASA and ESA/Hubble public-domain celestial textures across 24 real solar and interstellar destinations.
 
 Cabin Audio
-Dual-Track Cabin Mixer
+15-Loop Dual-Track Cabin Mixer
 
-Blend cabin ambience—Hull Hum, Viewport Rain, Night Thunder, and Cabin Hearth—with gentle ambient music on two independent tracks. Each soundscape is its own dual-track loop.
+Independently balance 10 ambient cabin tracks (Hull Hum, Viewport Rain, Night Thunder, Cabin Hearth, and more) with 5 original deep-space music loops. Dual-track mixing and optional lock-screen audio work on the 2 free starter tracks right away.
 
-OLED & Battery
-Battery & OLED Friendly
+OLED & Offline
+OLED Deep-Dim, Offline & Personal iCloud
 
-Slow Orbit automatically deep-dims after idle time and uses a zero-blur interface. Optional lock-screen background audio lets cabin ambience keep playing while your screen is off.
+Automatic deep-dim mode protects OLED panels and tired eyes during late-night focus, with a crisp zero-blur interface on iPhone and iPad. Works 100% offline with local storage and optional personal iCloud Key-Value sync across your own Apple devices.
 
-Drydock Loop
-Gentle Progress Loop
+9-Ship Fleet
+Build All 9 Starships Free · Zero Streaks
 
-Completed focus flights bring orbital salvage home. Spend it in the drydock to repair and outfit your ship—no social feeds, no streak penalties, no pressure.
+Completed focus flights return orbital salvage to construct all 8 unlockable starships across 4 eras (9 vessels total with your starter ship) with unlimited drydock berths. Zero ship paywalls, zero social feeds, and zero streak penalties.
 
-Free to Use · Optional One-Time Unlocks
+          “A focus timer should feel like a quiet room, not a debt collector. Skip a day and nothing breaks—all 9 starships remain free to build at your own pace, while the real J2000 sky waits outside the viewport.”
 
-Slow Orbit is free forever, including the full focus timer, Era I inner-system routes, drydock repairs, and two signature soundscapes: Hull Hum and Viewport Rain. If you want more soundscapes, eras, or routes, two one-time purchases unlock them—no subscription, no account, no ads.
+— Fawnfell Studio Design Note · Built on HYG v4.2 (ESA SP-1200) & OpenNGC
 
-Slow Orbit feature comparison: Free, Cabin Soundscape Pack, and Deep Space Lifetime Pass
+How Slow Orbit Compares to Typical Focus & White-Noise Apps
+
+Instead of charging $30–$60 every year or punishing missed days with broken streaks, Slow Orbit pairs real astronomical visuals and a free 9-ship drydock loop with optional one-time ownership.
+
+Quantitative comparison: Slow Orbit vs. subscription focus apps, plain white-noise apps, and built-in timers
+
+Dimension
+
+Slow Orbit
+
+Subscription Focus Apps
+
+Plain White-Noise Apps
+
+System Clock / Timer
+
+Pricing model
+
+$0 free forever
+ · optional $3.99 or $9.99 one-time
+
+$30–$60 / year recurring
+
+Freemium or $20–$40 / year
+
+Free
+
+Streak & social pressure
+
+0 streak penalties
+ · 0 social feeds
+
+Daily streak loss & leaderboards
+
+None
+
+None
+
+Visuals & star sky
+
+12,000+ real J2000 stars
+ (HYG v4.2 / OpenNGC) · 24 destinations
+
+Static illustrations or generic animations
+
+Static wallpaper or audio only
+
+Plain digits
+
+Long-term motivation
+
+9 starships across 4 eras
+ free to build · unlimited berths
+
+Badges or paywalled cosmetics
+
+None
+
+None
+
+Audio & OLED care
+
+15 dual-track loops
+ + lock-screen audio + auto OLED deep-dim
+
+Basic single track; bright UI
+
+Audio mixer; no Pomodoro loop
+
+No ambient audio
+
+Offline & privacy
+
+100% offline
+ · 0 accounts · 0 ads · personal iCloud sync
+
+Cloud account & analytics tracking
+
+Often ad-supported or account-gated
+
+Offline
+
+Free Forever · Optional One-Time Unlocks
+
+Every player can use the full Pomodoro focus timer, fly 7 Era I inner-solar destinations, build all 9 starships across 4 eras with unlimited berths, and mix 2 starter soundscapes (with lock-screen audio) free forever. Two optional one-time purchases expand audio, destinations, drydock backdrops, and deep-space sampling efficiency—no subscriptions, no accounts, no ads.
+
+Slow Orbit feature comparison: Free Forever, Cabin Soundscape Pack ($3.99), and Deep Space Lifetime Pass ($9.99)
 
 Feature
 
-Free
+Free Forever ($0)
 
 Cabin Soundscape Pack ($3.99 one-time)
 
 Deep Space Lifetime Pass ($9.99 one-time)
 
-Focus timer & routes
+Focus timer & destinations
 
-Full focus timer + Era I inner-system routes
+Full Pomodoro timer + 
+7 Era I
+ inner-solar destinations
 
-Same as Free
+Same as Free (7 Era I destinations)
 
-Same + all 5 deep-space route packs
+All 24 real destinations
+ (Saturn, Proxima Centauri, Orion, Polaris & more)
+
+Starship fleet & berths
+
+All 9 starships
+ (starter + 8 buildable) free · unlimited berths
+
+All 9 starships free · unlimited berths
+
+All 9 starships free · unlimited berths
+
+Drydock era backdrops
+
+Era I industrial berth backdrop
+
+Era I industrial berth backdrop
+
+All 4 era backdrops
+ (Industrial, Night, Orbital Ring & Sky Berth)
+
+Material sampling yield
+
+Inner-solar baseline (1×, zero deadlocks across all 9 materials)
+
+Inner-solar baseline (1×)
+
+Deep-space high-yield zones (~2–3×)
 
 Soundscapes & music
 
-2 signature soundscapes (Hull Hum & Viewport Rain)
+2 starter loops (Hull Hum & Viewport Rain) + dual-track mixer & lock-screen audio
 
-All 15 dual-track ambient & music loops
+All 15 dual-track loops
+ (10 ambient + 5 original music)
 
-All 15 soundscapes
+All 15 dual-track loops included
 
-Drydock & shipyard
+Future expansions & billing
 
-Drydock repairs
+Free forever · no subscription
 
-Drydock repairs
+One-time non-consumable (Apple App Store)
 
-All 4 shipyard eras
-
-Future expansions
-
-—
-
-—
-
-Included
-
-Billing
-
-Free forever
-
-One-time, non-consumable (Apple App Store)
-
-One-time, non-consumable (Apple App Store)
+Future expansions included
+ · one-time non-consumable
 
 Reference prices are in USD; regional App Store prices may vary with local taxes and exchange rates. There are no subscriptions. Restore Purchases requires the same Apple ID used for the original purchase.
 
@@ -8895,7 +8998,13 @@ Privacy Policy
 
 Private by Design
 
-Slow Orbit is local-first. Your focus sessions, drydock progress, and settings are stored only on your device—UserDefaults on iOS and SharedPreferences in the web build. There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking.
+Slow Orbit is local-first. Your focus records, drydock progress, and settings are stored on your device (
+UserDefaults
+ on iOS and 
+SharedPreferences
+ in the web demo). On Apple devices signed in to iCloud, progress may also sync across your own devices through Apple’s personal iCloud Key-Value Storage (
+NSUbiquitousKeyValueStore
+), which Fawnfell cannot access. There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking.
 
 Optional purchases are billed by the Apple App Store. RevenueCat verifies anonymous purchase history solely to unlock app features; it is not linked to your identity and is never used for tracking. Read the full 
 Privacy Policy
@@ -8905,27 +9014,35 @@ Frequently Asked Questions
 
 Why is Slow Orbit subscription-free—and what happens if I miss a day?
 
-Slow Orbit is a calm, ADHD-friendly Pomodoro timer with no subscription, no recurring charges, and no streak penalties. The app is free to use, and the only paid options are two optional one-time purchases on the Apple App Store: the Cabin Soundscape Pack ($3.99) and the Deep Space Lifetime Pass ($9.99). If you skip a day, nothing resets or expires; your focus sessions simply wait where you left them.
+Slow Orbit is a calm, ADHD-friendly Pomodoro timer with zero subscriptions, zero recurring fees, and zero streak penalties. Core focus sessions, all 9 starships, and 7 Era I routes are free forever; optional upgrades are two one-time Apple App Store purchases ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass). Skip a day and nothing resets or breaks—your fleet simply waits where you left it.
 
 What makes Slow Orbit different from a plain Pomodoro, study timer, or white-noise app?
 
-Slow Orbit pairs a 25- or 45-minute Pomodoro focus timer with a 12,000+ star J2000 sky mapped in true celestial coordinates, so real stars and deep-sky nebulae drift past your viewport while you work. A dual-track cabin mixer blends ambience—Hull Hum, Viewport Rain, Night Thunder, and Cabin Hearth—with ambient music, and completed sessions feed a drydock repair loop instead of streaks or badges.
+Slow Orbit pairs 25- or 45-minute focus sessions with 12,000+ real stars and deep-sky nebulae mapped in true J2000 coordinates from the HYG v4.2 (ESA Hipparcos/Tycho) and OpenNGC catalogues, plus NASA/ESA public-domain planetary textures. A dual-track mixer blends 10 cabin ambient loops with 5 original deep-space music tracks, and every finished flight brings back salvage to build a 9-ship fleet across 4 eras—without streaks or social noise.
 
 What do I get for free, and what do the $3.99 and $9.99 one-time unlocks include?
 
-The free version includes the full focus timer, Era I inner-system routes, drydock repairs, and two signature soundscapes: Hull Hum (engine hum) and Viewport Rain (window rain). The Cabin Soundscape Pack ($3.99 one-time) unlocks all 15 dual-track ambient and music loops. The Deep Space Lifetime Pass ($9.99 one-time) adds all 15 soundscapes, all 4 shipyard eras, all 5 deep-space route packs, and future expansions. Both are one-time, non-consumable purchases billed by the Apple App Store—no subscriptions.
+Free Forever includes the full Pomodoro timer, 7 Era I inner-solar destinations, all 9 starships (starter plus 8 buildable) with unlimited berths, and 2 signature soundscapes (Hull Hum and Viewport Rain) with dual-track mixing and lock-screen audio. The Cabin Soundscape Pack ($3.99 one-time) unlocks the remaining 13 premium loops (15 total). The Deep Space Lifetime Pass ($9.99 one-time) unlocks all 24 celestial destinations (Saturn, Proxima Centauri, Orion, Polaris, and more), all 4 era drydock backdrops, deep-space high-yield sampling (about 2–3× yield), all 15 soundscapes, and future expansions.
 
 Does Slow Orbit work offline, and where is my focus data stored?
 
-Slow Orbit is local-first: once loaded, the core focus timer and star sky run without an account, cloud sync, or a network connection, and your focus records, drydock progress, and settings are stored only on your device (UserDefaults on iOS, SharedPreferences in the web build). There is no account sign-up, no ad SDK, no third-party analytics, no IDFA, and no cross-app tracking. Optional purchases are billed by the Apple App Store, and RevenueCat verifies anonymous purchase history only to unlock app features—never linked to your identity or used for tracking. Read the full 
+Yes. Slow Orbit is 100% offline-first: the focus timer, J2000 star sky, drydock, and bundled soundscapes run without an internet connection or account. Focus history, fleet progress, and preferences stay on your device (UserDefaults on iOS, SharedPreferences in the web demo) and, on Apple devices signed in to iCloud, sync across your own devices via personal iCloud Key-Value Storage (NSUbiquitousKeyValueStore)—never sent to Fawnfell servers. There are no ads, analytics SDKs, or IDFA; RevenueCat verifies anonymous purchase history only. Read the full 
 Privacy Policy
 .
 
 What is the difference between the web demo and the full iOS app?
 
-The web demo runs the core focus timer and real J2000 star sky directly in your browser and supports ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS version adds background lock-screen audio (UIBackgroundModes = audio), OLED deep-dim mode, Apple App Store one-time purchases, and future expansions. The full iOS app is in final App Store prep; you can try the 
+The free web demo runs the core focus timer (including a 1-minute preview preset), Era I inner-solar routes, and the real J2000 star sky directly in your browser with ?lang=en, ?lang=ja, ?lang=ko, and ?lang=zh-tw. The full iOS app adds optional lock-screen background audio (UIBackgroundModes = audio), automatic OLED deep-dim mode, personal iCloud sync across iPhone and iPad, and optional one-time App Store unlocks for all 24 destinations, 4 era drydock backdrops, and 15 soundscapes. Try the 
 free web demo
  now.
+
+Is Slow Orbit suitable for ADHD, late-night studying, or iPad desk focus?
+
+Yes. Slow Orbit is designed specifically for low-friction deep work, ADHD-friendly pacing, and late-night study sessions. There are no streak penalties or distracting feeds, OLED deep-dim mode automatically dims idle screens to prevent glare and burn-in, dual-track audio blends steady engine hum or window rain with soft ambient music, and iPad supports full landscape and portrait desk layouts.
+
+Can I build all 9 starships for free without buying the Deep Space Pass?
+
+Yes. All 8 buildable starships across Eras I through IV (9 vessels total including your starter ship) are 100% free to build with unlimited drydock berths and zero ship paywalls. Inner-solar frontier stations provide fallback sources for every material tier so free players can complete the full fleet without deadlocks; the $9.99 Deep Space Lifetime Pass adds 24 celestial destinations, 4 era drydock backdrops, all 15 soundscapes, and roughly 2–3× higher deep-space sampling efficiency.
 
 Start a Quiet Orbit Tonight
 
@@ -8940,7 +9057,7 @@ Privacy Policy
 Back to All Products
 
 
---- FILE: products/slow-orbit/ja/index.html (https://fawnfell.com/products/slow-orbit/ja/index.html) ---
+--- FILE: products/slow-orbit/ja/index.html (https://fawnfell.com/products/slow-orbit/ja/) ---
 
 # Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー
 
@@ -8972,9 +9089,9 @@ Slow Orbit — 星空と
 の宇宙
 ポモドーロタイマー
 
-本物の星空を眺めながら、25分・45分のポモドーロで深く集中する。Slow Orbit は、J2000 星表に基づく12,000以上の実在する恒星が窓の外を流れる、勉強や作業のための静かな宇宙ポモドーロタイマーです。船内の環境音とアンビエント音楽を重ねられる
-デュアルトラック・ミキサー
-、OLED ディープディム表示、サブスクなしの買い切りアンロックも備えています。
+Slow Orbit は、iPhone・iPad・Web で使えるサブスク不要の宇宙ポモドーロ集中タイマーです。25分・45分の集中セッションを選び、HYG v4.2・OpenNGC に基づく12,000以上の実在 J2000 星空を眺めながら、
+デュアルトラック音響
+と無料建造できる全9隻の艦隊ループで静かに作業へ没頭できます。OLED ディープディム、個人 iCloud 同期、買い切りアンロック（$3.99／$9.99）に対応しています。
 
 iOS版 · App Store にてまもなく配信
 
@@ -9016,82 +9133,188 @@ J2000の実星表と星雲を天球座標どおりに描画
 
 静かな集中のための4つの工夫
 
-Slow Orbit のすべての要素は、ノイズを減らし、深い作業を静かな航行のように感じられるよう調整されています。
+実在の天文データ、独立2トラック音響、OLED 省電力設計、そして全9隻を無料で建造できるドック循環を組み合わせ、長時間の勉強や仕事を穏やかな航行に変えます。
 
-星空
-実在のJ2000星表
+実在天文データ
+12,000+ 実在J2000星空・全24目的地
 
-12,000以上の実在する恒星と深空の星雲を、天球座標どおりに描画。窓の外を流れる星空は、実際の夜空のようにゆっくりと動きます。
+HYG v4.2
+（
+ESA Hipparcos / Tycho SP-1200
+）と 
+OpenNGC
+ 星表にもとづき、12,000以上の恒星・星雲を正確な赤経赤緯で描画。NASA・ESA/Hubble パブリックドメイン天体テクスチャとともに、太陽系から恒星間まで全24の実在目的地を巡航できます。
 
 キャビン音響
+全15種 
 デュアルトラック・ミキサー
 
-Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth といった船内の環境音と、穏やかなアンビエント音楽を2つの独立トラックでミックス。各サウンドスケープは固有のデュアルトラック・ループです。
+船内環境音10種（機関の低音・窓を打つ雨・夜雷・暖炉など）と深宇宙オリジナル音楽5種を2つの独立トラックで自在にミックス。無料の2種からすでにデュアルミックスとロック画面再生に対応しています。
 
-OLED・バッテリー
-OLED にやさしい省電力設計
+OLED・オフライン
+OLED 省電力・オフライン・個人 iCloud 同期
 
-無操作時は自動でディープディム表示に切り替わり、UI はゼロブラー。画面ロック中も船内の環境音を聴き続けられる任意のバックグラウンド再生に対応しています。
+無操作時は自動でディープディム表示へ移行し、深夜の勉強でも焼き付きと眩しさを軽減。100% オフライン動作に加え、iCloud にサインインした Apple 端末間では個人の iCloud キー値ストレージで記録を安全に同期します。
 
-ドックの循環
-やさしい成長ループ
+全9隻の艦隊
+全9隻を無料で建造・連続記録の罰則なし
 
-集中フライトを終えると軌道から資材を持ち帰り、ドックで船を修復・装備できます。SNS のタイムラインも連続記録の罰則もなく、急かされることはありません。
+集中フライトで持ち帰った軌道資材で、初期艇を含む4紀元・全9隻の宇宙船をすべて無料で建造・整備。バース数無制限、艦船への課金壁なし、SNS や連続記録プレッシャーもありません。
 
-無料で使える・任意の買い切り
+          「集中タイマーは、人を追い立てる督促状ではなく静かな部屋であるべきです。1日休んでも記録は壊れず、全9隻の艦船はずっと自分のペースで建造できます。」
+
+— Fawnfell 設計ノート · HYG v4.2（ESA SP-1200）＆ OpenNGC 星表準拠
+
+一般的な集中タイマーやホワイトノイズアプリと何が違う？
+
+年額 $30〜$60 のサブスクリプションや連続記録のプレッシャーを排し、実在の天文星空と無料建造できる全9隻の艦隊ループを買い切りモデルで提供します。
+
+Slow Orbit とサブスク型集中アプリ・単体ホワイトノイズアプリ・標準タイマーの定量比較
+
+比較項目
+
+Slow Orbit
+
+サブスク型集中アプリ
+
+単体ホワイトノイズアプリ
+
+標準タイマー
+
+料金体系
+
+$0 ずっと無料
+・任意買い切り $3.99／$9.99
+
+年額 $30〜$60 の継続課金
+
+広告付きまたは年額 $20〜$40
+
+無料
+
+連続記録の圧迫
+
+罰則ゼロ
+・SNS 機能なし
+
+連続記録途切れ・ランキング圧迫
+
+なし
+
+なし
+
+星空・ビジュアル
+
+12,000+ 実在 J2000 恒星
+（HYG v4.2 / OpenNGC）・全24目的地
+
+固定イラスト・汎用アニメ
+
+静止画または音声のみ
+
+数字のみ
+
+長期の達成感
+
+4紀元・全9隻
+を無料建造・バース無制限
+
+バッジや有料スキン中心
+
+なし
+
+なし
+
+音響と OLED 配慮
+
+全15種デュアル音源
+＋ロック画面再生＋OLED 自動ディープディム
+
+単一トラック・明るい画面
+
+音響のみ・集中ループなし
+
+環境音なし
+
+オフラインとプライバシー
+
+100% オフライン
+・アカウント不要・広告なし・個人 iCloud 同期
+
+アカウント必須・解析追跡あり
+
+広告 SDK・ログイン要求が多い
+
+オフライン
+
+ずっと無料・任意の買い切り
 アンロック
 
-Slow Orbit の基本機能はずっと無料です。Hull Hum と Viewport Rain の2種のサウンドスケープ、集中タイマー、時代I（内太陽系）の航路、ドック修理を無料で使えます。もっと多くのサウンドスケープや時代、航路を解放したいときだけ、2種類の買い切りアップグレードを選べます。サブスクなし・アカウント不要・広告なしです。
+Slow Orbit の無料版には、集中タイマー一式、紀元I（内太陽系）の7つの目的地、4紀元・全9隻の無料建造と無制限バース、そして基本サウンド2種（デュアルミックス・ロック画面再生対応）が永久に含まれます。さらに多くの音源や深宇宙目的地・ドック背景・高産出採取域を楽しみたいときだけ、サブスクなしの買い切りを選べます。
 
-Slow Orbit 機能比較：無料版・船室サウンドパック・深宇宙ライフタイムパス
+Slow Orbit 機能比較：無料版・船室サウンドパック（$3.99）・深宇宙ライフタイムパス（$9.99）
 
 機能
 
-無料版
+無料版（$0）
 
 船室サウンドパック（$3.99・買い切り）
 
 深宇宙ライフタイムパス（$9.99・買い切り）
 
-集中タイマー＆航路
+集中タイマー＆目的地
 
-集中タイマー一式＋時代I（内太陽系）航路
+集中タイマー一式＋
+紀元I 内太陽系 7 目的地
 
-無料版と同じ
+無料版と同じ（紀元I 7 目的地）
 
-無料版＋全5航路パック
+全24の実在天体目的地
+（土星・プロキシマ・オリオン座・北極星など）
+
+艦隊建造＆バース
+
+全9隻
+（初期艇＋建造艦8隻）無料建造・無制限バース
+
+全9隻無料建造・無制限バース
+
+全9隻無料建造・無制限バース
+
+ドック紀元背景
+
+紀元I 工業バース背景
+
+紀元I 工業バース背景
+
+全4紀元のドック背景
+（工業・夜間・軌道環・空中バース）
+
+資材採取効率
+
+内太陽系ベース（1倍・全9資材を詰みなく採取可能）
+
+内太陽系ベース（1倍）
+
+深宇宙の高産出採取域（約2〜3倍）
 
 サウンドスケープ＆音楽
 
-Hull Hum／Viewport Rain の2種
+基本2種（Hull Hum／Viewport Rain）・デュアルミックス＆ロック画面再生対応
 
-全15種のデュアルトラック環境音＆音楽ループ
+全15種のデュアル音源
+（環境音10＋音楽5）
 
-全15種のサウンドスケープ
+全15種のデュアル音源を収録
 
-ドック＆造船所
+今後の拡張＆課金方式
 
-ドック修理
-
-ドック修理
-
-造船所の全4時代
-
-今後の追加要素
-
-—
-
-—
-
-対象
-
-課金方式
-
-ずっと無料
+ずっと無料・サブスクなし
 
 買い切り・非消耗型（Apple App Store）
 
-買い切り・非消耗型（Apple App Store）
+今後の追加要素込み
+・買い切り非消耗型
 
 ※ 表示価格は米ドル建ての参考価格です。各地域の App Store 価格は、税金や為替レートにより変動する場合があります。サブスクはありません。購入の復元には、購入時と同じ Apple ID が必要です。
 
@@ -9103,7 +9326,13 @@ Web 体験版を試す（無料）
 
 プライバシー・バイ・デザイン
 
-Slow Orbit はローカルファーストです。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。
+Slow Orbit はローカルファーストです。集中の記録、艦隊の進行状況、設定は端末内（iOS は 
+UserDefaults
+、Web 体験版は 
+SharedPreferences
+）に保存されます。iCloud にサインインした Apple 端末では、Apple の個人用 iCloud キー値ストレージ（
+NSUbiquitousKeyValueStore
+）を通じてご自身の端末間でのみ同期される場合があり、当方からアクセスすることはできません。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングは一切ありません。
 
 任意の購入は Apple App Store で決済されます。RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証し、ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは
 プライバシーポリシー
@@ -9113,27 +9342,35 @@ Slow Orbit はローカルファーストです。集中の記録、ドックの
 
 Slow Orbit にサブスクはありません。1日休んでも罰則はありますか？
 
-Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。アプリ本体は無料で、有料オプションは Apple App Store で購入できる2種類の買い切りだけ：船室サウンドパック（$3.99）と深宇宙ライフタイムパス（$9.99）。休んだ日があっても記録がリセットされたり期限切れになったりすることはなく、集中セッションはそのまま残ります。
+Slow Orbit は、サブスクリプションも継続課金も連続記録の罰則もない、穏やかで ADHD フレンドリーなポモドーロタイマーです。基本タイマー、紀元Iの7目的地、全9隻の艦船建造はずっと無料。有料オプションは Apple App Store で購入できる2種類の買い切り（船室サウンドパック $3.99・深宇宙ライフタイムパス $9.99）だけです。休んだ日があっても記録がリセットされることはなく、艦隊はそのまま待っています。
 
 Slow Orbit は一般的なポモドーロタイマーやホワイトノイズアプリと何が違いますか？
 
-Slow Orbit は、25分・45分のポモドーロ集中タイマーに、J2000 星表に基づく12,000以上の実在する恒星を天球座標どおりに描いた星空を組み合わせています。作業中は、本物の恒星と深空の星雲が窓の外をゆっくり流れます。船内の環境音（Hull Hum、Viewport Rain、Night Thunder、Cabin Hearth など）とアンビエント音楽を重ねるデュアルトラック・ミキサーを備え、集中を終えると回収した資材がドック修理に活かされます。連続記録やバッジで競う仕組みはありません。
+Slow Orbit は25分・45分の集中タイマーに、HYG v4.2（ESA Hipparcos/Tycho）と OpenNGC 星表に基づく12,000以上の実在 J2000 恒星・星雲と、NASA/ESA パブリックドメインの天体テクスチャを組み合わせています。船内環境音10種と深宇宙アンビエント音楽5種を重ねるデュアルトラック・ミキサーを備え、集中を終えて持ち帰った資材で4紀元・全9隻の艦隊を無料で育てられます。連続記録のプレッシャーやSNS機能はありません。
 
 無料版と、$3.99・$9.99 の買い切りには何が含まれますか？
 
-無料版には、集中タイマー一式、時代I（内太陽系）の航路、ドック修理、Hull Hum（エンジン音）と Viewport Rain（窓の雨）の2種のサウンドスケープが含まれます。船室サウンドパック（$3.99・買い切り）は全15種のデュアルトラック環境音＆音楽ループを解放し、深宇宙ライフタイムパス（$9.99・買い切り）は全15種のサウンドスケープ、造船所の全4時代、全5航路パック、今後の追加要素をすべて解放します。どちらも Apple App Store で決済される買い切り（非消耗型）のアプリ内課金で、サブスクはありません。
+無料版には、集中タイマー一式、紀元I（内太陽系）の7つの目的地、全9隻（初期艇＋建造艦8隻）の無料建造・無制限バース、基本サウンド2種（Hull Hum・Viewport Rain、デュアルミックスとロック画面再生対応）が永久無料で含まれます。船室サウンドパック（$3.99・買い切り）は残り13種のプレミアム音源を解放（全15種）。深宇宙ライフタイムパス（$9.99・買い切り）は全24の実在天体目的地（土星・プロキシマ・オリオン座・北極星など）、全4紀元のドックバース背景、深宇宙の高産出採取域（約2〜3倍効率）、全15種の音源、今後の追加要素を即時解放します。
 
 オフラインでも使えますか？集中の記録はどこに保存されますか？
 
-Slow Orbit はローカルファーストです。読み込み後の基本の集中タイマーと星空は、アカウントやクラウド同期、ネットワーク接続なしで動作します。集中の記録、ドックの進行状況、設定は端末内にのみ保存されます（iOS は UserDefaults、Web 版は SharedPreferences）。アカウント登録、広告 SDK、第三者アクセス解析、IDFA、クロスアプリトラッキングはありません。任意の購入は Apple App Store で決済され、RevenueCat はアプリ機能の解放のために匿名の購入履歴のみを検証します。ユーザーを特定する情報とは紐付けず、追跡にも使用しません。詳しくは
+はい、100%オフラインファーストです。読み込み後の集中タイマー、J2000星空、ドック、収録サウンドはアカウントや通信なしで動作します。集中の記録、艦隊の進行状況、設定は端末内（iOS は UserDefaults、Web体験版は SharedPreferences）に保存され、iCloud にサインインした Apple 端末では Apple の個人用 iCloud キー値ストレージ（NSUbiquitousKeyValueStore）を通じてご自身の端末間でのみ同期されます（当方サーバーには送信しません）。広告 SDK・第三者解析・IDFA はなく、RevenueCat は匿名の購入履歴のみを検証します。詳しくは
 プライバシーポリシー
 をご覧ください。
 
 Web 体験版と iOS 完全版の違いは何ですか？
 
-Web 体験版では、基本の集中タイマーと J2000 星表に基づく実在の星空をブラウザですぐに体験できます。?lang=en、?lang=ja、?lang=ko、?lang=zh-tw で表示言語を切り替えられます。iOS 完全版では、さらにロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED ディープディム表示、Apple App Store での買い切り購入、今後の追加要素が加わります。iOS 完全版は現在 App Store 配信に向けて準備中です。今すぐ無料の 
+無料の Web 体験版では、1分試飛プリセットを含む基本の集中タイマー、紀元I内太陽系航路、J2000実在星空をブラウザで体験でき、?lang=en・?lang=ja・?lang=ko・?lang=zh-tw で言語を切り替えられます。iOS 完全版では、ロック画面・バックグラウンド再生（UIBackgroundModes = audio）、OLED 自動ディープディム、iPhone・iPad間の個人 iCloud 同期、そして全24目的地・全4紀元ドック背景・全15音源の買い切りアンロックが加わります。今すぐ無料の 
 Web 体験版
 をお試しください。
+
+ADHD傾向の集中、受験・深夜の自習、iPadでのデスク作業にも向いていますか？
+
+はい。連続記録の罰則やSNS通知を排し、深夜の受験勉強や読書でも目にやさしい OLED 自動ディープディム（焼き付き軽減）とゼロブラーUIを採用しています。機関の低音や窓の雨音と穏やかな音楽を重ねるデュアルトラック音響、さらに iPad の横向き・縦向き両対応レイアウトにより、机に置いたまま静かに集中できます。
+
+深宇宙ライフタイムパスを買わなくても、全9隻の宇宙船を無料で建造できますか？
+
+はい。初期艇を含む紀元I〜IVの全9隻（建造可能艦8隻）は、すべて無料のまま建造でき、ドックのバース数にも上限はありません。内太陽系の辺境ステーションでも全9種の資材が採取できるため、無料版でも詰むことなく全艦隊を完成させられます。$9.99 の深宇宙ライフタイムパスは、全24の深宇宙目的地、全4紀元のドック背景、全15種の音源、そして約2〜3倍の高産出採取効率を解放する任意の買い切りアップグレードです。
 
 今夜、静かな軌道へ
 
@@ -9148,7 +9385,7 @@ Web 体験版を試す（無料）
 プロダクト一覧へ
 
 
---- FILE: products/slow-orbit/ko/index.html (https://fawnfell.com/products/slow-orbit/ko/index.html) ---
+--- FILE: products/slow-orbit/ko/index.html (https://fawnfell.com/products/slow-orbit/ko/) ---
 
 # Slow Orbit — 실제 밤하늘과 백색소음 포모도로
 
@@ -9177,7 +9414,7 @@ iOS · 출시 준비 중 · 웹 체험판 공개
 
 Slow Orbit — 실제 밤하늘과 백색소음 포모도로
 
-실제 별빛이 흐르는 조종실에서 몰입해 보세요. Slow Orbit은 태양계의 목적지와 25분·45분 집중 시간을 고르면 실제 J2000 성표에 기반한 12,000개 이상의 별과 성운이 창밖을 천천히 흐르는 우주 궤도 포모도로 타이머입니다. 엔진 저음·빗소리·벽난로 같은 선실 백색소음을 심우주 앰비언트 음악과 겹쳐 듣고, 집중이 끝나면 얻은 자재로 도크의 함선을 수리하세요.
+Slow Orbit은 iPhone·iPad·Web에서 쓰는 구독 없는 우주 궤도 포모도로 집중 타이머입니다. 25분·45분 세션을 고르면 HYG v4.2·OpenNGC 기반 12,000개 이상의 실제 J2000 별빛이 창밖을 흐르고, 듀얼 선실 백색소음과 무료 건조 9척 함대 루프, OLED 딥딤, 개인 iCloud 동기화로 방해 없이 깊이 몰입할 수 있습니다(선택형 일회성 구매 $3.99 / $9.99).
 
 iOS 앱 · App Store 출시 준비 중
 
@@ -9217,81 +9454,186 @@ Hull Hum·Viewport Rain·Night Thunder·Cabin Hearth 같은 환경음과 Deep Dr
 
 조용한 몰입을 위한 네 가지 설계
 
-진짜 우주는 조용하고, 집중도 그쪽에 가깝습니다. Slow Orbit은 요란한 알림과 압박 대신 실제 밤하늘, 직접 섞는 선실 소리, 배터리를 아끼는 화면, 작지만 분명한 성취를 중심으로 만들었습니다.
+관측 천문 데이터, 독립 2트랙 음향, OLED 전력 절약, 그리고 유료 잠금 없는 9척 함대 건조 루프를 결합해 긴 공부와 작업을 고요한 항해로 바꿉니다.
 
-별하늘
-실제 J2000 밤하늘
+실제 천문 데이터
+12,000+ 실제 J2000 밤하늘 · 24개 목적지
 
-실제 J2000 천체 목록을 기반으로 12,000개 이상의 별과 깊은 우주 성운을 실제 천구 좌표에 따라 그립니다. 창밖을 흐르는 별은 장식용 무작위 배경이 아니라 관측 데이터에서 온 하늘입니다.
+HYG v4.2
+(
+ESA Hipparcos / Tycho SP-1200
+)와 
+OpenNGC
+ 성표의 실제 천구 좌표로 12,000개 이상의 항성과 성운을 그리며, NASA·ESA/Hubble 퍼블릭 도메인 천체 텍스처로 태양계부터 성간까지 24개 목적지를 항해합니다.
 
 선실 오디오
-듀얼 트랙 선실 믹서
+15종 듀얼 트랙 선실 믹서
 
-엔진 저음, 창가 빗소리, 벽난로, 조수 같은 선실 환경음과 심우주 앰비언트 음악을 독립적으로 섞어 나만의 작업 소리를 만듭니다. 무료판의 Hull Hum, Viewport Rain 2종에서 시작해 필요할 때 15종 전체로 넓힐 수 있습니다.
+선실 환경음 10종(엔진 저음, 창밖 빗소리, 밤천둥, 벽난로 등)과 오리지널 심우주 앰비언트 음악 5종을 독립 트랙으로 조합합니다. 무료 기본 2종부터 듀얼 믹싱과 잠금 화면 백그라운드 재생을 바로 지원합니다.
 
-OLED & 배터리
-배터리와 OLED를 배려한 화면
+OLED & 오프라인
+OLED 딥딤 · 오프라인 · 개인 iCloud 동기화
 
-가만히 두면 화면이 자동으로 깊게 어두워지고, UI는 블러 없이 또렷하게 유지됩니다. 잠금 화면에서도 선실의 백색소음과 음악을 이어 듣고 싶을 때는 잠금 화면 백그라운드 오디오를 켜면 됩니다.
+장시간 조작이 없으면 화면이 자동으로 깊게 어두워져 야간 자습 시 눈부심과 번인을 줄입니다. 100% 오프라인 동작과 더불어 iCloud에 로그인한 Apple 기기 간에는 개인 iCloud 키-값 저장소로 기록을 안전하게 동기화합니다.
 
-도크 루프
-잔잔한 성장 루프
+9척 함대
+9척 전 함선 무료 건조 · 스트릭 압박 없음
 
-집중 항해를 마치면 스크랩, 레골리스, 합금판을 회수해 돌아옵니다. 그 자재로 도크에서 함선을 수리하고 조금씩 확장해 나갑니다.
+집중 항해를 마치고 모은 자재로 초기 함선을 포함한 4개 기원 9척의 우주선을 모두 무료로 건조·정비하세요. 정박 슬롯 무제한, 함선 유료 잠금 없음, SNS 피드나 연속 기록 벌점도 없습니다.
 
-무료판과 일회성 잠금 해제 비교
+          “집중 타이머는 사람을 재촉하는 독촉장이 아니라 고요한 방이어야 합니다. 하루 쉬어도 기록은 끊기지 않으며, 9척의 함선은 언제든 나만의 속도로 무료 건조할 수 있습니다.”
 
-무료판만으로도 전체 집중 타이머, 시대 I 내태양계 항로, 도크 수리를 모두 쓸 수 있습니다. 더 많은 사운드와 심우주 항로가 필요할 때만, 구독 없이 한 번 결제하는 두 가지 선택지가 있습니다.
+— Fawnfell 스튜디오 설계 노트 · HYG v4.2 (ESA SP-1200) & OpenNGC 기반
 
-Slow Orbit 무료판 · 선실 사운드스케이프 팩 · 심우주 평생 패스 비교
+일반 포모도로·백색소음 앱과 무엇이 다른가요?
+
+매년 $30–$60씩 나가는 구독료와 연속 기록 압박 대신, 실제 천문 밤하늘과 9척 무료 함대 루프를 부담 없는 일회성 구매 구조로 제공합니다.
+
+Slow Orbit과 구독형 집중 앱, 단순 백색소음 앱, 기본 타이머 정량 비교
+
+비교 항목
+
+Slow Orbit
+
+구독형 집중 앱
+
+단순 백색소음 앱
+
+기본 시계 타이머
+
+과금 방식
+
+$0 영구 무료
+ · 선택 일회성 $3.99 / $9.99
+
+연간 $30–$60 정기 구독
+
+광고 포함 또는 연 $20–$40
+
+무료
+
+스트릭 압박
+
+연속 기록 벌점 0
+ · SNS 없음
+
+연속 기록 끊김 알림·랭킹 경쟁
+
+없음
+
+없음
+
+시각·천문 요소
+
+12,000+ 실제 J2000 별
+ (HYG v4.2 / OpenNGC) · 24개 목적지
+
+고정 일러스트·일반 애니메이션
+
+정적 배경 또는 오디오 전용
+
+단순 숫자
+
+장기 성취 루프
+
+4개 기원 9척 함선
+ 전부 무료 건조 · 슬롯 무제한
+
+배지 또는 유료 스킨 위주
+
+없음
+
+없음
+
+사운드 & OLED
+
+15종 듀얼 믹서
+ + 잠금 화면 재생 + 자동 OLED 딥딤
+
+단일 배경음·밝은 UI
+
+오디오 전용·집중 루프 없음
+
+배경음 없음
+
+오프라인 & 프라이버시
+
+100% 오프라인
+ · 계정 없음 · 광고 없음 · 개인 iCloud 동기화
+
+계정 가입·분석 추적 다수
+
+광고 SDK·로그인 요구 다수
+
+오프라인
+
+영구 무료 · 선택형 일회성 잠금 해제 비교
+
+무료판만으로도 전체 집중 타이머, 기원 I 내태양계 7개 목적지, 4개 기원 9척 전 함선 무료 건조와 무제한 슬롯, 기본 사운드 2종(듀얼 믹싱·잠금 화면 재생 포함)을 영구 무료로 쓸 수 있습니다. 더 많은 사운드와 심우주 목적지·도크 배경·고산출 채집이 필요할 때만 구독 없는 일회성 구매를 선택하세요.
+
+Slow Orbit 영구 무료 · 선실 사운드스케이프 팩($3.99) · 심우주 평생 패스($9.99) 비교
 
 기능
 
-무료
+영구 무료 ($0)
 
 선실 사운드스케이프 팩 ($3.99 일회성)
 
 심우주 평생 패스 ($9.99 일회성)
 
-집중 타이머와 항로
+집중 타이머와 목적지
 
-전체 집중 타이머 + 시대 I 내태양계 항로
+전체 집중 타이머 + 
+기원 I 내태양계 7개 목적지
 
-무료판과 동일
+무료판과 동일 (기원 I 7개 목적지)
 
-동일 + 심우주 항로 팩 5개 전체
+24개 실제 천체 목적지 전체
+ (토성·프록시마·오리온·폴라리스 등)
+
+함대 건조와 정박 슬롯
+
+9척 전 함선
+(초기+건조 8척) 무료 · 무제한 슬롯
+
+9척 전 함선 무료 · 무제한 슬롯
+
+9척 전 함선 무료 · 무제한 슬롯
+
+도크 기원 배경
+
+기원 I 산업 도크 배경
+
+기원 I 산업 도크 배경
+
+4개 기원 도크 배경 전체
+ (산업·야간·궤도 링·공중 도크)
+
+자재 채집 효율
+
+내태양계 기본 (1배 · 9종 자재 막힘 없이 획득)
+
+내태양계 기본 (1배)
+
+심우주 고산출 채집 구역 (약 2–3배)
 
 사운드스케이프와 음악
 
-Hull Hum·Viewport Rain 2종
+기본 2종(Hull Hum·Viewport Rain) + 듀얼 믹싱·잠금 화면 재생
 
-듀얼 트랙 환경음·음악 15종 전체
+15종 듀얼 루프 전체
+ (환경음 10 + 음악 5)
 
-사운드스케이프 15종 전체
+15종 듀얼 루프 전체 포함
 
-도크 확장
+향후 확장과 과금 방식
 
-도크 수리
-
-도크 수리
-
-4개 시대 도크 확장 전체
-
-향후 확장
-
-—
-
-—
-
-포함
-
-과금 방식
-
-영구 무료
+영구 무료 · 구독 없음
 
 일회성 비소모성 구매 (Apple App Store)
 
-일회성 비소모성 구매 (Apple App Store)
+향후 확장 포함
+ · 일회성 비소모성 구매
 
 ※ 표시된 가격은 미국 달러 기준 참고가이며, 지역 App Store의 가격 책정과 환율·세금에 따라 달라질 수 있습니다. 두 상품 모두 구독이 아닌 일회성 비소모성 구매입니다. 구매 복원(Restore Purchases)은 결제에 사용한 것과 같은 Apple ID로 진행해 주세요.
 
@@ -9303,7 +9645,13 @@ Hull Hum·Viewport Rain 2종
 
 개인정보와 데이터 보관
 
-Slow Orbit은 로컬 우선(local-first)으로 설계했습니다. 집중 기록, 도크 진행, 설정은 기기의 UserDefaults / SharedPreferences에만 저장되며 서버로 전송하지 않습니다. 계정 가입이 없고, 광고 SDK·제3자 분석 도구·IDFA·앱 간 추적을 사용하지 않습니다.
+Slow Orbit은 로컬 우선(local-first)으로 설계했습니다. 집중 기록, 함대 진행, 설정은 기기의 
+UserDefaults
+ / 
+SharedPreferences
+에 저장됩니다. iCloud에 로그인한 Apple 기기에서는 Apple의 개인 iCloud 키-값 저장소(
+NSUbiquitousKeyValueStore
+)를 통해 본인 기기 간에만 동기화될 수 있으며 Fawnfell 서버로는 전송되지 않습니다. 계정 가입이 없고, 광고 SDK·제3자 분석 도구·IDFA·앱 간 추적을 사용하지 않습니다.
 
 선택형 인앱 구매는 Apple App Store가 결제를 처리하고, RevenueCat은 익명 구매 이력만 검증합니다. 이 정보는 구매한 기능을 잠금 해제하는 용도로만 쓰이며, 신원과 연결하거나 추적에 사용하지 않습니다. 자세한 내용은 
 개인정보 처리방침
@@ -9313,27 +9661,35 @@ Slow Orbit은 로컬 우선(local-first)으로 설계했습니다. 집중 기록
 
 구독 없이 어떻게 운영되나요? 연속 기록이 끊기면 불이익이 있나요?
 
-Slow Orbit은 구독제가 아닙니다. 무료 기능은 계속 무료로 제공되고, 더 많은 사운드와 항로가 필요할 때만 두 가지 일회성 비소모성 인앱 구매 중에서 고르면 됩니다. 필요할 때 한 번 결제해 오래 쓰는 방식입니다. 연속 기록이 끊겨도 벌점이나 기록 초기화는 없으며, 며칠 쉬었다가 돌아와도 그대로 이어서 사용할 수 있습니다.
+Slow Orbit은 구독료도, 연속 기록 벌점도 없는 ADHD 친화적 포모도로 타이머입니다. 핵심 타이머, 기원 I 7개 목적지, 9척 전 함선 건조는 영구 무료이며, 유료 옵션은 Apple App Store 일회성 구매 2종(선실 사운드스케이프 팩 $3.99, 심우주 평생 패스 $9.99)뿐입니다. 며칠 쉬어도 기록이 초기화되지 않고 함대가 그대로 기다립니다.
 
 실제 J2000 성표를 쓰는 Slow Orbit은 일반 포모도로·백색소음 앱과 무엇이 다른가요?
 
-Slow Orbit은 실제 J2000 천체 목록을 바탕으로 12,000개 이상의 별과 깊은 우주 성운을 실제 천구 좌표에 따라 그립니다. 창밖의 별은 장식용 무작위 배경이 아니라 관측 데이터에서 온 하늘입니다. 여기에 선실 백색소음과 심우주 앰비언트 음악을 따로 조절하는 듀얼 트랙 믹서, 집중 후 자재를 회수해 함선을 수리하는 진행 루프가 더해집니다.
+Slow Orbit은 25분·45분 집중 타이머에 HYG v4.2(ESA Hipparcos/Tycho)와 OpenNGC 성표의 12,000개 이상 실제 별과 성운, NASA·ESA 퍼블릭 도메인 천체 텍스처를 결합했습니다. 선실 환경음 10종과 오리지널 심우주 음악 5종을 따로 조절하는 듀얼 트랙 믹서를 갖추고 있으며, 집중이 끝나면 얻은 자재로 4개 기원 9척 함대를 무료로 건조할 수 있습니다.
 
 무료판, 선실 사운드스케이프 팩($3.99), 심우주 평생 패스($9.99)에는 각각 무엇이 포함되나요?
 
-무료판에는 전체 집중 타이머, 시대 I 내태양계 항로, 도크 수리, Hull Hum과 Viewport Rain 2종의 사운드스케이프가 포함됩니다. 선실 사운드스케이프 팩($3.99)은 듀얼 트랙 환경음과 음악 15종 전체를 잠금 해제합니다. 심우주 평생 패스($9.99)는 사운드스케이프 15종 전체에 더해 4개 시대 도크 확장 전체, 심우주 항로 팩 5개 전체, 향후 확장까지 포함합니다. 두 상품 모두 Apple App Store에서 결제하는 일회성 비소모성 구매이며 구독이 아닙니다.
+무료판에는 전체 집중 타이머, 기원 I 내태양계 7개 목적지, 9척 전 함선(초기 함선+건조 8척) 무료 건조와 무제한 도크 슬롯, 기본 사운드 2종(Hull Hum·Viewport Rain, 듀얼 믹싱 및 잠금 화면 재생 지원)이 영구 무료로 포함됩니다. 선실 사운드스케이프 팩($3.99 일회성)은 나머지 13종 프리미엄 루프를 해금합니다(총 15종). 심우주 평생 패스($9.99 일회성)는 24개 실제 천체 목적지(토성·프록시마·오리온·폴라리스 등), 4개 기원 도크 정박 배경, 심우주 고산출 채집 구역(약 2–3배 효율), 15종 전체 사운드 및 향후 확장을 즉시 해금합니다.
 
 오프라인에서도 사용할 수 있나요? 개인정보는 어떻게 보호되나요?
 
-Slow Orbit은 로컬 우선 구조입니다. 집중 기록, 도크 진행, 설정은 기기의 UserDefaults / SharedPreferences에만 저장되며 서버로 전송하지 않습니다. 계정이 없고, 광고 SDK·제3자 분석·IDFA·앱 간 추적을 사용하지 않습니다. 핵심 타이머와 내장 사운드는 인터넷 연결 없이도 기기에서 동작합니다. 선택형 인앱 구매는 Apple App Store가 결제를 처리하고 RevenueCat이 익명 구매 이력만 검증하며, 이 정보는 기능을 켜는 데만 쓰이고 신원과 연결하거나 추적에 사용하지 않습니다. 자세한 내용은 
+네, 100% 오프라인 우선 구조입니다. 집중 타이머, J2000 밤하늘, 도크, 내장 사운드는 인터넷이나 계정 없이 동작합니다. 집중 기록과 함대 진행, 설정은 기기(iOS UserDefaults / 웹 SharedPreferences)에 저장되며, iCloud에 로그인한 Apple 기기에서는 개인 iCloud 키-값 저장소(NSUbiquitousKeyValueStore)를 통해 본인 기기 간에만 동기화됩니다(당사 서버 전송 없음). 광고 SDK·제3자 분석·IDFA는 없으며, RevenueCat은 익명 구매 이력만 검증합니다. 자세한 내용은 
 개인정보 처리방침
 에서 확인하실 수 있습니다.
 
 웹 체험판과 iOS 전체판은 무엇이 다른가요?
 
-웹 체험판은 설치 없이 브라우저에서 핵심 집중 타이머와 실제 밤하늘을 바로 체험할 수 있고, 주소에 ?lang=en, ?lang=ja, ?lang=ko, ?lang=zh-tw를 붙이면 언어가 바뀝니다. iOS 전체판은 여기에 잠금 화면 백그라운드 오디오(UIBackgroundModes = audio), OLED 딥딤, App Store 일회성 구매와 향후 확장을 더한 버전이며, 지금 App Store 출시를 준비하고 있습니다. 지금 무료 
+무료 웹 체험판은 설치 없이 브라우저에서 1분 체험 프리셋과 핵심 집중 타이머, 기원 I 내태양계 항로, 실제 J2000 밤하늘을 바로 경험할 수 있으며 ?lang=en, ?lang=ja, ?lang=ko, ?lang=zh-tw로 언어를 전환합니다. iOS 전체판은 잠금 화면 백그라운드 오디오(UIBackgroundModes = audio), 자동 OLED 딥딤, iPhone·iPad 간 개인 iCloud 동기화, 그리고 24개 목적지·4개 기원 도크 배경·15종 사운드의 App Store 일회성 해금을 지원합니다. 지금 무료 
 웹 체험판
 을 시작해 보세요.
+
+ADHD 집중, 수능·공시 야간 자습, iPad 책상 거치 공부에도 잘 맞나요?
+
+네. 연속 기록 압박이나 SNS 피드를 없애고, 야간 자습 시 눈부심과 번인을 줄이는 자동 OLED 딥딤과 블러 없는 UI를 적용했습니다. 엔진 저음·창밖 빗소리와 잔잔한 심우주 음악을 조합하는 듀얼 믹서, 그리고 iPad 가로·세로 전체 화면 지원으로 책상 위에 두고 조용히 몰입하기 좋습니다.
+
+심우주 평생 패스를 사지 않아도 9척의 함선을 모두 무료로 건조할 수 있나요?
+
+네. 초기 함선을 포함한 기원 I–IV 9척 전 함선(건조 가능 8척)은 유료 잠금 없이 모두 무료로 건조할 수 있으며 정박 슬롯도 무제한입니다. 내태양계 전초 기지에서도 9종 자재를 모두 얻을 수 있어 막힘(데드락)이 없습니다. $9.99 심우주 평생 패스는 24개 심우주 목적지, 4개 기원 도크 정박 배경, 15종 사운드 전체, 그리고 약 2–3배 높은 심우주 채집 효율을 여는 선택형 일회성 업그레이드입니다.
 
 지금, 조용한 궤도에 올라보세요
 
@@ -9348,7 +9704,7 @@ Slow Orbit은 로컬 우선 구조입니다. 집중 기록, 도크 진행, 설�
 제품 목록으로
 
 
---- FILE: products/slow-orbit/privacy/index.html (https://fawnfell.com/products/slow-orbit/privacy/index.html) ---
+--- FILE: products/slow-orbit/privacy/index.html (https://fawnfell.com/products/slow-orbit/privacy/) ---
 
 # Slow Orbit — Privacy Policy
 
@@ -9375,16 +9731,18 @@ Privacy Policy · プライバシーポリシー
 
 Slow Orbit — Privacy Policy
 
-Last updated: 2026-12-18. Slow Orbit is local-first: your focus records, drydock progress, and settings stay on your device, with no account and no cross-app tracking. Apple App Store and RevenueCat are used only to verify optional one-time in-app purchases.
+Last updated: 2026-12-21. Slow Orbit is local-first: your focus records, drydock progress, and settings stay on your device (and, on Apple devices signed in to iCloud, sync via your personal iCloud Key-Value Storage), with no account, no Fawnfell servers, and no cross-app tracking. Apple App Store and RevenueCat are used only to verify optional one-time in-app purchases.
 
 1. Data we collect
 
 We do not require an account, run ads, include any ad SDK or third-party analytics, use IDFA, or track you across other apps or websites.
- Your focus records, drydock progress, and settings are stored only on your device in 
+ Your focus records, drydock progress, and settings are stored on your device in 
 UserDefaults
  (iOS) / 
 SharedPreferences
-. Other than the anonymous purchase history required to verify purchases, no data is sent to any server.
+. On Apple devices signed in to iCloud, progress may also sync across your own devices through Apple’s personal iCloud Key-Value Storage (
+NSUbiquitousKeyValueStore
+), which Fawnfell cannot access. Other than the anonymous purchase history required to verify purchases, no data is sent to any server operated by us or third-party analytics providers.
 
 2. In-app purchases
 
@@ -9424,18 +9782,20 @@ fawnfell@gmail.com
 
 Slow Orbit — プライバシーポリシー（日本語）
 
-最終更新日：2026年12月18日
+最終更新日：2026年12月21日
 
 Slow Orbit（以下「本アプリ」）は、Fawnfell が提供する軌道フォーカスタイマーです。本ポリシーでは、本アプリが扱うデータについて説明します。
 
 1. 収集する情報
 
 本アプリではアカウント登録は不要で、広告SDK・第三者による分析ツール・IDFA は使用せず、クロスアプリ追跡も一切行いません。
-集中記録、ドックの進行状況、設定はすべて端末内の 
+集中記録、ドックの進行状況、設定は端末内の 
 UserDefaults
 （
 SharedPreferences
-）にのみ保存されます。購入の検証に必要な匿名の購入履歴を除き、当方のサーバーへデータを送信することはありません。
+）に保存されます。iCloud にサインインした Apple 端末では、Apple の個人用 iCloud キー値ストレージ（
+NSUbiquitousKeyValueStore
+）を通じてご自身の端末間でのみ同期される場合があり、当方からその内容にアクセスすることはできません。購入の検証に必要な匿名の購入履歴を除き、当方や第三者分析プロバイダーのサーバーへデータを送信することはありません。
 
 2. アプリ内課金
 
@@ -9471,7 +9831,7 @@ fawnfell@gmail.com
  までご連絡ください。
 
 
---- FILE: products/slow-orbit/support/index.html (https://fawnfell.com/products/slow-orbit/support/index.html) ---
+--- FILE: products/slow-orbit/support/index.html (https://fawnfell.com/products/slow-orbit/support/) ---
 
 # Slow Orbit — Support & Help
 
@@ -9522,9 +9882,9 @@ What in-app purchases does Slow Orbit offer?
 
 Slow Orbit has exactly two optional one-time Non-Consumable purchases: 
 Cabin Soundscape Pack
- ($3.99) and 
+ ($3.99, unlocks the remaining 13 premium tracks for 15 total) and 
 Deep Space Lifetime Pass
- ($9.99). There are zero subscriptions. The free version includes the full focus timer, Era I inner-solar-system routes, drydock repairs, and two signature soundscapes, Hull Hum and Viewport Rain, all free forever. Prices shown are reference US dollar prices; regional App Store pricing may differ.
+ ($9.99, unlocks all 24 real destinations including Saturn, Proxima Centauri, Orion, and Polaris, all 4 era drydock backdrops, ~2–3× deep-space high-yield sampling, all 15 soundscapes, and future expansions). There are zero subscriptions. The free version includes the full focus timer, 7 Era I inner-solar destinations, all 9 starships (starter + 8 buildable) free with unlimited berths, and 2 starter soundscapes (Hull Hum and Viewport Rain) with dual-track mixing and lock-screen audio forever. Prices shown are reference US dollar prices; regional App Store pricing may differ.
 
 How do I switch between the five languages?
 
@@ -9544,7 +9904,7 @@ Background lock-screen audio is an optional toggle at the bottom of the Soundsca
 
 What is the difference between the Web demo and the full iOS app?
 
-The Web demo runs directly in your browser with no install required, and includes the core focus timer plus 12,000+ real J2000 stars. The full iOS app (Launching Soon on the App Store) adds optional lock-screen background audio, automatic OLED deep-dim mode, the two one-time App Store purchases, all 4 shipyard eras, and all 5 deep-space route packs.
+The Web demo runs directly in your browser with no install required, and includes the core focus timer (with a 1-minute demo preset), Era I inner-solar routes, and 12,000+ real J2000 stars. The full iOS app (Launching Soon on the App Store) adds optional lock-screen background audio, automatic OLED deep-dim mode, personal iCloud Key-Value sync across iPhone and iPad, and the two one-time App Store unlocks for all 24 destinations, all 4 era drydock backdrops, ~2–3× deep-space sampling, and all 15 soundscapes.
 
 日本語サポート
 
@@ -9558,9 +9918,9 @@ Restore Purchases（購入を復元）
 
 買い切り（非消耗型）の任意の課金は 2 種類のみです。
 Cabin Soundscape Pack
-（$3.99）と 
+（$3.99・残り 13 種を解放し全 15 音源収録）と 
 Deep Space Lifetime Pass
-（$9.99）で、サブスクリプション（月額課金）は一切ありません。無料版では、集中タイマー、時代 I（内太陽系）航路、ドック修復、厳選サウンドスケープ 2 種（Hull Hum と Viewport Rain）を永久に利用できます。表示価格は米ドルの参考価格で、App Store の地域価格は異なる場合があります。
+（$9.99・土星・プロキシマ・オリオン座・北極星など全 24 目的地、全 4 紀元ドック背景、約 2〜3 倍の高産出採取域、全 15 音源と今後の拡張を解放）で、サブスクリプション（月額課金）は一切ありません。無料版でも集中タイマー、紀元 I（内太陽系）7 目的地、初期艇を含む全 9 隻の無料建造・無制限バース、基本サウンド 2 種（Hull Hum・Viewport Rain、デュアルミックス・ロック画面再生対応）を永久に利用できます。表示価格は米ドルの参考価格で、App Store の地域価格は異なる場合があります。
 
 5 言語を切り替えるには？
 
@@ -9580,7 +9940,7 @@ Deep Space Lifetime Pass
 
 Web 体験版と iOS 完全版の違いは何ですか？
 
-Web 体験版はブラウザで直接体験でき、インストールは不要です。コアの集中タイマーと 12,000 以上の実在する J2000 恒星を搭載しています。iOS 完全版（App Store 配信準備中）では、任意のロック画面バックグラウンド再生、OLED 自動ディープディムモード、App Store の 2 種類の買い切り課金、全 4 時代のドックと全 5 航路パックが追加されます。
+Web 体験版はブラウザで直接体験でき、インストールは不要です。1 分試飛プリセットを含むコアの集中タイマー、紀元 I 内太陽系航路、12,000 以上の実在する J2000 恒星を搭載しています。iOS 完全版（App Store 配信準備中）では、任意のロック画面バックグラウンド再生、OLED 自動ディープディムモード、iPhone・iPad 間の個人 iCloud キー値同期、さらに全 24 目的地・全 4 紀元ドック背景・約 2〜3 倍の高産出採取域・全 15 音源を解放する 2 種類の買い切り課金が加わります。
 
 Still need help? Email 
 fawnfell@gmail.com
@@ -9591,7 +9951,7 @@ fawnfell@gmail.com
  までご連絡ください。
 
 
---- FILE: products/slow-orbit/zh-tw/index.html (https://fawnfell.com/products/slow-orbit/zh-tw/index.html) ---
+--- FILE: products/slow-orbit/zh-tw/index.html (https://fawnfell.com/products/slow-orbit/zh-tw/) ---
 
 # Slow Orbit — 真實星空與白噪音番茄鐘計時器
 
@@ -9620,7 +9980,7 @@ iOS · 上架準備中（App Store） · Web 試玩已上線
 
 Slow Orbit — 真實星空與白噪音番茄鐘計時器
 
-在安靜的軌道船塢裡把時間走成星海。Slow Orbit 支援 25／45 分鐘番茄鐘專注節奏，讓你選擇太陽系目的地後，看著真實 J2000 星表的 12,000+ 顆恆星與深空星雲在窗外靜靜流過；艙內白噪音與深空氛圍樂可雙軌混音，專注結束後帶回的物資則用來修復船塢裡的飛船。沒有帳號、沒有廣告、沒有訂閱。
+《Slow Orbit 慢軌》是支援 iPhone、iPad 與瀏覽器的零訂閱軌道番茄鐘專注計時器。選定 25／45 分鐘航程，在依 HYG v4.2 與 OpenNGC 繪製的 12,000+ 顆真實 J2000 群星間專注，自由混音 15 軌艙室聲景，並免費建造跨 4 紀元全 9 艘飛船——支援 OLED 深度變暗、個人 iCloud 同步與選購一次性買斷（$3.99／$9.99）。
 
 iOS App · App Store 上架準備中
 
@@ -9660,81 +10020,187 @@ iOS 版 Slow Orbit — 上架準備中
 
 為安靜專注而生的四個設計
 
-真正的宇宙很安靜，專注也是。Slow Orbit 用真實星空、自己調配的艙室聲音、顧及電池的螢幕，以及小而確定的成就感，取代催促與壓迫感。
+結合實測天文星表、獨立雙軌聲學、OLED 護眼省電與零付費牆的 9 艘艦隊建造循環，讓每一段深夜閱讀、備考或深度工作都像一場安靜的航行。
 
-星空
-真實 J2000 星空
+實測天文資料
+12,000+ 真實 J2000 星空 · 24 處目的地
 
-依真實 J2000 星表，以實際天球座標繪製 12,000+ 顆恆星與深空星雲。窗外的星光不是裝飾用的隨機背景，而是來自觀測資料的天空。
+依據 
+HYG v4.2
+（
+ESA Hipparcos / Tycho SP-1200
+）與 
+OpenNGC
+ 深空星表，以真實赤經赤緯繪製 12,000+ 顆恆星與星雲，搭配 NASA 與 ESA/Hubble 公有領域天體貼圖，橫跨太陽系到恆星際共 24 處真實目的地。
 
 艙室音訊
-雙軌艙室混音器
+15 軌雙軌艙室混音器
 
-引擎低鳴、舷窗細雨、爐火、潮汐等艙室環境音，與深空氛圍樂分軌自由混音，調出自己的工作聲景。免費版提供 Hull Hum 與 Viewport Rain 2 條精選聲景，需要時再解鎖全部 15 條。
+獨立微調 10 條艙室環境音（引擎低鳴、舷窗細雨、夜雷、爐火等）與 5 條原創深空氛圍樂。免費版隨附的 2 條精選聲景即已支援雙軌混音與鎖定畫面背景播放。
 
-OLED 與電池
-對電池與 OLED 更友善
+OLED 與離線
+OLED 護眼防烙印 · 離線與個人 iCloud 同步
 
-閒置一段時間後螢幕會自動深度變暗，介面維持零模糊的清晰度；若想讓艙內白噪音與音樂在鎖定畫面後繼續播放，開啟背景音訊即可。
+閒置自動進入極暗省電模式並維持零模糊介面，降低夜間閱讀眩光與螢幕烙印風險。100% 離線可用，已登入 iCloud 的 Apple 裝置可透過個人 iCloud 鍵值儲存在自有裝置間安全同步。
 
-乾船塢循環
-溫和的成長循環
+9 艘艦隊
+全 9 艘飛船免費建造 · 零斷簽壓力
 
-完成專注航行後，帶回軌道碎片、風化層與合金板等回收物資；在乾船塢修復並逐步擴充你的飛船。
+完成專注帶回的軌道物資可免費建造跨 4 紀元全部 8 艘可造飛船（連同初始艇共 9 艘），泊位無限、零造船付費牆、零社群攀比，也不會因中斷一天而清零懲罰。
 
-免費版與一次買斷比較
+          「專注計時器該像一間安靜的書房，而不是催債的打卡機。休息一天不會斷簽清零，全部 9 艘飛船都免費留給你按自己的步調慢慢造完。」
 
-免費版就能完整使用專注計時器、紀元 I 內太陽系航線與船塢修復。需要更多聲景與深空航線時，再選擇兩種零訂閱的一次性購買。
+— Fawnfell 工作室設計筆記 · 採用 HYG v4.2（ESA SP-1200）與 OpenNGC 星表
 
-Slow Orbit 免費版、艙室聲景包與深空終身通行證比較
+Slow Orbit 與常見番茄鐘、白噪音 App 有何不同？
+
+不必每年支付 $30–$60 訂閱費，也不必被斷簽焦慮追著跑：Slow Orbit 用實測天文星空與全免費 9 艘艦隊循環，提供真正屬於你的靜默專注空間。
+
+Slow Orbit 與訂閱制專注 App、純白噪音 App、系統計時器定量比較
+
+比較面向
+
+Slow Orbit 慢軌
+
+訂閱制專注 App
+
+純白噪音 App
+
+系統內建計時器
+
+收費模式
+
+$0 永久免費
+ · 選購一次買斷 $3.99／$9.99
+
+每年 $30–$60 自動續訂
+
+含廣告或年費 $20–$40
+
+免費
+
+斷簽與社群壓力
+
+0 斷簽懲罰
+ · 0 社群攀比
+
+斷簽清零與排行榜催促
+
+無
+
+無
+
+視覺與天文資料
+
+12,000+ 真實 J2000 恆星
+（HYG v4.2 / OpenNGC）· 24 處目的地
+
+靜態插畫或一般動畫
+
+靜態桌布或純音訊
+
+純數字
+
+長期正回饋
+
+跨 4 紀元全 9 艘飛船
+免費建造 · 無限泊位
+
+打卡徽章或付費外觀
+
+無
+
+無
+
+聲景與 OLED 護眼
+
+15 軌雙軌混音
+＋鎖屏播控＋自動 OLED 深度變暗
+
+單一背景音 · 介面偏亮
+
+有混音 · 缺番茄鐘循環
+
+無環境音
+
+離線與隱私
+
+100% 離線
+ · 免帳號 · 0 廣告 · 個人 iCloud 同步
+
+多需註冊帳號與雲端追蹤
+
+常含廣告 SDK 或登入限制
+
+離線
+
+永久免費 · 選購一次性買斷比較
+
+免費版永久提供完整專注計時器、紀元 I 內太陽系 7 處目的地、全 9 艘飛船（初始艇＋8 艘可造船）免費建造與無限泊位，以及 2 條精選聲景（支援雙軌混音與鎖定畫面播放）。需要更多聲景、深空目的地、4 紀元船塢背景與 2–3 倍高產採樣時，再依需求一次性買斷，絕無訂閱。
+
+Slow Orbit 永久免費、艙室聲景包（$3.99）與深空終身通行證（$9.99）比較
 
 功能
 
-免費
+永久免費（$0）
 
 艙室聲景包（$3.99 一次買斷）
 
 深空終身通行證（$9.99 一次買斷）
 
-專注計時器與航線
+專注計時與目的地
 
-完整專注計時器 + 紀元 I 內太陽系航線
+完整專注計時器 + 
+紀元 I 內太陽系 7 處目的地
 
-與免費版相同
+與免費版相同（紀元 I 7 處）
 
-相同 + 全部 5 條深空航線包
+全 24 處真實天體目的地
+（土星、比鄰星、獵戶座、北極星等）
+
+艦隊建造與泊位
+
+全 9 艘飛船
+（初始艇＋8 艘可造船）免費 · 無限泊位
+
+全 9 艘飛船免費 · 無限泊位
+
+全 9 艘飛船免費 · 無限泊位
+
+船塢紀元背景
+
+紀元 I 工業泊位背景
+
+紀元 I 工業泊位背景
+
+全 4 紀元船塢背景
+（工業、夜間、軌道環、空中泊位）
+
+物資採樣效率
+
+內太陽系基準（1×，全 9 種材料零卡關）
+
+內太陽系基準（1×）
+
+深空高產採樣區（約 2–3×）
 
 聲景與音樂
 
-Hull Hum、Viewport Rain 2 條
+2 條精選聲景（Hull Hum、Viewport Rain）＋雙軌混音與鎖屏播控
 
-全部 15 條雙軌環境音與氛圍樂
+全部 15 條雙軌聲景
+（10 環境音＋5 氛圍樂）
 
-全部 15 條聲景
+已含全部 15 條雙軌聲景
 
-船塢與造船廠
+後續擴充與計費
 
-船塢修復
-
-船塢修復
-
-全部 4 個造船廠紀元
-
-後續擴充
-
-—
-
-—
-
-包含在內
-
-計費方式
-
-永久免費
+永久免費 · 零訂閱
 
 一次性非消耗型購買（Apple App Store）
 
-一次性非消耗型購買（Apple App Store）
+含後續擴充
+ · 一次性非消耗型購買
 
 ※ 表內價格為美元參考價，區域 App Store 定價可能隨匯率與當地稅制變動；兩項皆為非訂閱的一次性非消耗型購買。恢復購買（Restore Purchases）請使用與購買時相同的 Apple ID。
 
@@ -9746,7 +10212,13 @@ Hull Hum、Viewport Rain 2 條
 
 隱私與資料存放
 
-Slow Orbit 採本地優先（local-first）設計。專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳到伺服器。不需註冊帳號，沒有廣告 SDK、第三方分析工具、IDFA，也不做跨 App 追蹤。
+Slow Orbit 採本地優先（local-first）設計。專注紀錄、艦隊進度與設定儲存在本機的 
+UserDefaults
+ / 
+SharedPreferences
+；在已登入 iCloud 的 Apple 裝置上，亦會透過 Apple 個人 iCloud 鍵值儲存（
+NSUbiquitousKeyValueStore
+）於本人裝置間同步，Fawnfell 無法存取亦不上傳至任何自有伺服器。不需註冊帳號，沒有廣告 SDK、第三方分析工具、IDFA，也不做跨 App 追蹤。
 
 選購的 App 內購買由 Apple App Store 處理付款，並由 RevenueCat 僅驗證匿名購買紀錄；這些資訊只用於解鎖 App 功能，不會與身分連結，也不用於追蹤。詳見
 隱私權政策
@@ -9756,27 +10228,35 @@ Slow Orbit 採本地優先（local-first）設計。專注紀錄、船塢進度�
 
 沒有訂閱也能用嗎？連續紀錄中斷會有懲罰嗎？
 
-Slow Orbit 沒有訂閱制。免費功能永久免費；需要更多聲音與航線時，再從兩項一次性非消耗型 App 內購買中選一個：艙室聲景包（$3.99）或深空終身通行證（$9.99）。需要時一次買斷，就能長期使用。連續紀錄中斷不會扣分、不會清零，休息幾天後再回來也能照常繼續。
+Slow Orbit 沒有訂閱制，也沒有斷簽懲罰。核心專注計時、紀元 I 內太陽系 7 處目的地與全 9 艘飛船建造都永久免費；選購項目僅有兩項 Apple App Store 一次性買斷（艙室聲景包 $3.99、深空終身通行證 $9.99）。休息幾天再回來也不會扣分或清零，艦隊會安靜留在原處等你。
 
 Slow Orbit 與一般番茄鐘或白噪音 App 有什麼不同？
 
-Slow Orbit 將 25／45 分鐘番茄鐘專注節奏與真實 J2000 星表結合，依實際天球座標繪製 12,000+ 顆恆星與深空星雲，窗外的星空是來自觀測資料的天空，而不是裝飾用的隨機背景。再加上可獨立調整的艙室白噪音與深空氛圍樂雙軌混音，以及專注結束後回收物資、修復飛船的進度循環，讓專注不只是一個倒數計時器。
+Slow Orbit 將 25／45 分鐘番茄鐘與 HYG v4.2（ESA Hipparcos/Tycho）及 OpenNGC 星表結合，依真實天球座標繪製 12,000+ 顆恆星與深空星雲，並搭配 NASA／ESA 公有領域行星貼圖。內建 10 條艙室環境音與 5 條原創深空氛圍樂雙軌混音，每次專注回收的物資都能免費建造跨 4 紀元的 9 艘艦隊，沒有社群攀比或打卡焦慮。
 
 免費版、艙室聲景包（$3.99）與深空終身通行證（$9.99）各包含什麼？
 
-免費版包含完整專注計時器、紀元 I 內太陽系航線、船塢修復與 Hull Hum、Viewport Rain 2 條精選聲景。艙室聲景包（$3.99）解鎖全部 15 條雙軌環境音與氛圍樂。深空終身通行證（$9.99）包含全部 15 條聲景，再加上全部 4 個造船廠紀元、全部 5 條深空航線包與後續擴充。兩項皆由 Apple App Store 處理付款，為一次性非消耗型購買，沒有訂閱。
+免費版包含完整專注計時器、紀元 I 內太陽系 7 處目的地、全 9 艘飛船（初始艇＋8 艘可造船）免費建造與無限泊位，以及 Hull Hum、Viewport Rain 2 條聲景（支援雙軌混音與鎖定畫面播放）永久免費。艙室聲景包（$3.99 一次買斷）解鎖其餘 13 條付費聲景（共 15 條）。深空終身通行證（$9.99 一次買斷）立刻解鎖全 24 處真實天體目的地（土星、比鄰星、獵戶座、北極星等）、全 4 紀元船塢泊位背景、深空高產採樣區（約 2–3 倍產量）、全部 15 條聲景與後續擴充。
 
 可以離線使用嗎？隱私如何保護？
 
-Slow Orbit 採本地優先架構：專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳。沒有帳號，沒有廣告 SDK、第三方分析、IDFA 或跨 App 追蹤；核心計時器與內建聲景可在沒有網路時運作。選購的 App 內購買由 Apple App Store 處理付款，RevenueCat 僅驗證匿名購買紀錄，用於啟用 App 功能，不會與身分連結，也不用於追蹤。詳見
+可以，Slow Orbit 採 100% 離線優先架構：核心計時器、J2000 星空、船塢與內建聲景不需網路與帳號即可運作。專注紀錄、艦隊進度與設定儲存在本機（iOS 為 UserDefaults，Web 版為 SharedPreferences），在已登入 iCloud 的 Apple 裝置上亦會透過個人 iCloud 鍵值儲存（NSUbiquitousKeyValueStore）於本人裝置間同步，絕不上傳至 Fawnfell 伺服器。零廣告 SDK、零第三方分析、零 IDFA；RevenueCat 僅驗證匿名購買紀錄。詳見
 隱私權政策
 。
 
 Web 試玩版與 iOS 完整版有什麼不同？
 
-Web 試玩版可在瀏覽器直接體驗核心專注計時器與真實星空，不需安裝；在網址加上 ?lang=en、?lang=ja、?lang=ko 或 ?lang=zh-tw 即可切換語言。iOS 完整版另外提供鎖定畫面背景音訊（UIBackgroundModes = audio）、OLED 深度變暗、App Store 一次性購買與後續擴充，目前 App Store 上架準備中。現在就免費體驗 
+免費 Web 試玩版可在瀏覽器直接體驗 1 分鐘試飛與核心專注計時、紀元 I 內太陽系航線和真實 J2000 星空，並支援 ?lang=en、?lang=ja、?lang=ko 與 ?lang=zh-tw 語言切換。iOS 完整版另外支援鎖定畫面背景音訊（UIBackgroundModes = audio）、自動 OLED 深度變暗、iPhone 與 iPad 個人 iCloud 同步，以及 App Store 一次性解鎖全 24 目的地、4 紀元船塢背景與 15 條聲景。現在就免費體驗 
 Web 試玩版
 。
+
+適合 ADHD、國考／學測深夜自習或 iPad 桌面專注嗎？
+
+非常適合。Slow Orbit 沒有斷簽懲罰與社群雜訊，夜間閒置自動進入 OLED 深度變暗模式以減少眩光與防烙印；引擎低鳴、舷窗細雨與深空氛圍樂可雙軌混音，加上完整支援 iPad 橫向與直向桌面排版，放在書桌旁即可安靜陪伴長時間閱讀與備考。
+
+不買深空終身通行證，也能免費建造全部 9 艘飛船嗎？
+
+可以。連同初始艇在內，紀元 I 至 IV 共 9 艘飛船（含 8 艘可造船）全數免費開放建造，且泊位數量無上限、零造船付費牆。內太陽系邊境站點涵蓋全部 9 種材料來源，免費玩家也能毫無卡關地收齊艦隊；$9.99 深空終身通行證則是選購買斷，解鎖 24 處深空目的地、4 紀元船塢背景、全 15 軌聲景與約 2–3 倍深空高產採樣效率。
 
 現在，就讓時間沿著軌道慢慢走
 
@@ -9791,7 +10271,7 @@ Web 試玩版免安裝，在瀏覽器就能體驗核心專注計時器與真實�
 返回產品目錄
 
 
---- FILE: products/zh-tw/index.html (https://fawnfell.com/products/zh-tw/index.html) ---
+--- FILE: products/zh-tw/index.html (https://fawnfell.com/products/zh-tw/) ---
 
 # Fawnfell 產品一覽
 
@@ -9855,7 +10335,7 @@ Slow Orbit
 查看 Slow Orbit
 
 
---- FILE: support/index.html (https://fawnfell.com/support/index.html) ---
+--- FILE: support/index.html (https://fawnfell.com/support/) ---
 
 # Choose a Product for Support
 
@@ -9913,7 +10393,7 @@ Slow Orbit Support
 Product Page
 
 
---- FILE: support/ja/index.html (https://fawnfell.com/support/ja/index.html) ---
+--- FILE: support/ja/index.html (https://fawnfell.com/support/ja/) ---
 
 # サポート対象のプロダクトを選択
 
@@ -9971,7 +10451,7 @@ Slow Orbit サポート
 製品ページ
 
 
---- FILE: support/ko/index.html (https://fawnfell.com/support/ko/index.html) ---
+--- FILE: support/ko/index.html (https://fawnfell.com/support/ko/) ---
 
 # 지원이 필요한 제품 선택
 
@@ -10029,7 +10509,7 @@ Slow Orbit 지원
 제품 페이지
 
 
---- FILE: support/zh-tw/index.html (https://fawnfell.com/support/zh-tw/index.html) ---
+--- FILE: support/zh-tw/index.html (https://fawnfell.com/support/zh-tw/) ---
 
 # 選擇需要技術支援的產品
 
@@ -10087,7 +10567,7 @@ Slow Orbit 支援
 產品頁面
 
 
---- FILE: zh-tw/index.html (https://fawnfell.com/zh-tw/index.html) ---
+--- FILE: zh-tw/index.html (https://fawnfell.com/zh-tw/) ---
 
 # Fawnfell — 專注耐用的應用軟體與敘事作品
 
@@ -10120,8 +10600,6 @@ Fawnfell
  是一間獨立軟體工作室，打造離線優先的語言學習應用與靜謐專注工具。沒有廣告干擾，也沒有多餘噪音，只留下耐用的作品。
 
 瀏覽全部產品
-
-前往 Executive Reborn
 
 開發方向
 

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <title>Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell</title>
-  <meta name="description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <meta name="description" content="零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。">
   <link rel="canonical" href="https://fawnfell.com/products/slow-orbit/zh-tw/">
   <link rel="alternate" hreflang="en" href="https://fawnfell.com/products/slow-orbit/">
   <link rel="alternate" hreflang="ja" href="https://fawnfell.com/products/slow-orbit/ja/">
@@ -62,6 +62,16 @@
     .shot-rail.so-shots .phone-frame { aspect-ratio: 540 / 1169; border-radius: 24px; border-color: #232A36; background: #0A0F16; }
     .shot-rail.so-shots .phone-frame img { object-fit: cover; }
     .so-note { margin: .8rem 0 0; font-size: .86rem; color: rgba(232,238,246,.78); }
+    .so-quote {
+      margin: 1.25rem 0 0;
+      padding: .9rem 1.15rem;
+      border-inline-start: 3px solid #E0A659;
+      background: rgba(224, 166, 89, .08);
+      border-radius: 0 10px 10px 0;
+      font-size: .95rem;
+      line-height: 1.65;
+    }
+    .so-quote cite { display: block; margin-top: .45rem; font-size: .82rem; font-style: normal; opacity: .78; }
     .so-features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     @media (max-width: 640px) {
       .so-features { grid-template-columns: minmax(0, 1fr); }
@@ -92,22 +102,41 @@
       {
         "@type": "SoftwareApplication",
         "name": "Slow Orbit",
-        "operatingSystem": "iOS, Web",
+        "operatingSystem": "iOS, iPadOS, Web",
         "applicationCategory": "ProductivityApplication",
-        "description": "《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。",
+        "description": "《Slow Orbit 慢軌》是零訂閱的軌道番茄鐘專注計時器：依 HYG v4.2 與 OpenNGC 繪製 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、全 9 艘飛船免費建造、15 軌雙軌聲景、OLED 護眼與個人 iCloud 同步。",
         "inLanguage": ["en", "ja", "ko", "zh-Hant", "zh-Hans"],
         "url": "https://fawnfell.com/products/slow-orbit/zh-tw/",
         "image": "https://fawnfell.com/assets/brand/og-slow-orbit.jpg",
+        "screenshot": [
+          "https://fawnfell.com/assets/screenshots/slow-orbit/01_drydock.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/02_launch.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/03_cockpit_cruise.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/04_soundscape_sheet.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/06_arrival_and_loot.webp",
+          "https://fawnfell.com/assets/screenshots/slow-orbit/08_starmap.webp"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Fawnfell",
+          "url": "https://fawnfell.com/"
+        },
         "featureList": [
-          "依真實 J2000 星表繪製的 12,000+ 顆恆星與深空星雲",
-          "雙軌艙內白噪音與深空氛圍樂混音器",
-          "OLED 深度變暗與零模糊介面，並可選擇鎖定畫面音訊",
-          "乾船塢修復與打撈回收的專注成就循環"
+          "依 HYG v4.2（ESA Hipparcos/Tycho）與 OpenNGC 星表繪製 12,000+ 顆真實 J2000 恆星與深空星雲",
+          "全 24 處真實天體目的地（免費紀元 I 內太陽系 7 處＋土星、比鄰星、獵戶座、北極星等深空 17 處）",
+          "全 4 紀元 9 艘艦隊（初始艇＋8 艘可造船）永久免費建造、無限泊位、零造船付費牆",
+          "15 軌雙軌艙室混音器（10 條環境音＋5 條原創深空氛圍樂）與可選鎖定畫面背景播放",
+          "OLED 深度變暗防烙印、100% 離線本機儲存＋個人 iCloud 鍵值同步、零廣告零訂閱"
         ],
         "offers": [
           {
             "@type": "Offer",
-            "name": "Slow Orbit",
+            "name": "Slow Orbit（永久免費）",
             "price": "0",
             "priceCurrency": "USD",
             "availability": "https://schema.org/InStock",
@@ -118,6 +147,8 @@
             "name": "艙室聲景包",
             "price": "3.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/zh-tw/#unlocks",
             "category": "一次性 App 內購買（非消耗型）"
           },
           {
@@ -125,6 +156,8 @@
             "name": "深空終身通行證",
             "price": "9.99",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://fawnfell.com/products/slow-orbit/zh-tw/#unlocks",
             "category": "一次性 App 內購買（非消耗型）"
           }
         ]
@@ -137,7 +170,7 @@
             "name": "沒有訂閱也能用嗎？連續紀錄中斷會有懲罰嗎？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit 沒有訂閱制。免費功能永久免費；需要更多聲音與航線時，再從兩項一次性非消耗型 App 內購買中選一個：艙室聲景包（$3.99）或深空終身通行證（$9.99）。需要時一次買斷，就能長期使用。連續紀錄中斷不會扣分、不會清零，休息幾天後再回來也能照常繼續。"
+              "text": "Slow Orbit 沒有訂閱制，也沒有斷簽懲罰。核心專注計時、紀元 I 內太陽系 7 處目的地與全 9 艘飛船建造都永久免費；選購項目僅有兩項 Apple App Store 一次性買斷（艙室聲景包 $3.99、深空終身通行證 $9.99）。休息幾天再回來也不會扣分或清零，艦隊會安靜留在原處等你。"
             }
           },
           {
@@ -145,7 +178,7 @@
             "name": "Slow Orbit 與一般番茄鐘或白噪音 App 有什麼不同？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit 將 25／45 分鐘番茄鐘專注節奏與真實 J2000 星表結合，依實際天球座標繪製 12,000+ 顆恆星與深空星雲，窗外的星空是來自觀測資料的天空，而不是裝飾用的隨機背景。再加上可獨立調整的艙室白噪音與深空氛圍樂雙軌混音，以及專注結束後回收物資、修復飛船的進度循環，讓專注不只是一個倒數計時器。"
+              "text": "Slow Orbit 將 25／45 分鐘番茄鐘與 HYG v4.2（ESA Hipparcos/Tycho）及 OpenNGC 星表結合，依真實天球座標繪製 12,000+ 顆恆星與深空星雲，並搭配 NASA／ESA 公有領域行星貼圖。內建 10 條艙室環境音與 5 條原創深空氛圍樂雙軌混音，每次專注回收的物資都能免費建造跨 4 紀元的 9 艘艦隊，沒有社群攀比或打卡焦慮。"
             }
           },
           {
@@ -153,7 +186,7 @@
             "name": "免費版、艙室聲景包（$3.99）與深空終身通行證（$9.99）各包含什麼？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "免費版包含完整專注計時器、紀元 I 內太陽系航線、船塢修復與 Hull Hum、Viewport Rain 2 條精選聲景。艙室聲景包（$3.99）解鎖全部 15 條雙軌環境音與氛圍樂。深空終身通行證（$9.99）包含全部 15 條聲景，再加上全部 4 個造船廠紀元、全部 5 條深空航線包與後續擴充。兩項皆由 Apple App Store 處理付款，為一次性非消耗型購買，沒有訂閱。"
+              "text": "免費版包含完整專注計時器、紀元 I 內太陽系 7 處目的地、全 9 艘飛船（初始艇＋8 艘可造船）免費建造與無限泊位，以及 Hull Hum、Viewport Rain 2 條聲景（支援雙軌混音與鎖定畫面播放）永久免費。艙室聲景包（$3.99 一次買斷）解鎖其餘 13 條付費聲景（共 15 條）。深空終身通行證（$9.99 一次買斷）立刻解鎖全 24 處真實天體目的地（土星、比鄰星、獵戶座、北極星等）、全 4 紀元船塢泊位背景、深空高產採樣區（約 2–3 倍產量）、全部 15 條聲景與後續擴充。"
             }
           },
           {
@@ -161,7 +194,7 @@
             "name": "可以離線使用嗎？隱私如何保護？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Slow Orbit 採本地優先架構：專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳。沒有帳號，沒有廣告 SDK、第三方分析、IDFA 或跨 App 追蹤；核心計時器與內建聲景可在沒有網路時運作。選購的 App 內購買由 Apple App Store 處理付款，RevenueCat 僅驗證匿名購買紀錄，用於啟用 App 功能，不會與身分連結，也不用於追蹤。詳見隱私權政策。"
+              "text": "可以，Slow Orbit 採 100% 離線優先架構：核心計時器、J2000 星空、船塢與內建聲景不需網路與帳號即可運作。專注紀錄、艦隊進度與設定儲存在本機（iOS 為 UserDefaults，Web 版為 SharedPreferences），在已登入 iCloud 的 Apple 裝置上亦會透過個人 iCloud 鍵值儲存（NSUbiquitousKeyValueStore）於本人裝置間同步，絕不上傳至 Fawnfell 伺服器。零廣告 SDK、零第三方分析、零 IDFA；RevenueCat 僅驗證匿名購買紀錄。"
             }
           },
           {
@@ -169,7 +202,23 @@
             "name": "Web 試玩版與 iOS 完整版有什麼不同？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Web 試玩版可在瀏覽器直接體驗核心專注計時器與真實星空，不需安裝；在網址加上 ?lang=en、?lang=ja、?lang=ko 或 ?lang=zh-tw 即可切換語言。iOS 完整版另外提供鎖定畫面背景音訊（UIBackgroundModes = audio）、OLED 深度變暗、App Store 一次性購買與後續擴充，目前 App Store 上架準備中。現在就免費體驗 Web 試玩版。"
+              "text": "免費 Web 試玩版可在瀏覽器直接體驗 1 分鐘試飛與核心專注計時、紀元 I 內太陽系航線和真實 J2000 星空，並支援 ?lang=en、?lang=ja、?lang=ko 與 ?lang=zh-tw 語言切換。iOS 完整版另外支援鎖定畫面背景音訊（UIBackgroundModes = audio）、自動 OLED 深度變暗、iPhone 與 iPad 個人 iCloud 同步，以及 App Store 一次性解鎖全 24 目的地、4 紀元船塢背景與 15 條聲景。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "適合 ADHD、國考／學測深夜自習或 iPad 桌面專注嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "非常適合。Slow Orbit 沒有斷簽懲罰與社群雜訊，夜間閒置自動進入 OLED 深度變暗模式以減少眩光與防烙印；引擎低鳴、舷窗細雨與深空氛圍樂可雙軌混音，加上完整支援 iPad 橫向與直向桌面排版，放在書桌旁即可安靜陪伴長時間閱讀與備考。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "不買深空終身通行證，也能免費建造全部 9 艘飛船嗎？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "可以。連同初始艇在內，紀元 I 至 IV 共 9 艘飛船（含 8 艘可造船）全數免費開放建造，且泊位數量無上限、零造船付費牆。內太陽系邊境站點涵蓋全部 9 種材料來源，免費玩家也能毫無卡關地收齊艦隊；$9.99 深空終身通行證則是選購買斷，解鎖 24 處深空目的地、4 紀元船塢背景、全 15 軌聲景與約 2–3 倍深空高產採樣效率。"
             }
           }
         ]
@@ -185,18 +234,18 @@
   <meta property="og:locale:alternate" content="ja_JP">
   <meta property="og:locale:alternate" content="ko_KR">
   <meta property="og:title" content="Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell">
-  <meta property="og:description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <meta property="og:description" content="零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。">
   <meta property="og:url" content="https://fawnfell.com/products/slow-orbit/zh-tw/">
   <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta property="og:image:alt" content="Slow Orbit 慢軌 — 真實 J2000 星空與白噪音軌道番茄鐘專注計時器（Fawnfell）">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell">
-  <meta name="twitter:description" content="《Slow Orbit 慢軌》是為深度工作、閱讀與深夜自習打造的軌道番茄鐘專注計時器：12,000+ 顆真實 J2000 恆星與深空星雲、雙軌艙內白噪音與氛圍樂混音、OLED 深度變暗，以及零訂閱的一次性買斷。立即免費線上試玩。">
+  <meta name="twitter:description" content="零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。">
   <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
-  <meta name="twitter:image:alt" content="Slow Orbit — Orbital Focus Timer &amp; Real J2000 Star Sky by Fawnfell">
+  <meta name="twitter:image:alt" content="Slow Orbit 慢軌 — 真實 J2000 星空與白噪音軌道番茄鐘專注計時器（Fawnfell）">
   <!-- End Open Graph & Twitter Card -->
 <!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -245,7 +294,7 @@
           <div class="banner-copy">
             <p class="eyebrow"><span class="keep-case">iOS</span> · 上架準備中（App Store） · Web 試玩已上線</p>
             <h1><span class="title-main">Slow Orbit</span><span class="title-sep" aria-hidden="true"> — </span><span class="title-sub">真實星空與白噪音番茄鐘計時器</span></h1>
-            <p class="lead">在安靜的軌道船塢裡把時間走成星海。Slow Orbit 支援 25／45 分鐘番茄鐘專注節奏，讓你選擇太陽系目的地後，看著真實 J2000 星表的 12,000+ 顆恆星與深空星雲在窗外靜靜流過；艙內白噪音與深空氛圍樂可雙軌混音，專注結束後帶回的物資則用來修復船塢裡的飛船。沒有帳號、沒有廣告、沒有訂閱。</p>
+            <p class="lead">《Slow Orbit 慢軌》是支援 iPhone、iPad 與瀏覽器的零訂閱軌道番茄鐘專注計時器。選定 25／45 分鐘航程，在依 HYG v4.2 與 OpenNGC 繪製的 12,000+ 顆真實 J2000 群星間專注，自由混音 15 軌艙室聲景，並免費建造跨 4 紀元全 9 艘飛船——支援 OLED 深度變暗、個人 iCloud 同步與選購一次性買斷（$3.99／$9.99）。</p>
             <p class="so-badge">iOS App · App Store 上架準備中</p>
             <div class="cta-row">
               <a class="btn btn-banner-primary" href="/products/slow-orbit/demo/?lang=zh-tw">免費線上試玩</a>
@@ -325,71 +374,144 @@
 
       <section id="features">
         <h2>為安靜專注而生的四個設計</h2>
-        <p>真正的宇宙很安靜，專注也是。Slow Orbit 用真實星空、自己調配的艙室聲音、顧及電池的螢幕，以及小而確定的成就感，取代催促與壓迫感。</p>
+        <p>結合實測天文星表、獨立雙軌聲學、OLED 護眼省電與零付費牆的 9 艘艦隊建造循環，讓每一段深夜閱讀、備考或深度工作都像一場安靜的航行。</p>
         <div class="grid-cards so-features">
           <article class="card">
-            <div><span class="tag">星空</span><h3>真實 J2000 星空</h3></div>
-            <p>依真實 J2000 星表，以實際天球座標繪製 12,000+ 顆恆星與深空星雲。窗外的星光不是裝飾用的隨機背景，而是來自觀測資料的天空。</p>
+            <div><span class="tag">實測天文資料</span><h3>12,000+ 真實 J2000 星空 · 24 處目的地</h3></div>
+            <p>依據 <a href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer"><strong>HYG v4.2</strong></a>（<a href="https://www.cosmos.esa.int/web/hipparcos" target="_blank" rel="noopener noreferrer">ESA Hipparcos / Tycho SP-1200</a>）與 <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer"><strong>OpenNGC</strong></a> 深空星表，以真實赤經赤緯繪製 12,000+ 顆恆星與星雲，搭配 NASA 與 ESA/Hubble 公有領域天體貼圖，橫跨太陽系到恆星際共 24 處真實目的地。</p>
           </article>
           <article class="card">
-            <div><span class="tag">艙室音訊</span><h3>雙軌艙室混音器</h3></div>
-            <p>引擎低鳴、舷窗細雨、爐火、潮汐等艙室環境音，與深空氛圍樂分軌自由混音，調出自己的工作聲景。免費版提供 Hull Hum 與 Viewport Rain 2 條精選聲景，需要時再解鎖全部 15 條。</p>
+            <div><span class="tag">艙室音訊</span><h3>15 軌雙軌艙室混音器</h3></div>
+            <p>獨立微調 10 條艙室環境音（引擎低鳴、舷窗細雨、夜雷、爐火等）與 5 條原創深空氛圍樂。免費版隨附的 2 條精選聲景即已支援雙軌混音與鎖定畫面背景播放。</p>
           </article>
           <article class="card">
-            <div><span class="tag">OLED 與電池</span><h3>對電池與 OLED 更友善</h3></div>
-            <p>閒置一段時間後螢幕會自動深度變暗，介面維持零模糊的清晰度；若想讓艙內白噪音與音樂在鎖定畫面後繼續播放，開啟背景音訊即可。</p>
+            <div><span class="tag">OLED 與離線</span><h3>OLED 護眼防烙印 · 離線與個人 iCloud 同步</h3></div>
+            <p>閒置自動進入極暗省電模式並維持零模糊介面，降低夜間閱讀眩光與螢幕烙印風險。100% 離線可用，已登入 iCloud 的 Apple 裝置可透過個人 iCloud 鍵值儲存在自有裝置間安全同步。</p>
           </article>
           <article class="card">
-            <div><span class="tag">乾船塢循環</span><h3>溫和的成長循環</h3></div>
-            <p>完成專注航行後，帶回軌道碎片、風化層與合金板等回收物資；在乾船塢修復並逐步擴充你的飛船。</p>
+            <div><span class="tag">9 艘艦隊</span><h3>全 9 艘飛船免費建造 · 零斷簽壓力</h3></div>
+            <p>完成專注帶回的軌道物資可免費建造跨 4 紀元全部 8 艘可造飛船（連同初始艇共 9 艘），泊位無限、零造船付費牆、零社群攀比，也不會因中斷一天而清零懲罰。</p>
           </article>
+        </div>
+        <blockquote class="so-quote">
+          「專注計時器該像一間安靜的書房，而不是催債的打卡機。休息一天不會斷簽清零，全部 9 艘飛船都免費留給你按自己的步調慢慢造完。」
+          <cite>— Fawnfell 工作室設計筆記 · 採用 HYG v4.2（ESA SP-1200）與 OpenNGC 星表</cite>
+        </blockquote>
+      </section>
+
+      <section id="comparison">
+        <h2>Slow Orbit 與常見番茄鐘、白噪音 App 有何不同？</h2>
+        <p>不必每年支付 $30–$60 訂閱費，也不必被斷簽焦慮追著跑：Slow Orbit 用實測天文星空與全免費 9 艘艦隊循環，提供真正屬於你的靜默專注空間。</p>
+        <div class="table-wrapper" role="region" aria-labelledby="compare-caption" tabindex="0">
+          <table>
+            <caption id="compare-caption">Slow Orbit 與訂閱制專注 App、純白噪音 App、系統計時器定量比較</caption>
+            <thead>
+              <tr>
+                <th>比較面向</th>
+                <th>Slow Orbit 慢軌</th>
+                <th>訂閱制專注 App</th>
+                <th>純白噪音 App</th>
+                <th>系統內建計時器</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>收費模式</th>
+                <td data-label="Slow Orbit 慢軌"><strong>$0 永久免費</strong> · 選購一次買斷 $3.99／$9.99</td>
+                <td data-label="訂閱制專注 App">每年 $30–$60 自動續訂</td>
+                <td data-label="純白噪音 App">含廣告或年費 $20–$40</td>
+                <td data-label="系統內建計時器">免費</td>
+              </tr>
+              <tr>
+                <th>斷簽與社群壓力</th>
+                <td data-label="Slow Orbit 慢軌"><strong>0 斷簽懲罰</strong> · 0 社群攀比</td>
+                <td data-label="訂閱制專注 App">斷簽清零與排行榜催促</td>
+                <td data-label="純白噪音 App">無</td>
+                <td data-label="系統內建計時器">無</td>
+              </tr>
+              <tr>
+                <th>視覺與天文資料</th>
+                <td data-label="Slow Orbit 慢軌"><strong>12,000+ 真實 J2000 恆星</strong>（HYG v4.2 / OpenNGC）· 24 處目的地</td>
+                <td data-label="訂閱制專注 App">靜態插畫或一般動畫</td>
+                <td data-label="純白噪音 App">靜態桌布或純音訊</td>
+                <td data-label="系統內建計時器">純數字</td>
+              </tr>
+              <tr>
+                <th>長期正回饋</th>
+                <td data-label="Slow Orbit 慢軌"><strong>跨 4 紀元全 9 艘飛船</strong>免費建造 · 無限泊位</td>
+                <td data-label="訂閱制專注 App">打卡徽章或付費外觀</td>
+                <td data-label="純白噪音 App">無</td>
+                <td data-label="系統內建計時器">無</td>
+              </tr>
+              <tr>
+                <th>聲景與 OLED 護眼</th>
+                <td data-label="Slow Orbit 慢軌"><strong>15 軌雙軌混音</strong>＋鎖屏播控＋自動 OLED 深度變暗</td>
+                <td data-label="訂閱制專注 App">單一背景音 · 介面偏亮</td>
+                <td data-label="純白噪音 App">有混音 · 缺番茄鐘循環</td>
+                <td data-label="系統內建計時器">無環境音</td>
+              </tr>
+              <tr>
+                <th>離線與隱私</th>
+                <td data-label="Slow Orbit 慢軌"><strong>100% 離線</strong> · 免帳號 · 0 廣告 · 個人 iCloud 同步</td>
+                <td data-label="訂閱制專注 App">多需註冊帳號與雲端追蹤</td>
+                <td data-label="純白噪音 App">常含廣告 SDK 或登入限制</td>
+                <td data-label="系統內建計時器">離線</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <section id="unlocks">
-        <h2>免費版與一次買斷比較</h2>
-        <p>免費版就能完整使用專注計時器、紀元 I 內太陽系航線與船塢修復。需要更多聲景與深空航線時，再選擇兩種零訂閱的一次性購買。</p>
+        <h2>永久免費 · 選購一次性買斷比較</h2>
+        <p>免費版永久提供完整專注計時器、紀元 I 內太陽系 7 處目的地、全 9 艘飛船（初始艇＋8 艘可造船）免費建造與無限泊位，以及 2 條精選聲景（支援雙軌混音與鎖定畫面播放）。需要更多聲景、深空目的地、4 紀元船塢背景與 2–3 倍高產採樣時，再依需求一次性買斷，絕無訂閱。</p>
         <div class="table-wrapper" role="region" aria-labelledby="unlocks-caption" tabindex="0">
           <table>
-            <caption id="unlocks-caption">Slow Orbit 免費版、艙室聲景包與深空終身通行證比較</caption>
+            <caption id="unlocks-caption">Slow Orbit 永久免費、艙室聲景包（$3.99）與深空終身通行證（$9.99）比較</caption>
             <thead>
               <tr>
                 <th>功能</th>
-                <th>免費</th>
+                <th>永久免費（$0）</th>
                 <th>艙室聲景包（$3.99 一次買斷）</th>
                 <th>深空終身通行證（$9.99 一次買斷）</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th>專注計時器與航線</th>
-                <td data-label="免費">完整專注計時器 + 紀元 I 內太陽系航線</td>
-                <td data-label="艙室聲景包（$3.99 一次買斷）">與免費版相同</td>
-                <td data-label="深空終身通行證（$9.99 一次買斷）">相同 + 全部 5 條深空航線包</td>
+                <th>專注計時與目的地</th>
+                <td data-label="永久免費（$0）">完整專注計時器 + <strong>紀元 I 內太陽系 7 處目的地</strong></td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">與免費版相同（紀元 I 7 處）</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）"><strong>全 24 處真實天體目的地</strong>（土星、比鄰星、獵戶座、北極星等）</td>
+              </tr>
+              <tr>
+                <th>艦隊建造與泊位</th>
+                <td data-label="永久免費（$0）"><strong>全 9 艘飛船</strong>（初始艇＋8 艘可造船）免費 · 無限泊位</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">全 9 艘飛船免費 · 無限泊位</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）">全 9 艘飛船免費 · 無限泊位</td>
+              </tr>
+              <tr>
+                <th>船塢紀元背景</th>
+                <td data-label="永久免費（$0）">紀元 I 工業泊位背景</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">紀元 I 工業泊位背景</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）"><strong>全 4 紀元船塢背景</strong>（工業、夜間、軌道環、空中泊位）</td>
+              </tr>
+              <tr>
+                <th>物資採樣效率</th>
+                <td data-label="永久免費（$0）">內太陽系基準（1×，全 9 種材料零卡關）</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）">內太陽系基準（1×）</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）"><strong>深空高產採樣區（約 2–3×）</strong></td>
               </tr>
               <tr>
                 <th>聲景與音樂</th>
-                <td data-label="免費">Hull Hum、Viewport Rain 2 條</td>
-                <td data-label="艙室聲景包（$3.99 一次買斷）">全部 15 條雙軌環境音與氛圍樂</td>
-                <td data-label="深空終身通行證（$9.99 一次買斷）">全部 15 條聲景</td>
+                <td data-label="永久免費（$0）">2 條精選聲景（Hull Hum、Viewport Rain）＋雙軌混音與鎖屏播控</td>
+                <td data-label="艙室聲景包（$3.99 一次買斷）"><strong>全部 15 條雙軌聲景</strong>（10 環境音＋5 氛圍樂）</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）"><strong>已含全部 15 條雙軌聲景</strong></td>
               </tr>
               <tr>
-                <th>船塢與造船廠</th>
-                <td data-label="免費">船塢修復</td>
-                <td data-label="艙室聲景包（$3.99 一次買斷）">船塢修復</td>
-                <td data-label="深空終身通行證（$9.99 一次買斷）">全部 4 個造船廠紀元</td>
-              </tr>
-              <tr>
-                <th>後續擴充</th>
-                <td data-label="免費">—</td>
-                <td data-label="艙室聲景包（$3.99 一次買斷）">—</td>
-                <td data-label="深空終身通行證（$9.99 一次買斷）">包含在內</td>
-              </tr>
-              <tr>
-                <th>計費方式</th>
-                <td data-label="免費">永久免費</td>
+                <th>後續擴充與計費</th>
+                <td data-label="永久免費（$0）">永久免費 · 零訂閱</td>
                 <td data-label="艙室聲景包（$3.99 一次買斷）">一次性非消耗型購買（Apple App Store）</td>
-                <td data-label="深空終身通行證（$9.99 一次買斷）">一次性非消耗型購買（Apple App Store）</td>
+                <td data-label="深空終身通行證（$9.99 一次買斷）"><strong>含後續擴充</strong> · 一次性非消耗型購買</td>
               </tr>
             </tbody>
           </table>
@@ -404,7 +526,7 @@
 
       <section id="privacy">
         <h2>隱私與資料存放</h2>
-        <p>Slow Orbit 採本地優先（local-first）設計。專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳到伺服器。不需註冊帳號，沒有廣告 SDK、第三方分析工具、IDFA，也不做跨 App 追蹤。</p>
+        <p>Slow Orbit 採本地優先（local-first）設計。專注紀錄、艦隊進度與設定儲存在本機的 <code>UserDefaults</code> / <code>SharedPreferences</code>；在已登入 iCloud 的 Apple 裝置上，亦會透過 Apple 個人 iCloud 鍵值儲存（<code>NSUbiquitousKeyValueStore</code>）於本人裝置間同步，Fawnfell 無法存取亦不上傳至任何自有伺服器。不需註冊帳號，沒有廣告 SDK、第三方分析工具、IDFA，也不做跨 App 追蹤。</p>
         <p>選購的 App 內購買由 Apple App Store 處理付款，並由 RevenueCat 僅驗證匿名購買紀錄；這些資訊只用於解鎖 App 功能，不會與身分連結，也不用於追蹤。詳見<a href="/products/slow-orbit/privacy/">隱私權政策</a>。</p>
       </section>
 
@@ -413,23 +535,31 @@
         <div class="faq-list">
           <details name="faq" open>
             <summary>沒有訂閱也能用嗎？連續紀錄中斷會有懲罰嗎？</summary>
-            <p>Slow Orbit 沒有訂閱制。免費功能永久免費；需要更多聲音與航線時，再從兩項一次性非消耗型 App 內購買中選一個：艙室聲景包（$3.99）或深空終身通行證（$9.99）。需要時一次買斷，就能長期使用。連續紀錄中斷不會扣分、不會清零，休息幾天後再回來也能照常繼續。</p>
+            <p>Slow Orbit 沒有訂閱制，也沒有斷簽懲罰。核心專注計時、紀元 I 內太陽系 7 處目的地與全 9 艘飛船建造都永久免費；選購項目僅有兩項 Apple App Store 一次性買斷（艙室聲景包 $3.99、深空終身通行證 $9.99）。休息幾天再回來也不會扣分或清零，艦隊會安靜留在原處等你。</p>
           </details>
           <details name="faq">
             <summary>Slow Orbit 與一般番茄鐘或白噪音 App 有什麼不同？</summary>
-            <p>Slow Orbit 將 25／45 分鐘番茄鐘專注節奏與真實 J2000 星表結合，依實際天球座標繪製 12,000+ 顆恆星與深空星雲，窗外的星空是來自觀測資料的天空，而不是裝飾用的隨機背景。再加上可獨立調整的艙室白噪音與深空氛圍樂雙軌混音，以及專注結束後回收物資、修復飛船的進度循環，讓專注不只是一個倒數計時器。</p>
+            <p>Slow Orbit 將 25／45 分鐘番茄鐘與 HYG v4.2（ESA Hipparcos/Tycho）及 OpenNGC 星表結合，依真實天球座標繪製 12,000+ 顆恆星與深空星雲，並搭配 NASA／ESA 公有領域行星貼圖。內建 10 條艙室環境音與 5 條原創深空氛圍樂雙軌混音，每次專注回收的物資都能免費建造跨 4 紀元的 9 艘艦隊，沒有社群攀比或打卡焦慮。</p>
           </details>
           <details name="faq">
             <summary>免費版、艙室聲景包（$3.99）與深空終身通行證（$9.99）各包含什麼？</summary>
-            <p>免費版包含完整專注計時器、紀元 I 內太陽系航線、船塢修復與 Hull Hum、Viewport Rain 2 條精選聲景。艙室聲景包（$3.99）解鎖全部 15 條雙軌環境音與氛圍樂。深空終身通行證（$9.99）包含全部 15 條聲景，再加上全部 4 個造船廠紀元、全部 5 條深空航線包與後續擴充。兩項皆由 Apple App Store 處理付款，為一次性非消耗型購買，沒有訂閱。</p>
+            <p>免費版包含完整專注計時器、紀元 I 內太陽系 7 處目的地、全 9 艘飛船（初始艇＋8 艘可造船）免費建造與無限泊位，以及 Hull Hum、Viewport Rain 2 條聲景（支援雙軌混音與鎖定畫面播放）永久免費。艙室聲景包（$3.99 一次買斷）解鎖其餘 13 條付費聲景（共 15 條）。深空終身通行證（$9.99 一次買斷）立刻解鎖全 24 處真實天體目的地（土星、比鄰星、獵戶座、北極星等）、全 4 紀元船塢泊位背景、深空高產採樣區（約 2–3 倍產量）、全部 15 條聲景與後續擴充。</p>
           </details>
           <details name="faq">
             <summary>可以離線使用嗎？隱私如何保護？</summary>
-            <p>Slow Orbit 採本地優先架構：專注紀錄、船塢進度與設定只儲存在本機的 UserDefaults / SharedPreferences，不會上傳。沒有帳號，沒有廣告 SDK、第三方分析、IDFA 或跨 App 追蹤；核心計時器與內建聲景可在沒有網路時運作。選購的 App 內購買由 Apple App Store 處理付款，RevenueCat 僅驗證匿名購買紀錄，用於啟用 App 功能，不會與身分連結，也不用於追蹤。詳見<a href="/products/slow-orbit/privacy/">隱私權政策</a>。</p>
+            <p>可以，Slow Orbit 採 100% 離線優先架構：核心計時器、J2000 星空、船塢與內建聲景不需網路與帳號即可運作。專注紀錄、艦隊進度與設定儲存在本機（iOS 為 UserDefaults，Web 版為 SharedPreferences），在已登入 iCloud 的 Apple 裝置上亦會透過個人 iCloud 鍵值儲存（NSUbiquitousKeyValueStore）於本人裝置間同步，絕不上傳至 Fawnfell 伺服器。零廣告 SDK、零第三方分析、零 IDFA；RevenueCat 僅驗證匿名購買紀錄。詳見<a href="/products/slow-orbit/privacy/">隱私權政策</a>。</p>
           </details>
           <details name="faq">
             <summary>Web 試玩版與 iOS 完整版有什麼不同？</summary>
-            <p>Web 試玩版可在瀏覽器直接體驗核心專注計時器與真實星空，不需安裝；在網址加上 ?lang=en、?lang=ja、?lang=ko 或 ?lang=zh-tw 即可切換語言。iOS 完整版另外提供鎖定畫面背景音訊（UIBackgroundModes = audio）、OLED 深度變暗、App Store 一次性購買與後續擴充，目前 App Store 上架準備中。現在就免費體驗 <a href="/products/slow-orbit/demo/?lang=zh-tw">Web 試玩版</a>。</p>
+            <p>免費 Web 試玩版可在瀏覽器直接體驗 1 分鐘試飛與核心專注計時、紀元 I 內太陽系航線和真實 J2000 星空，並支援 ?lang=en、?lang=ja、?lang=ko 與 ?lang=zh-tw 語言切換。iOS 完整版另外支援鎖定畫面背景音訊（UIBackgroundModes = audio）、自動 OLED 深度變暗、iPhone 與 iPad 個人 iCloud 同步，以及 App Store 一次性解鎖全 24 目的地、4 紀元船塢背景與 15 條聲景。現在就免費體驗 <a href="/products/slow-orbit/demo/?lang=zh-tw">Web 試玩版</a>。</p>
+          </details>
+          <details name="faq">
+            <summary>適合 ADHD、國考／學測深夜自習或 iPad 桌面專注嗎？</summary>
+            <p>非常適合。Slow Orbit 沒有斷簽懲罰與社群雜訊，夜間閒置自動進入 OLED 深度變暗模式以減少眩光與防烙印；引擎低鳴、舷窗細雨與深空氛圍樂可雙軌混音，加上完整支援 iPad 橫向與直向桌面排版，放在書桌旁即可安靜陪伴長時間閱讀與備考。</p>
+          </details>
+          <details name="faq">
+            <summary>不買深空終身通行證，也能免費建造全部 9 艘飛船嗎？</summary>
+            <p>可以。連同初始艇在內，紀元 I 至 IV 共 9 艘飛船（含 8 艘可造船）全數免費開放建造，且泊位數量無上限、零造船付費牆。內太陽系邊境站點涵蓋全部 9 種材料來源，免費玩家也能毫無卡關地收齊艦隊；$9.99 深空終身通行證則是選購買斷，解鎖 24 處深空目的地、4 紀元船塢背景、全 15 軌聲景與約 2–3 倍深空高產採樣效率。</p>
           </details>
         </div>
       </section>
