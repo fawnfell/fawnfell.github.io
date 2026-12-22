@@ -36,36 +36,54 @@
     "outerSolar": [
       {
         "material": "scrap",
-        "min": 5,
-        "max": 11,
+        "min": 7,
+        "max": 15,
         "weight": 8
       },
       {
         "material": "alloyPlate",
-        "min": 2,
-        "max": 6,
+        "min": 3,
+        "max": 8,
         "weight": 5
       },
       {
-        "material": "ice",
+        "material": "propellant",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      },
+      {
+        "material": "mliFoil",
+        "min": 2,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "regolith",
         "min": 3,
-        "max": 8,
+        "max": 7,
+        "weight": 3
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
         "weight": 6
       },
       {
         "material": "crystal",
-        "min": 1,
-        "max": 3,
+        "min": 2,
+        "max": 4,
         "weight": 4
       },
       {
-        "material": "propellant",
-        "min": 1,
-        "max": 3,
-        "weight": 3
-      },
-      {
-        "material": "rareMetal",
+        "material": "antimatter",
         "min": 1,
         "max": 3,
         "weight": 2
@@ -73,65 +91,113 @@
     ],
     "nearStar": [
       {
-        "material": "crystal",
-        "min": 2,
-        "max": 6,
-        "weight": 6
-      },
-      {
-        "material": "rareMetal",
-        "min": 2,
-        "max": 5,
-        "weight": 5
-      },
-      {
         "material": "scrap",
-        "min": 3,
-        "max": 8,
+        "min": 5,
+        "max": 11,
         "weight": 4
       },
       {
         "material": "alloyPlate",
-        "min": 1,
-        "max": 4,
+        "min": 2,
+        "max": 5,
         "weight": 3
       },
       {
-        "material": "antimatter",
-        "min": 1,
-        "max": 1,
-        "weight": 1
-      }
-    ],
-    "deepSpace": [
-      {
-        "material": "crystal",
+        "material": "propellant",
         "min": 2,
-        "max": 6,
-        "weight": 5
-      },
-      {
-        "material": "antimatter",
-        "min": 1,
-        "max": 2,
-        "weight": 2
-      },
-      {
-        "material": "rareMetal",
-        "min": 2,
-        "max": 5,
-        "weight": 4
-      },
-      {
-        "material": "alloyPlate",
-        "min": 1,
         "max": 3,
         "weight": 2
       },
       {
-        "material": "scrap",
+        "material": "mliFoil",
         "min": 2,
-        "max": 6,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "regolith",
+        "min": 3,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 3,
+        "weight": 2
+      }
+    ],
+    "deepSpace": [
+      {
+        "material": "scrap",
+        "min": 3,
+        "max": 8,
+        "weight": 2
+      },
+      {
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "propellant",
+        "min": 2,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "mliFoil",
+        "min": 2,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "regolith",
+        "min": 3,
+        "max": 7,
+        "weight": 2
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 3,
         "weight": 2
       }
     ]
@@ -233,129 +299,213 @@
         "min": 2,
         "max": 6,
         "weight": 3
+      },
+      {
+        "material": "crystal",
+        "min": 1,
+        "max": 2,
+        "weight": 1
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 1,
+        "weight": 1
       }
     ],
     "jupiter_cloudtops": [
       {
-        "material": "crystal",
-        "min": 2,
-        "max": 5,
-        "weight": 8
-      },
-      {
         "material": "propellant",
-        "min": 2,
-        "max": 5,
+        "min": 3,
+        "max": 7,
         "weight": 5
       },
       {
         "material": "scrap",
-        "min": 2,
-        "max": 5,
+        "min": 3,
+        "max": 7,
         "weight": 3
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 3,
+        "weight": 2
       }
     ],
     "europa_ice_orbit": [
       {
         "material": "ice",
-        "min": 4,
-        "max": 9,
-        "weight": 8
-      },
-      {
-        "material": "crystal",
-        "min": 1,
-        "max": 4,
-        "weight": 5
+        "min": 9,
+        "max": 17,
+        "weight": 6
       },
       {
         "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
         "min": 1,
-        "max": 2,
+        "max": 3,
         "weight": 2
       }
     ],
     "saturn_ring_gap": [
       {
         "material": "ice",
-        "min": 5,
-        "max": 11,
-        "weight": 9
-      },
-      {
-        "material": "crystal",
-        "min": 1,
-        "max": 3,
-        "weight": 4
+        "min": 9,
+        "max": 17,
+        "weight": 6
       },
       {
         "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
         "min": 1,
-        "max": 2,
+        "max": 3,
         "weight": 2
       }
     ],
     "titan_haze_orbit": [
       {
         "material": "propellant",
-        "min": 3,
-        "max": 7,
+        "min": 5,
+        "max": 10,
         "weight": 8
       },
       {
-        "material": "ice",
-        "min": 2,
+        "material": "scrap",
+        "min": 3,
         "max": 5,
+        "weight": 3
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
         "weight": 4
       },
       {
-        "material": "scrap",
-        "min": 2,
-        "max": 4,
-        "weight": 3
+        "material": "antimatter",
+        "min": 1,
+        "max": 3,
+        "weight": 2
       }
     ],
     "pluto_kuiper_outpost": [
       {
-        "material": "ice",
+        "material": "scrap",
         "min": 3,
         "max": 7,
-        "weight": 7
+        "weight": 3
       },
       {
-        "material": "rareMetal",
-        "min": 2,
-        "max": 6,
+        "material": "ice",
+        "min": 9,
+        "max": 17,
         "weight": 6
       },
       {
-        "material": "scrap",
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
         "min": 2,
-        "max": 5,
-        "weight": 3
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
+        "min": 1,
+        "max": 3,
+        "weight": 2
       }
     ],
     "proxima_port": [
       {
-        "material": "crystal",
-        "min": 2,
-        "max": 5,
-        "weight": 5
-      },
-      {
-        "material": "rareMetal",
-        "min": 2,
-        "max": 5,
-        "weight": 4
-      },
-      {
         "material": "scrap",
-        "min": 3,
-        "max": 7,
+        "min": 5,
+        "max": 10,
         "weight": 4
       },
       {
         "material": "alloyPlate",
+        "min": 2,
+        "max": 5,
+        "weight": 2
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
+      },
+      {
+        "material": "rareMetal",
+        "min": 6,
+        "max": 10,
+        "weight": 6
+      },
+      {
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
         "min": 1,
         "max": 3,
         "weight": 2
@@ -363,42 +513,66 @@
     ],
     "sirius_port": [
       {
-        "material": "crystal",
-        "min": 3,
-        "max": 6,
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
         "weight": 6
       },
       {
         "material": "rareMetal",
-        "min": 2,
-        "max": 5,
-        "weight": 5
+        "min": 6,
+        "max": 10,
+        "weight": 6
       },
       {
-        "material": "alloyPlate",
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
         "min": 1,
         "max": 3,
-        "weight": 3
+        "weight": 2
       }
     ],
     "vega_port": [
       {
-        "material": "crystal",
-        "min": 3,
-        "max": 7,
-        "weight": 7
+        "material": "alloyPlate",
+        "min": 2,
+        "max": 5,
+        "weight": 3
+      },
+      {
+        "material": "ice",
+        "min": 9,
+        "max": 17,
+        "weight": 6
       },
       {
         "material": "rareMetal",
-        "min": 1,
-        "max": 4,
-        "weight": 3
+        "min": 6,
+        "max": 10,
+        "weight": 6
       },
       {
-        "material": "alloyPlate",
+        "material": "crystal",
+        "min": 2,
+        "max": 4,
+        "weight": 4
+      },
+      {
+        "material": "antimatter",
         "min": 1,
         "max": 3,
-        "weight": 3
+        "weight": 2
       }
     ]
   }

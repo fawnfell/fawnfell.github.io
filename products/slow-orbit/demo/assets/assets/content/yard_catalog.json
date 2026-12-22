@@ -20,8 +20,8 @@
           "name": "主桁架",
           "order": 0,
           "materials": {
-            "scrap": 330,
-            "alloyPlate": 80
+            "scrap": 96,
+            "alloyPlate": 23
           },
           "credits": 0,
           "share": 0.34,
@@ -33,8 +33,8 @@
           "name": "燃料球罐",
           "order": 1,
           "materials": {
-            "mliFoil": 110,
-            "propellant": 110
+            "mliFoil": 32,
+            "propellant": 32
           },
           "credits": 0,
           "share": 0.22,
@@ -46,8 +46,8 @@
           "name": "太阳能翼",
           "order": 2,
           "materials": {
-            "alloyPlate": 165,
-            "scrap": 165
+            "alloyPlate": 48,
+            "scrap": 48
           },
           "credits": 0,
           "share": 0.24,
@@ -59,8 +59,8 @@
           "name": "对接环",
           "order": 3,
           "materials": {
-            "regolith": 140,
-            "alloyPlate": 80
+            "regolith": 41,
+            "alloyPlate": 23
           },
           "credits": 0,
           "share": 0.2,
@@ -87,8 +87,8 @@
           "name": "主桁架",
           "order": 0,
           "materials": {
-            "alloyPlate": 480,
-            "scrap": 480
+            "alloyPlate": 140,
+            "scrap": 140
           },
           "credits": 0,
           "share": 0.28,
@@ -100,8 +100,8 @@
           "name": "屏蔽水箱",
           "order": 1,
           "materials": {
-            "ice": 520,
-            "mliFoil": 260
+            "ice": 151,
+            "mliFoil": 76
           },
           "credits": 0,
           "share": 0.22,
@@ -113,8 +113,8 @@
           "name": "离心推进环",
           "order": 2,
           "materials": {
-            "rareMetal": 370,
-            "alloyPlate": 335
+            "rareMetal": 108,
+            "alloyPlate": 97
           },
           "credits": 0,
           "share": 0.24,
@@ -126,8 +126,8 @@
           "name": "散热翼",
           "order": 3,
           "materials": {
-            "ice": 370,
-            "alloyPlate": 260
+            "ice": 108,
+            "alloyPlate": 76
           },
           "credits": 0,
           "share": 0.14,
@@ -139,12 +139,92 @@
           "name": "对接环",
           "order": 4,
           "materials": {
-            "rareMetal": 185,
-            "scrap": 260
+            "rareMetal": 54,
+            "scrap": 76
           },
           "credits": 0,
           "share": 0.12,
           "logLine": "对接环合拢，船艏第一次能对上天顶港。"
+        }
+      ]
+    },
+    {
+      "id": "proj_ring_freighter_b",
+      "slot": "vessel",
+      "eraIndex": 2,
+      "stageId": "stage2_outer_system",
+      "shipArtId": "nuclear-ring-freighter-b",
+      "hullCode": "B-06",
+      "displayName": "核动力环形货船 B",
+      "blurb": "环往前挪了一格，散热翼摊得更宽；货舱让出半步，换来一圈更稳的自转。",
+      "createsVessel": true,
+      "unlocksYardTier": 2,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 140,
+            "scrap": 140
+          },
+          "credits": 0,
+          "share": 0.28,
+          "logLine": "长轴重新校直，环座往前挪了半格。"
+        },
+        {
+          "id": "n_tank",
+          "kind": "fuelTank",
+          "name": "屏蔽水箱",
+          "order": 1,
+          "materials": {
+            "ice": 157,
+            "mliFoil": 76
+          },
+          "credits": 0,
+          "share": 0.22,
+          "logLine": "水箱贴舱注满，辐射读数压到刻度以下。"
+        },
+        {
+          "id": "n_ring",
+          "kind": "driveRing",
+          "name": "前置离心环",
+          "order": 2,
+          "materials": {
+            "rareMetal": 113,
+            "alloyPlate": 99
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "环套上前轴，第一圈转得比旧船更稳。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "宽幅散热翼",
+          "order": 3,
+          "materials": {
+            "ice": 113,
+            "alloyPlate": 81
+          },
+          "credits": 0,
+          "share": 0.14,
+          "logLine": "翼板比上一艘宽出一掌，余热被摊进更长的夜里。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 4,
+          "materials": {
+            "rareMetal": 58,
+            "scrap": 79
+          },
+          "credits": 0,
+          "share": 0.12,
+          "logLine": "气闸咬合，船艏对上了天顶港的灯。"
         }
       ]
     },
@@ -167,8 +247,8 @@
           "name": "主桁架",
           "order": 0,
           "materials": {
-            "alloyPlate": 1055,
-            "rareMetal": 495
+            "alloyPlate": 307,
+            "rareMetal": 144
           },
           "credits": 0,
           "share": 0.24,
@@ -180,8 +260,8 @@
           "name": "双曲率环",
           "order": 1,
           "materials": {
-            "rareMetal": 805,
-            "crystal": 435
+            "rareMetal": 234,
+            "crystal": 127
           },
           "credits": 0,
           "share": 0.26,
@@ -193,8 +273,8 @@
           "name": "散热翼",
           "order": 2,
           "materials": {
-            "ice": 805,
-            "alloyPlate": 620
+            "ice": 234,
+            "alloyPlate": 180
           },
           "credits": 0,
           "share": 0.18,
@@ -206,8 +286,8 @@
           "name": "传感器桅杆",
           "order": 3,
           "materials": {
-            "crystal": 495,
-            "alloyPlate": 435
+            "crystal": 144,
+            "alloyPlate": 127
           },
           "credits": 0,
           "share": 0.16,
@@ -219,12 +299,332 @@
           "name": "对接环",
           "order": 4,
           "materials": {
-            "crystal": 310,
-            "scrap": 495
+            "crystal": 90,
+            "scrap": 144
           },
           "credits": 0,
           "share": 0.16,
           "logLine": "气闸咬合，这艘船终于能离开这张图纸。"
+        }
+      ]
+    },
+    {
+      "id": "proj_dual_ring_b",
+      "slot": "vessel",
+      "eraIndex": 3,
+      "stageId": "stage3_interstellar",
+      "shipArtId": "antimatter-dual-ring-b",
+      "hullCode": "C-02",
+      "displayName": "反物质双环巡洋舰 B",
+      "blurb": "船头削短、装甲加厚，管线都缩进壳里；短一号的船，反而更敢贴着辐射带走。",
+      "createsVessel": true,
+      "unlocksYardTier": 3,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 308,
+            "rareMetal": 146
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "主桁架落位，船头收短了一截，重量全压进骨缝。"
+        },
+        {
+          "id": "n_ring",
+          "kind": "driveRing",
+          "name": "双曲率环",
+          "order": 1,
+          "materials": {
+            "rareMetal": 237,
+            "crystal": 134
+          },
+          "credits": 0,
+          "share": 0.26,
+          "logLine": "船头更短更厚，第一道曲率环贴着装甲闭合。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "散热翼",
+          "order": 2,
+          "materials": {
+            "ice": 233,
+            "alloyPlate": 183
+          },
+          "credits": 0,
+          "share": 0.18,
+          "logLine": "翼面张开，热流被排进真空，装甲边缘泛出暗光。"
+        },
+        {
+          "id": "n_mast",
+          "kind": "sensorMast",
+          "name": "传感器桅杆",
+          "order": 3,
+          "materials": {
+            "crystal": 148,
+            "alloyPlate": 128
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "桅杆立起，星表自己对了焦，短船也看得更远。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 4,
+          "materials": {
+            "crystal": 93,
+            "scrap": 146
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "气闸咬合，厚船头终于离开图纸。"
+        }
+      ]
+    },
+    {
+      "id": "proj_dual_ring_c",
+      "slot": "vessel",
+      "eraIndex": 3,
+      "stageId": "stage3_interstellar",
+      "shipArtId": "antimatter-dual-ring-c",
+      "hullCode": "C-03",
+      "displayName": "反物质双环巡洋舰 C",
+      "blurb": "环径放大一整圈，曲率读数才压得住；越长的弧，越要慢慢来。",
+      "createsVessel": true,
+      "unlocksYardTier": 3,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 316,
+            "rareMetal": 151
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "主桁架拉长，环座外扩，整座船坞退了一步。"
+        },
+        {
+          "id": "n_ring",
+          "kind": "driveRing",
+          "name": "大径双曲率环",
+          "order": 1,
+          "materials": {
+            "rareMetal": 250,
+            "crystal": 137
+          },
+          "credits": 0,
+          "share": 0.26,
+          "logLine": "环径放大一整圈，仪表读数在屏上慢慢归零。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "散热翼",
+          "order": 2,
+          "materials": {
+            "ice": 246,
+            "alloyPlate": 182
+          },
+          "credits": 0,
+          "share": 0.18,
+          "logLine": "翼面展开，热流沿着更长的弧排进真空。"
+        },
+        {
+          "id": "n_mast",
+          "kind": "sensorMast",
+          "name": "传感器桅杆",
+          "order": 3,
+          "materials": {
+            "crystal": 146,
+            "alloyPlate": 131
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "桅杆升至环顶，星表在屏上排成一条直线。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "对接环",
+          "order": 4,
+          "materials": {
+            "crystal": 96,
+            "scrap": 148
+          },
+          "credits": 0,
+          "share": 0.16,
+          "logLine": "气闸咬合，这艘船终于能沿着自己的弧出发。"
+        }
+      ]
+    },
+    {
+      "id": "proj_singularity_a",
+      "slot": "vessel",
+      "eraIndex": 4,
+      "stageId": "stage4_intergalactic",
+      "shipArtId": "megastructure-singularity-a",
+      "hullCode": "D-01",
+      "displayName": "奇点巨型结构舰 A",
+      "blurb": "这里没有回港。船得自己活过几年，悬浮的断裂模块各管各的一段。",
+      "createsVessel": true,
+      "unlocksYardTier": 4,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 431,
+            "rareMetal": 210
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "主桁架落位，断裂模块在半空里各就各位。"
+        },
+        {
+          "id": "n_core",
+          "kind": "driveRing",
+          "name": "奇点约束环",
+          "order": 1,
+          "materials": {
+            "antimatter": 47,
+            "crystal": 198
+          },
+          "credits": 0,
+          "share": 0.2,
+          "logLine": "约束环点亮，光被压成一条看不见的线。"
+        },
+        {
+          "id": "n_magnet",
+          "kind": "fuelTank",
+          "name": "反物质磁瓶",
+          "order": 2,
+          "materials": {
+            "antimatter": 38,
+            "mliFoil": 122
+          },
+          "credits": 0,
+          "share": 0.14,
+          "logLine": "磁瓶悬在舱心，箔层裹住的是看不见的东西。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "跨河系散热翼",
+          "order": 3,
+          "materials": {
+            "ice": 335,
+            "alloyPlate": 221
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "翼面张开到极限，余热被丢进没有对流的地方。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "悬浮对接环",
+          "order": 4,
+          "materials": {
+            "crystal": 210,
+            "rareMetal": 198
+          },
+          "credits": 0,
+          "share": 0.18,
+          "logLine": "对接环合拢，中心辉光把整座船坞照成白天。"
+        }
+      ]
+    },
+    {
+      "id": "proj_singularity_b",
+      "slot": "vessel",
+      "eraIndex": 4,
+      "stageId": "stage4_intergalactic",
+      "shipArtId": "megastructure-singularity-b",
+      "hullCode": "D-02",
+      "displayName": "奇点巨型结构舰 B",
+      "blurb": "中心的辉光又亮了一档；多带一点反物质，多留一段看不见的路。",
+      "createsVessel": true,
+      "unlocksYardTier": 4,
+      "unlocksBerthIndex": 2,
+      "nodes": [
+        {
+          "id": "n_truss",
+          "kind": "primaryStructure",
+          "name": "主桁架",
+          "order": 0,
+          "materials": {
+            "alloyPlate": 454,
+            "rareMetal": 221
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "主桁架合拢，最后一道焊缝在灯下泛白。"
+        },
+        {
+          "id": "n_core",
+          "kind": "driveRing",
+          "name": "奇点约束环",
+          "order": 1,
+          "materials": {
+            "antimatter": 55,
+            "crystal": 215
+          },
+          "credits": 0,
+          "share": 0.2,
+          "logLine": "约束环亮到第二档，中心的光开始有了重量。"
+        },
+        {
+          "id": "n_magnet",
+          "kind": "fuelTank",
+          "name": "反物质磁瓶",
+          "order": 2,
+          "materials": {
+            "antimatter": 44,
+            "mliFoil": 134
+          },
+          "credits": 0,
+          "share": 0.14,
+          "logLine": "磁瓶灌满，读数停在一点上不再抖动。"
+        },
+        {
+          "id": "n_wing",
+          "kind": "radiatorWing",
+          "name": "跨河系散热翼",
+          "order": 3,
+          "materials": {
+            "ice": 355,
+            "alloyPlate": 233
+          },
+          "credits": 0,
+          "share": 0.24,
+          "logLine": "翼面展到最宽，热流沿着断裂模块的边缘散开。"
+        },
+        {
+          "id": "n_dock",
+          "kind": "dockingRing",
+          "name": "悬浮对接环",
+          "order": 4,
+          "materials": {
+            "crystal": 227,
+            "rareMetal": 210
+          },
+          "credits": 0,
+          "share": 0.18,
+          "logLine": "对接环咬合，这艘船可以去往没有回程的日程。"
         }
       ]
     }
