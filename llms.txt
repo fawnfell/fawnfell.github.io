@@ -32,17 +32,21 @@ Fawnfell ships two offline-first, ad-free iOS apps across English, Japanese, Kor
 
 ## Engineering & Design Devlog
 
-- [Fawnfell Engineering & Design Devlog](https://fawnfell.com/articles/): Engineering notes and behind-the-scenes devlogs from Fawnfell on latency-based FSRS-6 memory design, Akita character art pipelines, and offline learning apps.
+- [Fawnfell Engineering & Design Devlog](https://fawnfell.com/articles/): Fawnfell engineering & design devlogs: Slow Orbit J2000 star sky & zero-streak focus timer, latency-driven FSRS-6 memory design, and Akita art pipelines.
 - [The Day Marshal the Akita Lost His Tail—and Why We Removed Chocolates from Valentine's Day](https://fawnfell.com/articles/akita-marshal-tail-and-valentine-chocolate/): Behind the scenes of Executive Reborn: fixing an 832px clipped Akita tail with --wide padding, editing out dog-toxic chocolates via img2img, packing 13 seasonal rooms under 7 MB, and fixing a Shiba typo.
-- [Fawnfell 開発日記・設計ノート](https://fawnfell.com/articles/ja/): Fawnfellによる個人開発の設計ノート：TOEIC®語彙TSL 1.2とAnki比較、反応速度FSRS-6による三日坊主対策、秋田犬Marshalの制作裏話。
+- [Fawnfell 開発日記・設計ノート](https://fawnfell.com/articles/ja/): Fawnfell個人開発ノート：『Slow Orbit』の12,000+実在J2000星空・1Hz省電力と全9隻無料建造設計、TOEIC® TSL 1.2×FSRS-6、秋田犬Marshal制作裏話。
 - [秋田犬のしっぽが切れた日、そしてバレンタイン背景からチョコを消した理由](https://fawnfell.com/articles/ja/akita-marshal-tail-and-valentine-chocolate/): 832pxキャンバスで切れた秋田犬Marshalのしっぽ補白、犬に猛毒なチョコ箱の除去、7MB未満に収めた13種の季節窓と2026–2035年中秋テーブル、柴犬誤記修正の舞台裏。
+- [連続記録もサブスクも捨てた理由：12,000+実在J2000星空と全9隻無料建造のポモドーロ『Slow Orbit』設計記](https://fawnfell.com/articles/ja/slow-orbit-no-subscription-j2000-focus-timer/): 『Slow Orbit』開発ノート：連続記録と月額課金を廃した理由、HYG v4.2・OpenNGCの12,000+恒星を1Hz待機＆OLED省電力で描く設計、全9隻無料建造の考え方。
 - [なぜ TOEIC® 単語帳は三日坊主で終わるのか？TSL 1.2 語彙リスト × 職場ストーリー vs. 従来の単語帳・Anki](https://fawnfell.com/articles/ja/toeic-vocabulary-tsl-story-vs-anki/): TOEIC®対策の単語帳やAnkiが続かない社会人へ。学術語彙TSL 1.2（1,250語）×全58話オフライン職場ストーリー×4ボタン不要の反応時間FSRS-6を徹底比較。
 - [なぜ単語アプリは3週間で三日坊主になるのか？「忘れた / 簡単」4択を捨て、回答速度で自動判定するFSRS-6を作った話](https://fawnfell.com/articles/ja/why-flashcard-apps-fail-latency-fsrs/): 夜10時に「忘れた/簡単」ボタンを100回押す疲労をなくすため、個人中央値速度で自動判定するFSRS-6英語アプリ『Executive Reborn』の設計記録。
-- [Fawnfell 개발 일지 · 설계 노트](https://fawnfell.com/articles/ko/): Fawnfell 독립 개발 설계 노트: 토익(TOEIC®) 영단어 TSL 1.2 코퍼스 설계, 기존 단어장·Anki 비교, 반응 속도 FSRS-6 기반 비즈니스 영어 앱 제작 기록.
+- [Fawnfell 개발 일지 · 설계 노트](https://fawnfell.com/articles/ko/): Fawnfell 독립 개발 설계 노트: 구독·스트릭 없는 우주 포모도로 『Slow Orbit』의 J2000 밤하늘·OLED 딥딤 설계와 『Executive Reborn』 토익 TSL 1.2·FSRS-6 기록.
+- [연속 기록도 구독도 없앤 이유: 12,000+ 실제 J2000 밤하늘과 9척 무료 건조 포모도로 『Slow Orbit』 설계기](https://fawnfell.com/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/): Slow Orbit 개발 노트: 스트릭 벌점과 월 구독을 뺀 이유, HYG v4.2·OpenNGC 12,000+ 별을 1Hz 대기·OLED 딥딤으로 구현한 설계와 9척 무료 건조 철학.
 - [토익(TOEIC®) 영단어가 늘 작심삼일로 끝나는 이유: TSL 1.2 × 오피스 스토리 vs. 기존 단어장·Anki](https://fawnfell.com/articles/ko/toeic-vocabulary-tsl-story-vs-anki/): 토익 단어장과 Anki를 3주 만에 포기하는 직장인을 위해, 학술 어휘표 TSL 1.2(1,250어)와 58화 오프라인 오피스 스토리·반응 속도 FSRS-6의 차이를 정량 비교합니다.
+- [Why We Built a Focus Timer with Zero Streaks, Zero Subscriptions, and 12,000+ Real J2000 Stars](https://fawnfell.com/articles/slow-orbit-no-subscription-j2000-focus-timer/): Inside Slow Orbit: why we cut streaks and subscriptions, how 12,000+ real J2000 stars run at 1 Hz idle with OLED deep-dim, and why all 9 ships stay free.
 - [Why Flashcard Apps Fail in 3 Weeks: Replacing 4 Manual Rating Buttons with Reaction-Latency FSRS-6](https://fawnfell.com/articles/why-flashcard-apps-fail-latency-fsrs/): How Executive Reborn eliminates 4-button self-rating fatigue using personal median response latency for FSRS-6, same-episode narrow input, and lifetime free review queues.
-- [Fawnfell 開發日誌與設計筆記](https://fawnfell.com/articles/zh-tw/): Fawnfell 獨立開發工程筆記：多益（TOEIC®）TSL 1.2 單字與 Anki 實戰比較、反應速度 FSRS-6 防棄坑設計，以及秋田犬 Marshal 幕後實錄。
+- [Fawnfell 開發日誌與設計筆記](https://fawnfell.com/articles/zh-tw/): Fawnfell 獨立開發筆記：《Slow Orbit 慢軌》零訂閱實測 J2000 星空與 1 Hz OLED 省電設計、多益 TSL 1.2 × FSRS-6 與秋田犬 Marshal 實錄。
 - [秋田犬的尾巴被畫框切掉那天，以及我為什麼從情人節背景裡刪掉了巧克力](https://fawnfell.com/articles/zh-tw/akita-marshal-tail-and-valentine-chocolate/): 從 832px 畫布斷尾補白、連夜用圖生圖清掉對犬隻有毒的情人節巧克力盒、7 MB 塞進 13 套四季窗景與十年中秋表，到全站把柴犬誤寫改回秋田犬的真實開發日誌。
+- [為什麼我們砍掉斷簽懲罰與月費訂閱：12,000+ 顆真實 J2000 星空與全 9 艘船免費建造的《Slow Orbit 慢軌》設計記](https://fawnfell.com/articles/zh-tw/slow-orbit-no-subscription-j2000-focus-timer/): 《Slow Orbit 慢軌》開發筆記：為什麼取消斷簽與月費、如何以 1 Hz 待機與 OLED 極暗模式繪製 HYG v4.2／OpenNGC 12,000+ 真實星空，以及全 9 艘船免費建造邏輯。
 - [為什麼背多益（TOEIC®）單字總是撐不下去？TSL 1.2 詞表 × 職場劇情 vs. 傳統單字書與 Anki](https://fawnfell.com/articles/zh-tw/toeic-vocabulary-tsl-story-vs-anki/): 給每次買多益單字書或裝 Anki 都撐不過 3 週的上班族：拆解 TSL 1.2（1,250 詞）× 58 集純離線職場劇情 × 免 4 按鈕反應時間 FSRS-6 的實戰差異。
 - [為什麼背單字 App 總是撐不過 3 週？我砍掉「忘記 / 簡單」4 個自評按鈕，改用反應速度驅動 FSRS-6](https://fawnfell.com/articles/zh-tw/why-flashcard-apps-fail-latency-fsrs/): 為解決上班族連按 100 次「忘記/簡單」的決策疲勞，《Executive Reborn》改以近 200 題反應速度中位數自動驅動 FSRS-6，並結合單課聽讀循環與永久免費複習佇列。
 

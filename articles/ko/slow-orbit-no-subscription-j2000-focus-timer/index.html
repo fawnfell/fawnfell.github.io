@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>연속 기록과 구독을 없앤 이유: 12,000+ 실제 밤하늘 포모도로 설계기 | Fawnfell</title>
+  <meta name="description" content="Slow Orbit 개발 노트: 스트릭 벌점과 월 구독을 뺀 이유, HYG v4.2·OpenNGC 12,000+ 별을 1Hz 대기·OLED 딥딤으로 구현한 설계와 9척 무료 건조 철학.">
+  <link rel="canonical" href="https://fawnfell.com/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="alternate" hreflang="en" href="https://fawnfell.com/articles/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="alternate" hreflang="ja" href="https://fawnfell.com/articles/ja/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="alternate" hreflang="ko" href="https://fawnfell.com/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://fawnfell.com/articles/zh-tw/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="alternate" hreflang="x-default" href="https://fawnfell.com/articles/slow-orbit-no-subscription-j2000-focus-timer/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css?v=20261130b">
+  <script src="/assets/i18n-nav.js?v=20261130a"></script>
+  <style>
+    .so-quote {
+      margin: 1.4rem 0;
+      padding: .95rem 1.2rem;
+      border-inline-start: 3px solid #E0A659;
+      background: rgba(224, 166, 89, .08);
+      border-radius: 0 10px 10px 0;
+      line-height: 1.72;
+    }
+    .so-quote cite { display: block; margin-top: .45rem; font-size: .84rem; font-style: normal; opacity: .78; }
+    .article-prose .phone-frame { aspect-ratio: 540 / 1169; }
+    html[lang="ko"] { word-break: keep-all; overflow-wrap: break-word; }
+    article p, article li, article td, article th, article summary { word-break: keep-all; overflow-wrap: break-word; text-wrap: pretty; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "연속 기록도 구독도 없앤 이유: 12,000+ 실제 J2000 밤하늘과 9척 무료 건조 포모도로 『Slow Orbit』 설계기",
+      "description": "Slow Orbit 개발 노트: 스트릭 벌점과 월 구독을 뺀 이유, HYG v4.2·OpenNGC 12,000+ 별을 1Hz 대기·OLED 딥딤으로 구현한 설계와 9척 무료 건조 철학.",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "ko",
+      "author": {
+        "@type": "Organization",
+        "name": "Fawnfell",
+        "url": "https://fawnfell.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Fawnfell",
+        "url": "https://fawnfell.com/"
+      },
+      "mainEntityOfPage": "https://fawnfell.com/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Slow Orbit",
+      "operatingSystem": "iOS, iPadOS, Web",
+      "applicationCategory": "ProductivityApplication",
+      "description": "HYG v4.2·OpenNGC 기반 12,000+ 실제 J2000 밤하늘, 24개 목적지, 9척 무료 건조, 15종 듀얼 사운드, OLED 딥딤과 개인 iCloud 동기화를 갖춘 구독 없는 포모도로 타이머.",
+      "url": "https://fawnfell.com/products/slow-orbit/ko/",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Slow Orbit (영구 무료)",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "선실 사운드스케이프 팩",
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "심우주 평생 패스",
+          "price": "9.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "왜 Slow Orbit은 연속 기록(스트릭)과 월 구독을 없앴나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "바쁜 날 하루 쉬었다고 몇 주간의 기록이 초기화되는 압박과, 25분 타이머를 쓰기 위해 매년 $30–$60을 내는 구조는 고요한 몰입과 맞지 않습니다. Slow Orbit은 핵심 집중과 9척 함선 건조를 영구 무료로 열고, 선택 업그레이드도 $3.99 / $9.99 일회성 구매로만 구성했습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12,000개 이상의 실제 별을 그리면 배터리 소모나 OLED 번인이 심하지 않나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "항해 중에는 20Hz, 도크 대기 중에는 1Hz로 자동 전환하는 2단계 타이머(대기 CPU 깨움 약 95% 절감), 블러 없는 UI, 자동 OLED 딥딤 모드를 함께 적용했습니다. 잠금 화면 백그라운드 오디오도 사용자가 직접 켜고 끌 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "9척의 함선 중에 유료 패스를 사야만 건조할 수 있는 배가 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 초기 함선을 포함한 기원 I–IV 9척(건조 가능 8척)은 모두 무료로 건조할 수 있고 정박 슬롯도 무제한입니다. $9.99 심우주 평생 패스는 24개 목적지, 4개 기원 도크 배경, 15종 사운드, 약 2–3배 고산출 채집 구역을 즉시 해금합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "앱을 설치하기 전에 브라우저에서 바로 체험해 볼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 무료 웹 체험판에서 회원가입 없이 1분 체험 프리셋, 핵심 집중 타이머, 기원 I 내태양계 항로, 실제 J2000 밤하늘을 바로 실행해 보실 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fawnfell">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_TW">
+  <meta property="og:title" content="연속 기록과 구독을 없앤 이유: 12,000+ 실제 밤하늘 포모도로 설계기 | Fawnfell">
+  <meta property="og:description" content="Slow Orbit 개발 노트: 스트릭 벌점과 월 구독을 뺀 이유, HYG v4.2·OpenNGC 12,000+ 별을 1Hz 대기·OLED 딥딤으로 구현한 설계와 9척 무료 건조 철학.">
+  <meta property="og:url" content="https://fawnfell.com/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/">
+  <meta property="og:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Slow Orbit — 실제 J2000 밤하늘과 백색소음 우주 포모도로 집중 타이머 (Fawnfell)">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="연속 기록과 구독을 없앤 이유: 12,000+ 실제 밤하늘 포모도로 설계기 | Fawnfell">
+  <meta name="twitter:description" content="Slow Orbit 개발 노트: 스트릭 벌점과 월 구독을 뺀 이유, HYG v4.2·OpenNGC 12,000+ 별을 1Hz 대기·OLED 딥딤으로 구현한 설계와 9척 무료 건조 철학.">
+  <meta name="twitter:image" content="https://fawnfell.com/assets/brand/og-slow-orbit.jpg">
+  <meta name="twitter:image:alt" content="Slow Orbit — 실제 J2000 밤하늘과 백색소음 우주 포모도로 집중 타이머 (Fawnfell)">
+  <!-- End Open Graph & Twitter Card -->
+<!-- Cloudflare Web Analytics (cookieless) --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5427a3a0f94443e38330e5a17be45161"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <a href="#main-content" class="skip-link">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ko/">
+        <svg class="brand-mark" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+          <rect width="120" height="120" rx="28" fill="#284638"/>
+          <circle cx="60" cy="60" r="42" fill="#f7f2e8" fill-opacity="0.08" stroke="#e0b36a" stroke-opacity="0.45" stroke-width="2"/>
+          <path d="M24 84 C44 76, 76 76, 96 84" stroke="#e0b36a" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="42" cy="34" r="4" fill="#e0b36a"/>
+          <path fill="#f7f2e8" d="M 39 58 C 42 54, 48 54, 57 54 C 61 54, 65 51, 68 44 L 72 34 C 70 30, 71 25, 73 22 C 74 25, 75 28, 76 31 C 78 27, 81 24, 83 24 C 83 28, 82 32, 80 34 L 87 37 C 88 38, 87 40, 84 41 L 77 41 L 75 54 C 75 59, 72 63, 70 66 L 77 83 L 73 84 L 66 67 L 64 84 L 60 84 L 61 67 C 56 67, 51 67, 48 66 L 45 84 L 41 84 L 43 66 L 36 82 L 33 80 L 38 63 C 36 60, 35 56, 37 53 C 39 54, 40 56, 39 58 Z"/>
+        </svg>
+        <span class="brand-lockup">
+          <span class="brand-wordmark">Fawnfell<span class="brand-dot" aria-hidden="true">.</span></span>
+          <span class="brand-sub" aria-hidden="true">Independent Studio</span>
+        </span>
+      </a>
+      <nav aria-label="주 메뉴">
+        <ul class="nav-links">
+          <li><a href="/ko/">스튜디오</a></li>
+          <li><a href="/products/ko/">제품 목록</a></li>
+          <li><a href="/articles/ko/" aria-current="page">개발 일지</a></li>
+        </ul>
+      </nav>
+      <div class="lang-picker">
+        <button type="button" class="lang-btn" popovertarget="lang-menu" aria-label="언어 선택">
+          <span aria-hidden="true">🌐</span><span>한국어</span><span aria-hidden="true">▾</span>
+        </button>
+        <div id="lang-menu" class="lang-menu" popover="auto" aria-label="언어 선택">
+          <a href="/articles/slow-orbit-no-subscription-j2000-focus-timer/" hreflang="en" data-set-lang="en">English</a>
+          <a href="/articles/ja/slow-orbit-no-subscription-j2000-focus-timer/" hreflang="ja" data-set-lang="ja">日本語</a>
+          <a href="/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/" hreflang="ko" data-set-lang="ko" aria-current="page">한국어</a>
+          <a href="/articles/zh-tw/slow-orbit-no-subscription-j2000-focus-timer/" hreflang="zh-Hant" data-set-lang="zh-Hant">繁體中文</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="wrap">
+    <nav class="breadcrumb" aria-label="탐색 경로">
+      <ol>
+        <li><a href="/ko/">스튜디오</a></li>
+        <li><a href="/articles/ko/">개발 일지</a></li>
+        <li aria-current="page">Slow Orbit 설계 노트</li>
+      </ol>
+    </nav>
+
+    <article class="article-prose">
+      <header>
+        <p class="eyebrow">개발 일지 #04 · Slow Orbit × 고요한 집중 설계</p>
+        <h1>연속 기록도 구독도 없앤 이유: 12,000+ 실제 J2000 밤하늘과 9척 무료 건조 포모도로 『Slow Orbit』 설계기</h1>
+        <p class="article-meta">2026-12-22 · Fawnfell 인디 스튜디오 · 읽는 시간 약 4분</p>
+      </header>
+
+      <p class="lead">밤늦게 책상에 앉아 집중 앱을 켰는데, 가장 먼저 보이는 화면이 “연속 기록이 끊겼습니다”라는 경고나 연 $30–$60 구독 결제창이라면 공부를 시작하기도 전에 기운이 빠집니다. 우리가 <strong>Slow Orbit</strong>을 만들며 세운 원칙은 정반대였습니다. <strong>연속 기록 벌점 없음, 월 구독 없음, 12,000개 이상의 실제 J2000 천체 성표, 그리고 9척의 함선을 모두 무료로 건조할 수 있는 구조</strong>입니다.</p>
+
+      <h2>왜 연속 기록과 구독은 깊은 몰입을 방해할까요?</h2>
+      <p>집중 타이머는 책상 한쪽에 조용히 켜 두는 도구여야 합니다. 시험 기간이나 야근 때문에 하루 쉬었다고 14일 기록을 0으로 돌려버리는 스트릭 시스템은 습관을 돕기보다 죄책감을 키웁니다. 게다가 오프라인 기기 안에서 돌아가는 타이머에 매달 구독료를 내는 구조도 오래 곁에 둘 도구와는 어울리지 않습니다.</p>
+      <p>Slow Orbit에서는 핵심 루프 전체가 영구 무료입니다. 25분·45분 집중 항해, 기원 I 내태양계 7개 목적지, 기본 사운드 2종(<em>Hull Hum</em>과 <em>Viewport Rain</em> — 듀얼 믹싱 및 잠금 화면 재생 포함), 무제한 도크 슬롯을 그대로 쓸 수 있습니다. 며칠 쉬었다 돌아와도 기록은 지워지지 않고 함선이 조용히 기다립니다.</p>
+
+      <blockquote class="so-quote">
+        “집중 타이머는 사람을 재촉하는 독촉장이 아니라 고요한 방이어야 합니다. 화요일을 쉬었다고 함선이 녹슬지 않습니다. 다음 조용한 밤에 돌아와 그대로 출항하면 됩니다.”
+        <cite>— Fawnfell 스튜디오 · Slow Orbit 아키텍처 노트</cite>
+      </blockquote>
+
+      <h2>12,000+ 실제 J2000 별을 배터리와 OLED 부담 없이 그리는 방법</h2>
+      <p>Slow Orbit의 창밖 별빛은 무작위로 찍은 배경 점이 아닙니다. <a href="https://github.com/astronexus/HYG-Database" target="_blank" rel="noopener noreferrer"><strong>HYG v4.2</strong></a>(<a href="https://www.cosmos.esa.int/web/hipparcos" target="_blank" rel="noopener noreferrer">ESA Hipparcos / Tycho SP-1200</a> 측성 데이터 기반)와 <a href="https://github.com/mattiaverga/OpenNGC" target="_blank" rel="noopener noreferrer"><strong>OpenNGC</strong></a> 성표의 실제 천구 좌표에 NASA·ESA/Hubble 퍼블릭 도메인 천체 텍스처를 결합했습니다. 달 궤도와 화성부터 토성, 프록시마, 오리온, 폴라리스까지 24개 목적지마다 실제 관측 시점의 밤하늘이 펼쳐집니다.</p>
+      <p>45분 동안 책상 위에 켜 두어도 기기에 무리가 가지 않도록 내부 엔진을 단단히 다듬었습니다.</p>
+      <ul>
+        <li><strong>2단계 심박 타이머 (20Hz → 1Hz)</strong>: 항해 중에는 시스템 시계에 고정된 20Hz로 오차 없이 흐르고, 도크에 정박하면 자동으로 <strong>1Hz</strong>로 낮춰 대기 중 CPU 깨움 횟수를 약 <strong>95% 줄였습니다</strong>.</li>
+        <li><strong>블러 없는 UI와 자동 OLED 딥딤</strong>: GPU 전력을 많이 쓰는 실시간 블러를 배제했습니다. 순항 중 조작이 없으면 화면이 자동으로 깊게 어두워져 야간 자습 시 눈부심과 OLED 번인을 예방합니다.</li>
+        <li><strong>선택형 잠금 화면 백그라운드 오디오</strong>: <code>UIBackgroundModes = audio</code> 재생은 믹서 하단 스위치로 원할 때만 켤 수 있으며, 꺼 두면 앱을 벗어날 때 즉시 오디오를 멈춰 배터리를 아낍니다.</li>
+      </ul>
+
+      <div class="shot-rail" style="grid-template-columns: repeat(2, minmax(0, 260px));" role="region" aria-label="Slow Orbit 조종실 순항 및 도크 화면" tabindex="0">
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/slow-orbit/03_cockpit_cruise.webp" alt="Slow Orbit 조종실 순항 화면: 실제 J2000 밤하늘과 행성이 흐르는 집중 항해" width="540" height="1169" loading="lazy" decoding="async">
+          </div>
+          <figcaption>조종실 순항: 블러 없는 OLED 친화 UI 너머로 12,000+ 실제 J2000 밤하늘이 흐릅니다.</figcaption>
+        </figure>
+        <figure class="shot-card">
+          <div class="phone-frame">
+            <img src="/assets/screenshots/slow-orbit/01_drydock.webp" alt="Slow Orbit 궤도 도크 화면: 집중 항해에서 모은 자재로 9척 함선 무료 건조" width="540" height="1169" loading="lazy" decoding="async">
+          </div>
+          <figcaption>궤도 도크: 집중을 마치고 돌아온 자재로 9척의 우주선을 모두 무료로 건조합니다.</figcaption>
+        </figure>
+      </div>
+
+      <h2>9척 함선을 전부 무료 건조로 둔 이유와 $9.99 패스의 진짜 가치</h2>
+      <p>실기기 테스트 중 중요한 원칙을 하나 세웠습니다. 토성이나 오리온으로 날아가고 싶어 $9.99 패스를 결제했는데 몇 주간 배를 만들어야 갈 수 있다면 구매 직후의 기대가 무너집니다. 반대로 후반 함선을 유료 벽 뒤에 가두면 꾸준히 집중하는 무료 사용자의 장기 목표가 사라집니다.</p>
+      <p>그래서 함선 건조와 유료 풍경·음향·채집 효율을 완전히 분리했습니다.</p>
+      <ul>
+        <li><strong>함선 건조 100% 무료</strong>: 초기 함선을 포함한 기원 I–IV 9척 전 함선(건조 가능 8척)은 유료 잠금 없이 무료로 건조할 수 있으며 정박 슬롯도 무제한입니다. 내태양계 전초 기지에서 9종 자재를 모두 얻을 수 있어 막힘이 없습니다.</li>
+        <li><strong>일회성 구매는 풍경·사운드·효율을 즉시 확장</strong>: <strong>선실 사운드스케이프 팩($3.99 일회성)</strong>은 나머지 13종 프리미엄 루프를 엽니다(환경음 10 + 오리지널 음악 5 = 총 15종). <strong>심우주 평생 패스($9.99 일회성)</strong>는 결제 즉시 <strong>24개 실제 목적지 전체</strong>, <strong>4개 기원 도크 배경 전체</strong>(산업·야간·궤도 링·공중 도크), <strong>약 2–3배 고산출 채집 구역</strong>(8척 완공 기준 약 150–180일 → 90–120일로 단축), 15종 전체 사운드와 향후 확장을 모두 열어 줍니다.</li>
+      </ul>
+
+      <h2>일반 포모도로·백색소음 앱과 무엇이 다른가요?</h2>
+      <div class="table-wrapper" role="region" aria-labelledby="tbl-so-compare-ko" tabindex="0">
+        <table>
+          <caption id="tbl-so-compare-ko">Slow Orbit vs. 구독형 집중 앱 및 단순 백색소음 앱 비교</caption>
+          <thead>
+            <tr>
+              <th>비교 항목</th>
+              <th>Slow Orbit</th>
+              <th>구독형 집중 앱</th>
+              <th>단순 백색소음 앱</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>과금 구조</th>
+              <td data-label="Slow Orbit"><strong>$0 영구 무료</strong> · 선택 일회성 $3.99 / $9.99</td>
+              <td data-label="구독형 집중 앱">연간 $30–$60 정기 구독</td>
+              <td data-label="단순 백색소음 앱">광고 포함 또는 연 $20–$40</td>
+            </tr>
+            <tr>
+              <th>쉬는 날 처리</th>
+              <td data-label="Slow Orbit"><strong>연속 기록 벌점 0</strong> · 함대가 그대로 대기</td>
+              <td data-label="구독형 집중 앱">스트릭 초기화 · 압박 알림</td>
+              <td data-label="단순 백색소음 앱">진행 루프 없음</td>
+            </tr>
+            <tr>
+              <th>천문·시각 요소</th>
+              <td data-label="Slow Orbit"><strong>12,000+ 실제 J2000 별</strong> (HYG v4.2 / OpenNGC) · 24개 목적지</td>
+              <td data-label="구독형 집중 앱">고정 일러스트 · 일반 애니메이션</td>
+              <td data-label="단순 백색소음 앱">정적 배경 또는 오디오 전용</td>
+            </tr>
+            <tr>
+              <th>장기 성취</th>
+              <td data-label="Slow Orbit"><strong>9척 전 함선 무료 건조</strong> · 4개 기원 · 무제한 슬롯</td>
+              <td data-label="구독형 집중 앱">배지 또는 유료 스킨 위주</td>
+              <td data-label="단순 백색소음 앱">없음</td>
+            </tr>
+            <tr>
+              <th>저전력·프라이버시</th>
+              <td data-label="Slow Orbit"><strong>1Hz 대기</strong> · OLED 딥딤 · 100% 오프라인 · 개인 iCloud 동기화</td>
+              <td data-label="구독형 집중 앱">계정 필수 · 분석 추적 SDK</td>
+              <td data-label="단순 백색소음 앱">광고 SDK 포함 다수</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section id="faq">
+        <h2>자주 묻는 질문</h2>
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>왜 Slow Orbit은 연속 기록(스트릭)과 월 구독을 없앴나요?</summary>
+            <p>바쁜 날 하루 쉬었다고 몇 주간의 기록이 초기화되는 압박과, 25분 타이머를 쓰기 위해 매년 $30–$60을 내는 구조는 고요한 몰입과 맞지 않습니다. Slow Orbit은 핵심 집중과 9척 함선 건조를 영구 무료로 열고, 선택 업그레이드도 $3.99 / $9.99 일회성 구매로만 구성했습니다.</p>
+          </details>
+          <details name="faq">
+            <summary>12,000개 이상의 실제 별을 그리면 배터리 소모나 OLED 번인이 심하지 않나요?</summary>
+            <p>항해 중에는 20Hz, 도크 대기 중에는 1Hz로 자동 전환하는 2단계 타이머(대기 CPU 깨움 약 95% 절감), 블러 없는 UI, 자동 OLED 딥딤 모드를 함께 적용했습니다. 잠금 화면 백그라운드 오디오도 사용자가 직접 켜고 끌 수 있습니다.</p>
+          </details>
+          <details name="faq">
+            <summary>9척의 함선 중에 유료 패스를 사야만 건조할 수 있는 배가 있나요?</summary>
+            <p>아니요. 초기 함선을 포함한 기원 I–IV 9척(건조 가능 8척)은 모두 무료로 건조할 수 있고 정박 슬롯도 무제한입니다. $9.99 심우주 평생 패스는 24개 목적지, 4개 기원 도크 배경, 15종 사운드, 약 2–3배 고산출 채집 구역을 즉시 해금합니다.</p>
+          </details>
+          <details name="faq">
+            <summary>앱을 설치하기 전에 브라우저에서 바로 체험해 볼 수 있나요?</summary>
+            <p>네. 무료 웹 체험판에서 회원가입 없이 1분 체험 프리셋, 핵심 집중 타이머, 기원 I 내태양계 항로, 실제 J2000 밤하늘을 바로 실행해 보실 수 있습니다.</p>
+          </details>
+        </div>
+      </section>
+
+      <aside class="article-cta-box">
+        <h2>브라우저에서 1분간 궤도 비행을 체험해 보세요</h2>
+        <p>설치도 회원가입도 필요 없습니다. 실제 J2000 밤하늘과 기원 I 항로, 궤도 도크를 무료로 바로 실행할 수 있습니다.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/products/slow-orbit/demo/?lang=ko">무료 웹 체험판 실행</a>
+          <a class="btn" href="/products/slow-orbit/ko/">Slow Orbit 자세히 보기</a>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Fawnfell</span>
+      <span><a href="/ko/">스튜디오</a> · <a href="/products/ko/">제품 목록</a> · <a href="/articles/ko/">개발 일지</a> · <a href="/support/ko/">고객 지원</a> · <a href="/privacy/ko/">개인정보처리방침</a> · <a href="mailto:fawnfell@gmail.com">fawnfell@gmail.com</a></span>
+    </div>
+  </footer>
+</body>
+</html>
