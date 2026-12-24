@@ -1814,23 +1814,120 @@ Fawnfell is an independent software studio crafting offline-first learning appli
               Browse Products
               hello@fawnfell.com
 
-What We Build
+Flagship Products
 
-Apps & Games
+Available Now · iOS
 
-Language & Narrative Works
+EN · JA · KO · ZH-Hant
 
-Story-driven learning apps and hand-crafted visual novels built to run offline on mobile and desktop.
+Executive Reborn
 
-View Products
+58-episode offline business English RPG teaching 1,397 workplace phrases from TSL 1.2 and NGSL 1.2, with reaction-latency FSRS-6 review and offline episode audio. Free Episodes 1–3 preview; $17.99 one-time unlock ($0/year subscription).
 
-Focus & Ambient
+              Explore Executive Reborn
+              Free Preview (EP1–3)
+              App Store
+
+iOS · Launching Soon
+
+Web Demo Live
 
 Slow Orbit
 
-A quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships, dual-track cabin soundscapes, and zero subscriptions.
+Quiet orbital Pomodoro focus timer featuring 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track cabin soundscapes, OLED deep-dim, and zero subscriptions.
 
-Explore Slow Orbit
+              Explore Slow Orbit
+              Try Web Demo
+
+How Do Fawnfell Apps Compare?
+
+Both Fawnfell apps are offline-first, ad-free, and built on open scientific standards with $0/year subscription fees. Executive Reborn focuses on business English retention through narrative play, while Slow Orbit supports deep, guilt-free focus sessions beneath a real J2000 star sky.
+
+Fawnfell Flagship Product Comparison (Specifications & Pricing)
+
+Specification
+
+Executive Reborn
+
+Slow Orbit
+
+Core Focus
+
+TOEIC® & business English RPG (58 episodes, 1,397 workplace phrases)
+
+Orbital Pomodoro focus timer (24 destinations, 9 free starships, 15 soundscapes)
+
+Open Standards & Data
+
+TSL 1.2 + NGSL 1.2 wordlists (CC BY-SA 4.0) & reaction-latency FSRS-6
+
+HYG v4.2 + OpenNGC J2000 catalogue (12,000+ real stars) & 1 Hz idle clock
+
+Pricing & Subscriptions
+
+Free EP1–3 preview + $17.99 one-time unlock ($0/year subscription)
+
+Free forever; optional $3.99 sound pack / $9.99 lifetime pass ($0/year)
+
+Offline & Privacy
+
+100% offline study & audio; 0 ads, 0 tracking, 0 accounts
+
+100% offline timer; 0 ads, 0 tracking, optional personal iCloud sync
+
+Platform & Languages
+
+iOS (App Store live); EN · JA · KO · ZH-Hant
+
+iOS (launching soon) + Web demo; EN · JA · KO · ZH-Hant
+
+Selected Devlog & Engineering Notes
+
+Devlog #04 · Slow Orbit
+
+Why We Cut Streaks & Subscriptions
+
+How 12,000+ real J2000 stars run at 1 Hz idle with OLED deep-dim, and why all 9 starships remain free to build.
+
+Read Note
+
+Devlog #01 · Executive Reborn
+
+Why Flashcard Apps Fail in 3 Weeks
+
+Replacing 4 manual rating buttons with reaction-latency FSRS-6 scheduling grounded in workplace dialogue.
+
+Read Note
+
+Devlog #02 · Visual Craft
+
+The Day Marshal the Akita Lost His Tail
+
+A candid note on framing bugs, visual polish, and removing chocolates from Valentine's Day backgrounds.
+
+Read Note
+
+Browse all Devlog articles →
+
+Why We Build Offline-First Software
+
+“Software you rely on every day should respect your quiet attention: open standards you can verify, one-time pricing you can understand, zero tracking, and zero streak anxiety.”
+
+— Fawnfell Studio · Open wordlist documentation: CC BY-SA 4.0 Licenses · App Store
+
+Frequently Asked Questions
+
+Do Fawnfell apps require subscriptions or accounts?
+
+No. Neither Executive Reborn nor Slow Orbit requires account registration or recurring subscriptions ($0/year). Executive Reborn includes a free 3-episode preview with a single $17.99 one-time unlock for all 58 episodes. Slow Orbit is free forever for core focus sessions and all 9 starships, with optional one-time unlocks ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass).
+
+Do they work completely offline without ads or tracking?
+
+Yes. Both apps are built offline-first with 0 ad SDKs and 0 cross-app tracking. All study progress, audio playback, and focus records stay on your device (with optional personal iCloud Key-Value sync in Slow Orbit).
+
+Which languages and platforms are supported?
+
+Executive Reborn and Slow Orbit support 4 languages: English, Japanese, Korean, and Traditional Chinese. Executive Reborn is available now on iOS via the App Store, and Slow Orbit is launching soon on iOS with a live Web demo available in your browser.
 
 
 --- FILE: ja/index.html (https://fawnfell.com/ja/) ---
@@ -1863,23 +1960,128 @@ Fawnfell（フォーンフェル）は、オフライン完結型の語学アプ
 
               プロダクト一覧を見る
 
-制作領域
+主力プロダクト
 
-Apps & Games
+配信中 · iOS
 
-語学学習アプリ・物語ゲーム
+EN · JA · KO · ZH-Hant
 
-社会人向けビジネス英語RPG『Executive Reborn』をはじめ、オフラインでじっくり楽しめる作品を開発しています。
+Executive Reborn
 
-プロダクトを選ぶ
+TSL 1.2 / NGSL 1.2 に基づく全58話・1,397語の職場表現を収録したビジネス英語RPG。反応速度駆動の FSRS-6 復習とオフライン音声に対応。第1〜3話無料試読、全58話3,000円買い切り（年額0円）。
 
-集中タイマー・環境音
+              詳細を見る
+              無料試読（第1〜3話）
+              App Store
+
+iOS · 公開準備中
+
+無料Webデモ
 
 Slow Orbit
 
-12,000以上の実在J2000恒星、全24の天体目的地、全9隻の無料艦船建造と2トラック船内環境音を備えた、サブスク不要の宇宙ポモドーロ集中タイマー。
+12,000以上の実在J2000恒星、全24の天体目的地、全9隻の無料艦船建造と15種の2トラック船内環境音、OLED深暗モードを備えた、サブスク不要の宇宙ポモドーロ集中タイマー。
 
-Slow Orbit を見る
+              Slow Orbit を見る
+              Webデモを試す
+
+Fawnfell のアプリはどう違う？
+
+どちらのアプリも広告ゼロ・サブスク年額0円・オフライン優先設計です。『Executive Reborn』は物語体験と科学的復習でビジネス英語の定着を支え、『Slow Orbit』は連続記録の焦りがない静かな集中時間をつくります。
+
+Fawnfell 主力アプリ仕様・料金比較表
+
+比較項目
+
+Executive Reborn
+
+Slow Orbit
+
+主な用途
+
+TOEIC®・ビジネス英語RPG（全58話・1,397表現）
+
+宇宙ポモドーロ集中タイマー（24天体・全9隻・15種環境音）
+
+採用標準・データ
+
+TSL 1.2 + NGSL 1.2 語彙（CC BY-SA 4.0）＆反応速度 FSRS-6
+
+HYG v4.2 + OpenNGC J2000（12,000+実在恒星）＆待機1Hz制御
+
+料金・サブスク
+
+第1〜3話無料 + 全58話 3,000円買い切り（年額0円）
+
+基本無料 + 任意 $3.99 / $9.99 買い切り（年額0円）
+
+オフライン・プライバシー
+
+完全オフライン学習＆音声、広告0・追跡0・登録不要
+
+完全オフライン動作、広告0・追跡0・任意iCloud同期
+
+対応環境・言語
+
+iOS（配信中） / EN・JA・KO・ZH-Hant
+
+iOS（公開準備中）＋Webデモ / EN・JA・KO・ZH-Hant
+
+ピックアップ開発日記・設計ノート
+
+Devlog #04 · Slow Orbit
+
+連続記録もサブスクも捨てた理由
+
+12,000+実在J2000星空を待機1Hz＆OLED深暗で動かす工夫と、全9隻を無料建造に残した設計判断。
+
+記事を読む
+
+Devlog #03 · TOEIC® 学習
+
+TSL 1.2 × 物語 vs 単語帳・Anki
+
+なぜ TOEIC® 単語帳は三日坊主で終わるのか。職場ストーリー学習と自己採点不要の比較データ。
+
+記事を読む
+
+Devlog #01 · FSRS-6
+
+なぜ単語アプリは3週間で止まる？
+
+4択の自己採点ボタンを捨て、回答速度だけで忘却曲線を調整する FSRS-6 実装記録。
+
+記事を読む
+
+Devlog #02 · 美術・品質管理
+
+秋田犬のしっぽとバレンタイン背景
+
+画枠トラブルの修正記録と、バレンタイン背景からチョコを消した小さなこだわり。
+
+記事を読む
+
+すべての開発日記を見る →
+
+オフライン・買い切りにこだわる理由
+
+「毎日そばに置く道具こそ、静かな集中を守るべきです。検証できるオープンデータ、分かりやすい買い切り価格、広告や連続記録の焦りゼロを大切にしています。」
+
+— Fawnfell Studio · 語彙ライセンス：CC BY-SA 4.0 · App Store
+
+よくある質問（FAQ）
+
+サブスクリプションやアカウント登録は必要ですか？
+
+いいえ。Executive Reborn も Slow Orbit も、会員登録や定期課金（年額0円）は一切ありません。Executive Reborn は第1〜3話を無料で試読でき、全58話は3,000円の買い切りです。Slow Orbit は基本タイマーと全9隻の艦船建造がずっと無料で、追加サウンド（$3.99）と深宇宙パス（$9.99）も買い切りです。
+
+広告やトラッキングなしで完全オフライン利用できますか？
+
+はい。両アプリとも広告SDKゼロ・アプリ間トラッキングゼロのオフライン設計です。学習進捗や再生音声、集中記録は端末内に保存されます（Slow Orbit は任意の個人 iCloud 同期に対応）。
+
+対応プラットフォームと言語を教えてください。
+
+どちらも英語・日本語・韓国語・繁体字中国語の4言語に対応しています。Executive Reborn は iOS（App Store）で配信中、Slow Orbit は iOS 配信準備中でブラウザ版の無料Webデモを公開しています。
 
 
 --- FILE: ko/index.html (https://fawnfell.com/ko/) ---
@@ -1912,23 +2114,112 @@ Fawnfell은 오프라인 중심 학습 앱과 고요한 집중 타이머를 제�
 
               제품 둘러보기
 
-스튜디오 영역
+주요 제품
 
-Apps & Games
+출시 중 · iOS
 
-어학 학습 앱 & 내러티브 게임
+EN · JA · KO · ZH-Hant
 
-비즈니스 영어 스토리 RPG 『Executive Reborn』을 비롯한 오프라인 친화형 학습·스토리 작품을 만듭니다.
+Executive Reborn
 
-제품 선택하기
+TSL 1.2 · NGSL 1.2 기반 58화 오피스 스토리와 1,397개 비즈니스 영어 표현, 반응 속도 FSRS-6 복습, 오프라인 음성을 담은 토익(TOEIC®) RPG. 1–3화 무료 체험, 전체 ₩29,000 일회성 구매(연 구독료 0원).
 
-집중 타이머 · 환경음
+              제품 자세히 보기
+              무료 체험 (1–3화)
+              App Store
+
+iOS · 출시 준비 중
+
+무료 웹 데모
 
 Slow Orbit
 
-12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 듀얼 트랙 선실 사운드를 담은 구독 없는 우주 궤도 포모도로 집중 타이머.
+12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 15종 듀얼 트랙 선실 사운드, OLED 딥 딤을 담은 구독 없는 우주 궤도 포모도로 집중 타이머.
 
-Slow Orbit 보기
+              Slow Orbit 보기
+              웹 데모 체험
+
+Fawnfell 앱은 무엇이 다른가요?
+
+두 제품 모두 광고 없음, 구독료 연 0원, 오프라인 우선 설계를 따릅니다. 『Executive Reborn』은 스토리와 과학적 복습으로 비즈니스 영어를 익히게 돕고, 『Slow Orbit』은 연속 기록 스트레스 없는 깊은 몰입 시간을 제공합니다.
+
+Fawnfell 주요 제품 사양 및 가격 비교
+
+항목
+
+Executive Reborn
+
+Slow Orbit
+
+핵심 기능
+
+토익(TOEIC®)·비즈니스 영어 RPG (58화 · 1,397표현)
+
+우주 궤도 포모도로 타이머 (24천체 · 9척 함선 · 15사운드)
+
+공개 표준 · 데이터
+
+TSL 1.2 + NGSL 1.2 어휘 (CC BY-SA 4.0) · FSRS-6
+
+HYG v4.2 + OpenNGC J2000 (12,000+ 실제 별) · 대기 1Hz
+
+가격 · 구독
+
+1–3화 무료 + 전체 ₩29,000 일회성 구매 (연 0원)
+
+영구 무료 + 선택형 $3.99 / $9.99 일회성 구매 (연 0원)
+
+오프라인 · 개인정보
+
+완전 오프라인 학습/음성, 광고 0 · 추적 0 · 가입 불필요
+
+완전 오프라인 타이머, 광고 0 · 추적 0 · 선택형 iCloud 동기화
+
+플랫폼 · 언어
+
+iOS (출시 중) / EN · JA · KO · ZH-Hant
+
+iOS (출시 준비 중) + 웹 데모 / EN · JA · KO · ZH-Hant
+
+추천 개발 일지 · 설계 노트
+
+Devlog #04 · Slow Orbit
+
+연속 기록과 구독을 없앤 이유
+
+12,000+ 실제 J2000 밤하늘을 대기 1Hz·OLED 딥 딤으로 구현하고 9척 함선을 모두 무료로 남긴 설계 기록.
+
+글 읽기
+
+Devlog #03 · 토익(TOEIC®)
+
+TSL 1.2 × 스토리 vs 단어장·Anki
+
+토익 영단어가 늘 작심삼일로 끝나는 이유와 오피스 스토리·반응 속도 복습의 비교 분석.
+
+글 읽기
+
+전체 개발 일지 보기 →
+
+오프라인과 일회성 구매를 지키는 이유
+
+“매일 사용하는 도구일수록 조용한 집중을 지켜야 합니다. 검증 가능한 공개 데이터, 투명한 일회성 가격, 광고와 연속 기록 압박 제로를 약속합니다.”
+
+— Fawnfell Studio · 공개 어휘 라이선스: CC BY-SA 4.0 · App Store
+
+자주 묻는 질문 (FAQ)
+
+구독이나 회원가입이 필요한가요?
+
+아니요. Executive Reborn과 Slow Orbit 모두 회원가입이나 정기 구독(연 0원)이 없습니다. Executive Reborn은 1–3화를 무료로 체험한 뒤 전체 58화를 ₩29,000 일회성 구매로 해제할 수 있습니다. Slow Orbit은 핵심 타이머와 9척 함선 건조가 영구 무료이며, 사운드 팩($3.99)과 심우주 패스($9.99) 역시 일회성 구매입니다.
+
+광고나 추적 없이 완전 오프라인으로 쓸 수 있나요?
+
+네. 두 앱 모두 광고 SDK 0개, 앱 간 추적 0개의 오프라인 우선 설계입니다. 학습 기록과 음성 재생, 집중 데이터는 기기 안에 저장되며 Slow Orbit은 선택형 개인 iCloud 동기화를 지원합니다.
+
+지원하는 언어와 플랫폼은 무엇인가요?
+
+두 제품 모두 영어·일본어·한국어·번체 중국어 4개 언어를 지원합니다. Executive Reborn은 현재 iOS App Store에서 이용 가능하며, Slow Orbit은 iOS 출시 준비 중으로 브라우저 무료 웹 데모를 제공하고 있습니다.
 
 
 --- FILE: privacy/index.html (https://fawnfell.com/privacy/) ---
@@ -9999,21 +10290,126 @@ Fawnfell 是一間獨立軟體工作室，打造離線優先的語言學習應�
 
               瀏覽全部產品
 
-開發方向
+主力產品
 
-Apps & Games
+已上架 · iOS
 
-語言學習與敘事遊戲
+EN · JA · KO · ZH-Hant
 
-涵蓋《Executive Reborn》等離線沉浸式商務英語應用，專注於沒有壓迫感的長期學習體驗。
+Executive Reborn
 
-選擇產品
+基於 TSL 1.2 / NGSL 1.2 詞表打造的全 58 集職場商務英語 RPG，收錄 1,397 個高頻表達、反應速度 FSRS-6 複習與離線音訊。第 1–3 集免費試玩，全 58 集 NT$590 一次買斷（年費 0 元）。
 
-專注計時與聲景
+              查看產品詳情
+              免費試讀（第 1–3 集）
+              App Store
+
+iOS · 即將推出
+
+Web 免費試玩
 
 Slow Orbit
 
-收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、全 9 艘免費建造飛船與雙軌艙室聲景的靜謐軌道番茄鐘計時器，零訂閱、零廣告。
+收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、全 9 艘免費建造飛船與 15 組雙軌艙室聲景的靜謐軌道番茄鐘計時器，支援 OLED 深暗保護，零訂閱、零廣告。
 
-查看 Slow Orbit
+              查看 Slow Orbit
+              線上試玩 Demo
+
+Fawnfell 旗下應用有何不同？
+
+兩款產品皆堅持離線優先、0 廣告與年費 0 元訂閱制。《Executive Reborn》以職場劇情與科學複習幫助多益單字長期留存；《Slow Orbit》則用真實 J2000 星空陪伴沒有斷簽焦慮的深度專注。
+
+Fawnfell 主力產品規格與價格對照表
+
+比較項目
+
+Executive Reborn
+
+Slow Orbit
+
+核心定位
+
+多益（TOEIC®）商務英語劇情 RPG（58 集・1,397 表達）
+
+真實星空軌道番茄鐘（24 天體・全 9 艘飛船・15 聲景）
+
+公開標準與數據
+
+TSL 1.2 + NGSL 1.2 詞表（CC BY-SA 4.0）＆ FSRS-6
+
+HYG v4.2 + OpenNGC J2000（12,000+ 真實恆星）＆待機 1Hz
+
+價格與訂閱制
+
+第 1–3 集免費 + NT$590 一次買斷（年費 0 元）
+
+永久免費 + 選購 $3.99 / $9.99 一次買斷（年費 0 元）
+
+離線與隱私
+
+100% 離線學習與音訊，0 廣告・0 追蹤・免註冊
+
+100% 離線計時，0 廣告・0 追蹤・選用個人 iCloud 同步
+
+平台與語系
+
+iOS（已上架） / EN・JA・KO・ZH-Hant
+
+iOS（即將推出）＋Web 試玩 / EN・JA・KO・ZH-Hant
+
+精選開發日誌與設計筆記
+
+Devlog #04 · Slow Orbit
+
+為什麼砍掉斷簽與訂閱
+
+12,000+ 顆真實 J2000 星空如何以待機 1Hz 與 OLED 深暗運行，以及全 9 艘船維持免費建造的取捨。
+
+閱讀文章
+
+Devlog #03 · 多益（TOEIC®）
+
+TSL 1.2 × 職場劇情 vs 單字書與 Anki
+
+為什麼傳統多益單字總是背不下去？實測比較故事語境記憶與單字卡。
+
+閱讀文章
+
+Devlog #01 · FSRS-6
+
+為什麼背單字 App 撐不過 3 週？
+
+砍掉 4 個自評按鈕，改用反應速度驅動 FSRS-6 遺忘曲線的開發實錄。
+
+閱讀文章
+
+Devlog #02 · 美術細節
+
+秋田犬的尾巴與情人節巧克力
+
+紀錄一次畫框裁切修復，以及為什麼從情人節背景中刪掉了巧克力。
+
+閱讀文章
+
+瀏覽全部開發日誌 →
+
+為什麼堅持離線優先與買斷制
+
+「每天陪你工作的工具，應該尊重你的安靜專注：可驗證的公開標準、透明的一次買斷價格、零廣告追蹤，以及沒有斷簽懲罰的安心感。」
+
+— Fawnfell Studio · 公開詞表授權：CC BY-SA 4.0 · App Store
+
+常見問題（FAQ）
+
+Fawnfell 的應用需要訂閱或註冊帳號嗎？
+
+不需要。《Executive Reborn》與《Slow Orbit 慢軌》皆無需註冊帳號，且訂閱費年費 0 元。《Executive Reborn》提供第 1–3 集免費試玩，全 58 集採 NT$590 一次買斷；《Slow Orbit》核心計時與全 9 艘飛船建造永久免費，選購聲景包（$3.99）與深空通行證（$9.99）同樣為一次買斷。
+
+是否支援完全離線使用且沒有廣告與追蹤？
+
+是的。兩款應用皆採離線優先架構，0 廣告 SDK、0 跨 App 追蹤。所有學習進度、離線音訊與專注紀錄皆留存在你的裝置本機（《Slow Orbit》另支援選用個人 iCloud 同步）。
+
+支援哪些語言與平台？
+
+兩款產品皆支援英文、日文、韓文與繁體中文 4 種語言。《Executive Reborn》已於 iOS App Store 上架；《Slow Orbit》即將登陸 iOS，目前可直接於瀏覽器體驗免費 Web 試玩版。
 

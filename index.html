@@ -18,11 +18,100 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Fawnfell",
-    "url": "https://fawnfell.com/",
-    "email": "hello@fawnfell.com",
-    "description": "Independent software studio building offline-first language learning apps (Executive Reborn) and quiet focus companions (Slow Orbit) with zero ads and zero cross-app tracking."
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Fawnfell",
+        "url": "https://fawnfell.com/",
+        "email": "hello@fawnfell.com",
+        "description": "Independent software studio building offline-first language learning apps (Executive Reborn) and quiet focus companions (Slow Orbit) with zero ads and zero cross-app tracking."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Executive Reborn",
+        "operatingSystem": "iOS",
+        "applicationCategory": "EducationalApplication",
+        "url": "https://fawnfell.com/products/executive-reborn/",
+        "downloadUrl": "https://apps.apple.com/app/executive-reborn/id6839580697",
+        "description": "58-episode offline business English narrative RPG with 1,397 workplace phrases from TSL 1.2 and NGSL 1.2, reaction-latency FSRS-6 review, and offline episode audio.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Preview (Episodes 1–3)",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Full Game Unlock (All 58 Episodes, One-Time Purchase)",
+            "price": "17.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Slow Orbit",
+        "operatingSystem": "iOS, Web",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://fawnfell.com/products/slow-orbit/",
+        "description": "Quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars (HYG v4.2 and OpenNGC), 24 celestial destinations, 9 free-to-build starships, 15 dual-track soundscapes, and zero subscriptions.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Slow Orbit (Free Forever)",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Cabin Soundscape Pack",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "Deep Space Lifetime Pass",
+            "price": "9.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do Fawnfell apps require subscriptions or accounts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Neither Executive Reborn nor Slow Orbit requires account registration or recurring subscriptions ($0/year). Executive Reborn includes a free 3-episode preview with a single $17.99 one-time unlock for all 58 episodes. Slow Orbit is free forever for core focus sessions and all 9 starships, with optional one-time unlocks ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do they work completely offline without ads or tracking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Both apps are built offline-first with 0 ad SDKs and 0 cross-app tracking. All study progress, audio playback, and focus records stay on your device (with optional personal iCloud Key-Value sync in Slow Orbit)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which languages and platforms are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Executive Reborn and Slow Orbit support 4 languages: English, Japanese, Korean, and Traditional Chinese. Executive Reborn is available now on iOS via the App Store, and Slow Orbit is launching soon on iOS with a live Web demo available in your browser."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <!-- Open Graph & Twitter Card -->
@@ -106,24 +195,134 @@
 
     <div class="wrap main-body">
       <section aria-labelledby="pillars-heading">
-        <h2 id="pillars-heading">What We Build</h2>
+        <h2 id="pillars-heading">Flagship Products</h2>
         <div class="grid-cards">
           <article class="card">
             <div>
-              <span class="tag">Apps &amp; Games</span>
-              <h3>Language &amp; Narrative Works</h3>
+              <span class="tag">Available Now · iOS</span>
+              <span class="tag">EN · JA · KO · ZH-Hant</span>
+              <h3>Executive Reborn</h3>
             </div>
-            <p>Story-driven learning apps and hand-crafted visual novels built to run offline on mobile and desktop.</p>
-            <div><a class="btn" href="/products/">View Products</a></div>
+            <p>58-episode offline business English RPG teaching 1,397 workplace phrases from TSL 1.2 and NGSL 1.2, with reaction-latency FSRS-6 review and offline episode audio. Free Episodes 1–3 preview; $17.99 one-time unlock ($0/year subscription).</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/products/executive-reborn/">Explore Executive Reborn</a>
+              <a class="btn" href="/products/executive-reborn/preview/">Free Preview (EP1–3)</a>
+              <a class="btn" href="https://apps.apple.com/app/executive-reborn/id6839580697" target="_blank" rel="noopener">App Store</a>
+            </div>
           </article>
           <article class="card">
             <div>
-              <span class="tag">Focus &amp; Ambient</span>
+              <span class="tag">iOS · Launching Soon</span>
+              <span class="tag">Web Demo Live</span>
               <h3>Slow Orbit</h3>
             </div>
-            <p>A quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships, dual-track cabin soundscapes, and zero subscriptions.</p>
-            <div><a class="btn" href="/products/slow-orbit/">Explore Slow Orbit</a></div>
+            <p>Quiet orbital Pomodoro focus timer featuring 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track cabin soundscapes, OLED deep-dim, and zero subscriptions.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/products/slow-orbit/">Explore Slow Orbit</a>
+              <a class="btn" href="/products/slow-orbit/demo/?lang=en" rel="nofollow">Try Web Demo</a>
+            </div>
           </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="compare-heading">
+        <h2 id="compare-heading">How Do Fawnfell Apps Compare?</h2>
+        <p>Both Fawnfell apps are offline-first, ad-free, and built on open scientific standards with $0/year subscription fees. Executive Reborn focuses on business English retention through narrative play, while Slow Orbit supports deep, guilt-free focus sessions beneath a real J2000 star sky.</p>
+        <div class="table-wrapper">
+          <table>
+            <caption>Fawnfell Flagship Product Comparison (Specifications &amp; Pricing)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Specification</th>
+                <th scope="col">Executive Reborn</th>
+                <th scope="col">Slow Orbit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Core Focus</th>
+                <td data-label="Executive Reborn">TOEIC® &amp; business English RPG (58 episodes, 1,397 workplace phrases)</td>
+                <td data-label="Slow Orbit">Orbital Pomodoro focus timer (24 destinations, 9 free starships, 15 soundscapes)</td>
+              </tr>
+              <tr>
+                <th scope="row">Open Standards &amp; Data</th>
+                <td data-label="Executive Reborn">TSL 1.2 + NGSL 1.2 wordlists (<a href="/products/executive-reborn/licenses/">CC BY-SA 4.0</a>) &amp; reaction-latency FSRS-6</td>
+                <td data-label="Slow Orbit">HYG v4.2 + OpenNGC J2000 catalogue (12,000+ real stars) &amp; 1 Hz idle clock</td>
+              </tr>
+              <tr>
+                <th scope="row">Pricing &amp; Subscriptions</th>
+                <td data-label="Executive Reborn">Free EP1–3 preview + $17.99 one-time unlock ($0/year subscription)</td>
+                <td data-label="Slow Orbit">Free forever; optional $3.99 sound pack / $9.99 lifetime pass ($0/year)</td>
+              </tr>
+              <tr>
+                <th scope="row">Offline &amp; Privacy</th>
+                <td data-label="Executive Reborn">100% offline study &amp; audio; 0 ads, 0 tracking, 0 accounts</td>
+                <td data-label="Slow Orbit">100% offline timer; 0 ads, 0 tracking, optional personal iCloud sync</td>
+              </tr>
+              <tr>
+                <th scope="row">Platform &amp; Languages</th>
+                <td data-label="Executive Reborn">iOS (App Store live); EN · JA · KO · ZH-Hant</td>
+                <td data-label="Slow Orbit">iOS (launching soon) + Web demo; EN · JA · KO · ZH-Hant</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="devlog-heading">
+        <h2 id="devlog-heading">Selected Devlog &amp; Engineering Notes</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <div>
+              <span class="tag">Devlog #04 · Slow Orbit</span>
+              <h3>Why We Cut Streaks &amp; Subscriptions</h3>
+            </div>
+            <p>How 12,000+ real J2000 stars run at 1 Hz idle with OLED deep-dim, and why all 9 starships remain free to build.</p>
+            <div><a class="btn" href="/articles/slow-orbit-no-subscription-j2000-focus-timer/">Read Note</a></div>
+          </article>
+          <article class="card">
+            <div>
+              <span class="tag">Devlog #01 · Executive Reborn</span>
+              <h3>Why Flashcard Apps Fail in 3 Weeks</h3>
+            </div>
+            <p>Replacing 4 manual rating buttons with reaction-latency FSRS-6 scheduling grounded in workplace dialogue.</p>
+            <div><a class="btn" href="/articles/why-flashcard-apps-fail-latency-fsrs/">Read Note</a></div>
+          </article>
+          <article class="card">
+            <div>
+              <span class="tag">Devlog #02 · Visual Craft</span>
+              <h3>The Day Marshal the Akita Lost His Tail</h3>
+            </div>
+            <p>A candid note on framing bugs, visual polish, and removing chocolates from Valentine's Day backgrounds.</p>
+            <div><a class="btn" href="/articles/akita-marshal-tail-and-valentine-chocolate/">Read Note</a></div>
+          </article>
+        </div>
+        <p><a href="/articles/">Browse all Devlog articles →</a></p>
+      </section>
+
+      <section aria-labelledby="philosophy-heading">
+        <h2 id="philosophy-heading">Why We Build Offline-First Software</h2>
+        <blockquote class="quote-box">
+          <p>“Software you rely on every day should respect your quiet attention: open standards you can verify, one-time pricing you can understand, zero tracking, and zero streak anxiety.”</p>
+          <cite>— Fawnfell Studio · Open wordlist documentation: <a href="/products/executive-reborn/licenses/">CC BY-SA 4.0 Licenses</a> · <a href="https://apps.apple.com/app/executive-reborn/id6839580697" target="_blank" rel="noopener">App Store</a></cite>
+        </blockquote>
+      </section>
+
+      <section aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Do Fawnfell apps require subscriptions or accounts?</summary>
+            <p>No. Neither Executive Reborn nor Slow Orbit requires account registration or recurring subscriptions ($0/year). Executive Reborn includes a free 3-episode preview with a single $17.99 one-time unlock for all 58 episodes. Slow Orbit is free forever for core focus sessions and all 9 starships, with optional one-time unlocks ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass).</p>
+          </details>
+          <details>
+            <summary>Do they work completely offline without ads or tracking?</summary>
+            <p>Yes. Both apps are built offline-first with 0 ad SDKs and 0 cross-app tracking. All study progress, audio playback, and focus records stay on your device (with optional personal iCloud Key-Value sync in Slow Orbit).</p>
+          </details>
+          <details>
+            <summary>Which languages and platforms are supported?</summary>
+            <p>Executive Reborn and Slow Orbit support 4 languages: English, Japanese, Korean, and Traditional Chinese. Executive Reborn is available now on iOS via the App Store, and Slow Orbit is launching soon on iOS with a live Web demo available in your browser.</p>
+          </details>
         </div>
       </section>
     </div>

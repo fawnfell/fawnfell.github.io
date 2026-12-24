@@ -18,11 +18,100 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Fawnfell",
-    "url": "https://fawnfell.com/ko/",
-    "email": "hello@fawnfell.com",
-    "description": "오프라인 우선 어학 학습 앱 『Executive Reborn』과 고요한 우주 궤도 집중 타이머 『Slow Orbit』를 만드는 독립 소프트웨어 스튜디오."
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Fawnfell",
+        "url": "https://fawnfell.com/ko/",
+        "email": "hello@fawnfell.com",
+        "description": "오프라인 우선 어학 학습 앱 『Executive Reborn』과 고요한 우주 궤도 집중 타이머 『Slow Orbit』를 만드는 독립 소프트웨어 스튜디오."
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Executive Reborn",
+        "operatingSystem": "iOS",
+        "applicationCategory": "EducationalApplication",
+        "url": "https://fawnfell.com/products/executive-reborn/ko/",
+        "downloadUrl": "https://apps.apple.com/app/executive-reborn/id6839580697",
+        "description": "TSL 1.2 · NGSL 1.2 기반 58화 오피스 스토리와 1,397개 비즈니스 영어 표현, 반응 속도 FSRS-6 복습, 오프라인 음성을 담은 토익(TOEIC®) 학습 RPG.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "무료 체험 (1–3화)",
+            "price": "0",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "전체 58화 일회성 구매",
+            "price": "29000",
+            "priceCurrency": "KRW",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Slow Orbit",
+        "operatingSystem": "iOS, Web",
+        "applicationCategory": "ProductivityApplication",
+        "url": "https://fawnfell.com/products/slow-orbit/ko/",
+        "description": "12,000개 이상의 실제 J2000 별빛(HYG v4.2 · OpenNGC), 24개 천체 목적지, 9척 무료 함선 건조와 15종 듀얼 트랙 선실 사운드를 담은 구독 없는 우주 궤도 포모도로 집중 타이머.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Slow Orbit (영구 무료)",
+            "price": "0",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "선실 사운드스케이프 팩",
+            "price": "3.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          },
+          {
+            "@type": "Offer",
+            "name": "심우주 평생 패스",
+            "price": "9.99",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "구독이나 회원가입이 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. Executive Reborn과 Slow Orbit 모두 회원가입이나 정기 구독(연 0원)이 없습니다. Executive Reborn은 1–3화를 무료로 체험한 뒤 전체 58화를 ₩29,000 일회성 구매로 해제할 수 있습니다. Slow Orbit은 핵심 타이머와 9척 함선 건조가 영구 무료이며, 사운드 팩($3.99)과 심우주 패스($9.99) 역시 일회성 구매입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "광고나 추적 없이 완전 오프라인으로 쓸 수 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "네. 두 앱 모두 광고 SDK 0개, 앱 간 추적 0개의 오프라인 우선 설계입니다. 학습 기록과 음성 재생, 집중 데이터는 기기 안에 저장되며 Slow Orbit은 선택형 개인 iCloud 동기화를 지원합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "지원하는 언어와 플랫폼은 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "두 제품 모두 영어·일본어·한국어·번체 중국어 4개 언어를 지원합니다. Executive Reborn은 현재 iOS App Store에서 이용 가능하며, Slow Orbit은 iOS 출시 준비 중으로 브라우저 무료 웹 데모를 제공하고 있습니다."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
   <!-- Open Graph & Twitter Card -->
@@ -105,24 +194,126 @@
 
     <div class="wrap main-body">
       <section aria-labelledby="ko-pillars">
-        <h2 id="ko-pillars">스튜디오 영역</h2>
+        <h2 id="ko-pillars">주요 제품</h2>
         <div class="grid-cards">
           <article class="card">
             <div>
-              <span class="tag">Apps &amp; Games</span>
-              <h3>어학 학습 앱 &amp; 내러티브 게임</h3>
+              <span class="tag">출시 중 · iOS</span>
+              <span class="tag">EN · JA · KO · ZH-Hant</span>
+              <h3>Executive Reborn</h3>
             </div>
-            <p>비즈니스 영어 스토리 RPG 『Executive Reborn』을 비롯한 오프라인 친화형 학습·스토리 작품을 만듭니다.</p>
-            <div><a class="btn" href="/products/ko/">제품 선택하기</a></div>
+            <p>TSL 1.2 · NGSL 1.2 기반 58화 오피스 스토리와 1,397개 비즈니스 영어 표현, 반응 속도 FSRS-6 복습, 오프라인 음성을 담은 토익(TOEIC®) RPG. 1–3화 무료 체험, 전체 ₩29,000 일회성 구매(연 구독료 0원).</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/products/executive-reborn/ko/">제품 자세히 보기</a>
+              <a class="btn" href="/products/executive-reborn/ko/preview/">무료 체험 (1–3화)</a>
+              <a class="btn" href="https://apps.apple.com/app/executive-reborn/id6839580697" target="_blank" rel="noopener">App Store</a>
+            </div>
           </article>
           <article class="card">
             <div>
-              <span class="tag">집중 타이머 · 환경음</span>
+              <span class="tag">iOS · 출시 준비 중</span>
+              <span class="tag">무료 웹 데모</span>
               <h3>Slow Orbit</h3>
             </div>
-            <p>12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 듀얼 트랙 선실 사운드를 담은 구독 없는 우주 궤도 포모도로 집중 타이머.</p>
-            <div><a class="btn" href="/products/slow-orbit/ko/">Slow Orbit 보기</a></div>
+            <p>12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 15종 듀얼 트랙 선실 사운드, OLED 딥 딤을 담은 구독 없는 우주 궤도 포모도로 집중 타이머.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="/products/slow-orbit/ko/">Slow Orbit 보기</a>
+              <a class="btn" href="/products/slow-orbit/demo/?lang=ko" rel="nofollow">웹 데모 체험</a>
+            </div>
           </article>
+        </div>
+      </section>
+
+      <section aria-labelledby="ko-compare">
+        <h2 id="ko-compare">Fawnfell 앱은 무엇이 다른가요?</h2>
+        <p>두 제품 모두 광고 없음, 구독료 연 0원, 오프라인 우선 설계를 따릅니다. 『Executive Reborn』은 스토리와 과학적 복습으로 비즈니스 영어를 익히게 돕고, 『Slow Orbit』은 연속 기록 스트레스 없는 깊은 몰입 시간을 제공합니다.</p>
+        <div class="table-wrapper">
+          <table>
+            <caption>Fawnfell 주요 제품 사양 및 가격 비교</caption>
+            <thead>
+              <tr>
+                <th scope="col">항목</th>
+                <th scope="col">Executive Reborn</th>
+                <th scope="col">Slow Orbit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">핵심 기능</th>
+                <td data-label="Executive Reborn">토익(TOEIC®)·비즈니스 영어 RPG (58화 · 1,397표현)</td>
+                <td data-label="Slow Orbit">우주 궤도 포모도로 타이머 (24천체 · 9척 함선 · 15사운드)</td>
+              </tr>
+              <tr>
+                <th scope="row">공개 표준 · 데이터</th>
+                <td data-label="Executive Reborn">TSL 1.2 + NGSL 1.2 어휘 (<a href="/products/executive-reborn/licenses/">CC BY-SA 4.0</a>) · FSRS-6</td>
+                <td data-label="Slow Orbit">HYG v4.2 + OpenNGC J2000 (12,000+ 실제 별) · 대기 1Hz</td>
+              </tr>
+              <tr>
+                <th scope="row">가격 · 구독</th>
+                <td data-label="Executive Reborn">1–3화 무료 + 전체 ₩29,000 일회성 구매 (연 0원)</td>
+                <td data-label="Slow Orbit">영구 무료 + 선택형 $3.99 / $9.99 일회성 구매 (연 0원)</td>
+              </tr>
+              <tr>
+                <th scope="row">오프라인 · 개인정보</th>
+                <td data-label="Executive Reborn">완전 오프라인 학습/음성, 광고 0 · 추적 0 · 가입 불필요</td>
+                <td data-label="Slow Orbit">완전 오프라인 타이머, 광고 0 · 추적 0 · 선택형 iCloud 동기화</td>
+              </tr>
+              <tr>
+                <th scope="row">플랫폼 · 언어</th>
+                <td data-label="Executive Reborn">iOS (출시 중) / EN · JA · KO · ZH-Hant</td>
+                <td data-label="Slow Orbit">iOS (출시 준비 중) + 웹 데모 / EN · JA · KO · ZH-Hant</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="ko-devlog">
+        <h2 id="ko-devlog">추천 개발 일지 · 설계 노트</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <div>
+              <span class="tag">Devlog #04 · Slow Orbit</span>
+              <h3>연속 기록과 구독을 없앤 이유</h3>
+            </div>
+            <p>12,000+ 실제 J2000 밤하늘을 대기 1Hz·OLED 딥 딤으로 구현하고 9척 함선을 모두 무료로 남긴 설계 기록.</p>
+            <div><a class="btn" href="/articles/ko/slow-orbit-no-subscription-j2000-focus-timer/">글 읽기</a></div>
+          </article>
+          <article class="card">
+            <div>
+              <span class="tag">Devlog #03 · 토익(TOEIC®)</span>
+              <h3>TSL 1.2 × 스토리 vs 단어장·Anki</h3>
+            </div>
+            <p>토익 영단어가 늘 작심삼일로 끝나는 이유와 오피스 스토리·반응 속도 복습의 비교 분석.</p>
+            <div><a class="btn" href="/articles/ko/toeic-vocabulary-tsl-story-vs-anki/">글 읽기</a></div>
+          </article>
+        </div>
+        <p><a href="/articles/ko/">전체 개발 일지 보기 →</a></p>
+      </section>
+
+      <section aria-labelledby="ko-philosophy">
+        <h2 id="ko-philosophy">오프라인과 일회성 구매를 지키는 이유</h2>
+        <blockquote class="quote-box">
+          <p>“매일 사용하는 도구일수록 조용한 집중을 지켜야 합니다. 검증 가능한 공개 데이터, 투명한 일회성 가격, 광고와 연속 기록 압박 제로를 약속합니다.”</p>
+          <cite>— Fawnfell Studio · 공개 어휘 라이선스: <a href="/products/executive-reborn/licenses/">CC BY-SA 4.0</a> · <a href="https://apps.apple.com/app/executive-reborn/id6839580697" target="_blank" rel="noopener">App Store</a></cite>
+        </blockquote>
+      </section>
+
+      <section aria-labelledby="ko-faq">
+        <h2 id="ko-faq">자주 묻는 질문 (FAQ)</h2>
+        <div class="faq-list">
+          <details>
+            <summary>구독이나 회원가입이 필요한가요?</summary>
+            <p>아니요. Executive Reborn과 Slow Orbit 모두 회원가입이나 정기 구독(연 0원)이 없습니다. Executive Reborn은 1–3화를 무료로 체험한 뒤 전체 58화를 ₩29,000 일회성 구매로 해제할 수 있습니다. Slow Orbit은 핵심 타이머와 9척 함선 건조가 영구 무료이며, 사운드 팩($3.99)과 심우주 패스($9.99) 역시 일회성 구매입니다.</p>
+          </details>
+          <details>
+            <summary>광고나 추적 없이 완전 오프라인으로 쓸 수 있나요?</summary>
+            <p>네. 두 앱 모두 광고 SDK 0개, 앱 간 추적 0개의 오프라인 우선 설계입니다. 학습 기록과 음성 재생, 집중 데이터는 기기 안에 저장되며 Slow Orbit은 선택형 개인 iCloud 동기화를 지원합니다.</p>
+          </details>
+          <details>
+            <summary>지원하는 언어와 플랫폼은 무엇인가요?</summary>
+            <p>두 제품 모두 영어·일본어·한국어·번체 중국어 4개 언어를 지원합니다. Executive Reborn은 현재 iOS App Store에서 이용 가능하며, Slow Orbit은 iOS 출시 준비 중으로 브라우저 무료 웹 데모를 제공하고 있습니다.</p>
+          </details>
         </div>
       </section>
     </div>
