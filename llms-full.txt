@@ -1812,7 +1812,7 @@ Fawnfell — Calm, Durable Software & Story Worlds
 Fawnfell is an independent software studio crafting offline-first learning applications and quiet focus companions. We design compact, self-contained products without bloat, dark patterns, or unnecessary noise.
 
               Browse Products
-              fawnfell@gmail.com
+              hello@fawnfell.com
 
 What We Build
 
@@ -6730,7 +6730,7 @@ If the App's data practices change, we will update this policy before the change
 
 6. Contact
 
-Questions or privacy requests: fawnfell@gmail.com
+Questions or privacy requests: privacy@fawnfell.com
 
 Executive Reborn — プライバシーポリシー（日本語）
 
@@ -6758,7 +6758,7 @@ Executive Reborn（以下「本アプリ」）は、Fawnfell が提供するビ�
 
 5. お問い合わせ
 
-fawnfell@gmail.com
+privacy@fawnfell.com
 
 
 --- FILE: products/executive-reborn/support/index.html (https://fawnfell.com/products/executive-reborn/support/) ---
@@ -6785,7 +6785,7 @@ App Support · サポート
 
 Executive Reborn — Support & Help
 
-Need help with Executive Reborn on iOS? Restore purchases in one tap inside the app, review subscription management steps below, or reach Fawnfell directly at fawnfell@gmail.com.
+Need help with Executive Reborn on iOS? Restore purchases in one tap inside the app, review subscription management steps below, or reach Fawnfell directly at support@fawnfell.com.
 
         Email Support
         Privacy Policy
@@ -6804,7 +6804,7 @@ Purchase the Standard or Deluxe Lifetime plan inside the app, then open iOS Sett
 
 日本語サポート・購入の復元方法について
 
-機種変更や再インストール時は、アプリ内の「ME」タブから「サブスクリプションと復元」を開き、「購入を復元」をタップしてください。ご不明点は fawnfell@gmail.com までお送りください。
+機種変更や再インストール時は、アプリ内の「ME」タブから「サブスクリプションと復元」を開き、「購入を復元」をタップしてください。ご不明点は support@fawnfell.com までお送りください。
 
 
 --- FILE: products/executive-reborn/zh-tw/index.html (https://fawnfell.com/products/executive-reborn/zh-tw/) ---
@@ -9322,7 +9322,7 @@ If the App's data practices change, we will update this policy before the change
 
 6. Contact
 
-Questions or privacy requests: fawnfell@gmail.com
+Questions or privacy requests: privacy@fawnfell.com
 
 Slow Orbit — プライバシーポリシー（日本語）
 
@@ -9352,7 +9352,7 @@ Slow Orbit（以下「本アプリ」）は、Fawnfell が提供する軌道フ�
 
 6. お問い合わせ
 
-ご質問やプライバシーに関するご請求は fawnfell@gmail.com までご連絡ください。
+ご質問やプライバシーに関するご請求は privacy@fawnfell.com までご連絡ください。
 
 
 --- FILE: products/slow-orbit/support/index.html (https://fawnfell.com/products/slow-orbit/support/) ---
@@ -9379,7 +9379,7 @@ App Support · サポート
 
 Slow Orbit — Support & Help
 
-Need help with Slow Orbit? Try the Web demo first, use Restore Purchases inside the app to recover your unlocks, or email Fawnfell directly at fawnfell@gmail.com.
+Need help with Slow Orbit? Try the Web demo first, use Restore Purchases inside the app to recover your unlocks, or email Fawnfell directly at support@fawnfell.com.
 
         Email Support
         Try Web Demo
@@ -9428,9 +9428,9 @@ Web 体験版と iOS 完全版の違いは何ですか？
 
 Web 体験版はブラウザで直接体験でき、インストールは不要です。1 分試飛プリセットを含むコアの集中タイマー、紀元 I 内太陽系航路、12,000 以上の実在する J2000 恒星を搭載しています。iOS 完全版（App Store 配信準備中）では、任意のロック画面バックグラウンド再生、OLED 自動ディープディムモード、iPhone・iPad 間の個人 iCloud キー値同期、さらに全 24 目的地・全 4 紀元ドック背景・約 2〜3 倍の高産出採取域・全 15 音源を解放する 2 種類の買い切り課金が加わります。
 
-Still need help? Email fawnfell@gmail.com with your device model, iOS version, and a short description of the issue.
+Still need help? Email support@fawnfell.com with your device model, iOS version, and a short description of the issue.
 
-解決しない場合は、端末の機種、iOS のバージョン、問題の内容を添えて fawnfell@gmail.com までご連絡ください。
+解決しない場合は、端末の機種、iOS のバージョン、問題の内容を添えて support@fawnfell.com までご連絡ください。
 
 
 --- FILE: products/slow-orbit/zh-tw/index.html (https://fawnfell.com/products/slow-orbit/zh-tw/) ---
@@ -9791,7 +9791,7 @@ Support Center
 
 Choose a Product for Support
 
-Select the app you need help with below. You can also reach Fawnfell directly at fawnfell@gmail.com.
+Select the app you need help with below. You can also reach Fawnfell directly at support@fawnfell.com.
 
 Available Now · iOS
 
@@ -9842,7 +9842,7 @@ Independent Studio
 
 サポート対象のプロダクトを選択
 
-お困りのアプリをお選びください。直接のお問い合わせは fawnfell@gmail.com までお送りください。
+お困りのアプリをお選びください。直接のお問い合わせは support@fawnfell.com までお送りください。
 
 配信中 · iOS
 
@@ -9893,7 +9893,7 @@ Independent Studio
 
 지원이 필요한 제품 선택
 
-도움이 필요한 앱을 아래에서 선택해 주세요. 직접 문의는 fawnfell@gmail.com으로 보내실 수 있습니다.
+도움이 필요한 앱을 아래에서 선택해 주세요. 직접 문의는 support@fawnfell.com으로 보내실 수 있습니다.
 
 출시 완료 · iOS
 
@@ -9944,7 +9944,7 @@ Independent Studio
 
 選擇需要技術支援的產品
 
-請先選擇您要查詢的應用程式；如需直接聯繫，歡迎寄信至 fawnfell@gmail.com。
+請先選擇您要查詢的應用程式；如需直接聯繫，歡迎寄信至 support@fawnfell.com。
 
 已上架 · iOS
 

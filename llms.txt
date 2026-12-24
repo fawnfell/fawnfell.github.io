@@ -15,7 +15,7 @@ Fawnfell ships two offline-first, ad-free iOS apps across English, Japanese, Kor
 - [Slow Orbit — 실제 밤하늘과 백색소음 포모도로](https://fawnfell.com/products/slow-orbit/ko/): 구독 없는 우주 포모도로 타이머 Slow Orbit. 12,000+ 실제 J2000 별, 24개 목적지, 9척 무료 건조, 15종 듀얼 사운드, OLED 딥딤과 iCloud 동기화.
 - [Slow Orbit — 真實星空與白噪音番茄鐘計時器](https://fawnfell.com/products/slow-orbit/zh-tw/): 零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。
 - [Slow Orbit — Privacy Policy](https://fawnfell.com/products/slow-orbit/privacy/): Bilingual English and Japanese privacy policy for Slow Orbit by Fawnfell. Focus records stay on-device (and optionally sync via your personal iCloud on Apple devices), with no account, no ads or tracking, and RevenueCat used only to verify anonymous purchase history.
-- [Slow Orbit — Support & Help](https://fawnfell.com/products/slow-orbit/support/): Official support for Slow Orbit by Fawnfell: restore purchases, one-time unlocks, language switching, lock-screen audio, Web demo vs. iOS differences, and support at fawnfell@gmail.com.
+- [Slow Orbit — Support & Help](https://fawnfell.com/products/slow-orbit/support/): Official support for Slow Orbit by Fawnfell: restore purchases, one-time unlocks, language switching, lock-screen audio, Web demo vs. iOS differences, and support at support@fawnfell.com.
 
 ## Executive Reborn
 
@@ -28,7 +28,7 @@ Fawnfell ships two offline-first, ad-free iOS apps across English, Japanese, Kor
 - [Executive Reborn — 邊追職場懸疑劇邊練商務英語](https://fawnfell.com/products/executive-reborn/zh-tw/): Fawnfell《Executive Reborn》以多益（TOEIC®）專項詞表 TSL 1.2 為基礎，收錄 1,397 條商務片語、58 集離線職場劇情與無按鈕疲勞 FSRS-6 記憶引擎。
 - [Executive Reborn 課程架構與免費試讀（第 1–3 集全文）](https://fawnfell.com/products/executive-reborn/zh-tw/preview/): 免安裝線上試讀《Executive Reborn》正篇第 1–3 集：含董事會與全員大會聽力逐字稿（英繁雙語）、13 篇職場閱讀文件與 72 條商務核心詞彙。
 - [Executive Reborn — Privacy Policy](https://fawnfell.com/products/executive-reborn/privacy/): Bilingual English and Japanese privacy policy for Executive Reborn by Fawnfell. Local-first learning progress, Apple App Store / RevenueCat receipt handling, and zero ad tracking.
-- [Executive Reborn — Support & Help](https://fawnfell.com/products/executive-reborn/support/): Official support page for Executive Reborn by Fawnfell. How to restore purchases, manage subscriptions, switch languages, and contact support at fawnfell@gmail.com.
+- [Executive Reborn — Support & Help](https://fawnfell.com/products/executive-reborn/support/): Official support page for Executive Reborn by Fawnfell. How to restore purchases, manage subscriptions, switch languages, and contact support at support@fawnfell.com.
 
 ## Engineering & Design Devlog
 
