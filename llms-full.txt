@@ -471,10 +471,11 @@ $0 ずっと無料・任意買い切り $3.99／$9.99
 
 はい。無料のWeb体験版から、1分試飛プリセットを含む基本の集中タイマー、紀元I内太陽系航路、実在J2000星空をアカウント登録なしですぐにお試しいただけます。
 
-ブラウザで 1 分間の試験航行を体験
+App Store でダウンロード、またはブラウザで 1 分間試飛
 
-インストール・アカウント登録不要。実在J2000星空と紀元Iの航路、軌道ドックをそのまま試せます。
+『Slow Orbit』は App Store で無料配信中（アカウント不要・広告なし・サブスクなし）。インストール不要の Web 体験版でも実在 J2000 星空と紀元 I 航路をすぐ試せます。
 
+App Store でダウンロード
           Web 体験版を試す（無料）
           Slow Orbit の詳細を見る
 
@@ -881,10 +882,11 @@ $0 영구 무료 · 선택 일회성 $3.99 / $9.99
 
 네. 무료 웹 체험판에서 회원가입 없이 1분 체험 프리셋, 핵심 집중 타이머, 기원 I 내태양계 항로, 실제 J2000 밤하늘을 바로 실행해 보실 수 있습니다.
 
-브라우저에서 1분간 궤도 비행을 체험해 보세요
+App Store에서 다운로드하거나 브라우저에서 1분간 체험해 보세요
 
-설치도 회원가입도 필요 없습니다. 실제 J2000 밤하늘과 기원 I 항로, 궤도 도크를 무료로 바로 실행할 수 있습니다.
+Slow Orbit은 현재 App Store에서 무료로 다운로드할 수 있으며(회원가입·광고·구독 없음), 설치 없이 브라우저에서 실제 J2000 밤하늘과 기원 I 항로를 먼저 실행해 볼 수도 있습니다.
 
+App Store에서 다운로드
           무료 웹 체험판 실행
           Slow Orbit 자세히 보기
 
@@ -1147,10 +1149,11 @@ Can I try Slow Orbit right now without installing anything?
 
 Yes. The free Web demo runs directly in your browser with the core focus timer, a 1-minute preview preset, Era I inner-solar routes, and the real J2000 star sky, with no account required.
 
-Take a 1-Minute Orbit in Your Browser
+Download on iOS or Take a 1-Minute Orbit in Your Browser
 
-Try the real J2000 star sky, Era I inner-solar routes, and orbital drydock free in your browser—zero sign-up, zero ads.
+Slow Orbit: Space Focus Timer is out now on the Apple App Store (free download, zero ads, zero subscriptions), or try the real J2000 star sky and Era I routes right now in your browser.
 
+Download on App Store
           Try Free Web Demo
           Explore Slow Orbit
 
@@ -1558,10 +1561,11 @@ $0 永久免費 · 選購一次買斷 $3.99／$9.99
 
 可以。透過免費 Web 試玩版即可在瀏覽器直接體驗 1 分鐘試飛、核心專注計時、紀元 I 內太陽系航線與真實 J2000 星空，完全免註冊。
 
-在瀏覽器展開一場 1 分鐘軌道試飛
+立即於 App Store 下載，或在瀏覽器展開 1 分鐘試飛
 
-免安裝、免註冊帳號，直接體驗真實 J2000 星空、紀元 I 內太陽系航線與零號乾船塢。
+《Slow Orbit 慢軌》現已於 Apple App Store 免費上架（免註冊、零廣告、零訂閱）；您亦可免安裝直接在瀏覽器試飛真實 J2000 星空與紀元 I 航線。
 
+前往 App Store 下載
           免費線上試玩
           查看 Slow Orbit 詳情
 
@@ -1818,6 +1822,18 @@ Flagship Products
 
 Available Now · iOS
 
+Web Demo Live
+
+Slow Orbit
+
+Quiet orbital Pomodoro focus timer featuring 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track cabin soundscapes, OLED deep-dim, and zero subscriptions.
+
+              Explore Slow Orbit
+              App Store
+              Try Web Demo
+
+Available Now · iOS
+
 EN · JA · KO · ZH-Hant
 
 Executive Reborn
@@ -1827,17 +1843,6 @@ Executive Reborn
               Explore Executive Reborn
               Free Preview (EP1–3)
               App Store
-
-iOS · Launching Soon
-
-Web Demo Live
-
-Slow Orbit
-
-Quiet orbital Pomodoro focus timer featuring 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track cabin soundscapes, OLED deep-dim, and zero subscriptions.
-
-              Explore Slow Orbit
-              Try Web Demo
 
 How Do Fawnfell Apps Compare?
 
@@ -1879,7 +1884,7 @@ Platform & Languages
 
 iOS (App Store live); EN · JA · KO · ZH-Hant
 
-iOS (launching soon) + Web demo; EN · JA · KO · ZH-Hant
+iOS (App Store live) + Web demo; EN · JA · KO · ZH-Hant
 
 Selected Devlog & Engineering Notes
 
@@ -1927,7 +1932,7 @@ Yes. Both apps are built offline-first with 0 ad SDKs and 0 cross-app tracking. 
 
 Which languages and platforms are supported?
 
-Executive Reborn and Slow Orbit support 4 languages: English, Japanese, Korean, and Traditional Chinese. Executive Reborn is available now on iOS via the App Store, and Slow Orbit is launching soon on iOS with a live Web demo available in your browser.
+Executive Reborn and Slow Orbit support 4 languages: English, Japanese, Korean, and Traditional Chinese. Both apps are available now on iOS via the Apple App Store, and Slow Orbit also includes a live Web demo in your browser.
 
 
 --- FILE: ja/index.html (https://fawnfell.com/ja/) ---
@@ -1964,6 +1969,18 @@ Fawnfell（フォーンフェル）は、オフライン完結型の語学アプ
 
 配信中 · iOS
 
+無料Webデモ
+
+Slow Orbit
+
+12,000以上の実在J2000恒星、全24の天体目的地、全9隻の無料艦船建造と15種の2トラック船内環境音、OLED深暗モードを備えた、サブスク不要の宇宙ポモドーロ集中タイマー。
+
+              Slow Orbit を見る
+              App Store
+              Webデモを試す
+
+配信中 · iOS
+
 EN · JA · KO · ZH-Hant
 
 Executive Reborn
@@ -1973,17 +1990,6 @@ TSL 1.2 / NGSL 1.2 に基づく全58話・1,397語の職場表現を収録した
               詳細を見る
               無料試読（第1〜3話）
               App Store
-
-iOS · 公開準備中
-
-無料Webデモ
-
-Slow Orbit
-
-12,000以上の実在J2000恒星、全24の天体目的地、全9隻の無料艦船建造と15種の2トラック船内環境音、OLED深暗モードを備えた、サブスク不要の宇宙ポモドーロ集中タイマー。
-
-              Slow Orbit を見る
-              Webデモを試す
 
 Fawnfell のアプリはどう違う？
 
@@ -2025,7 +2031,7 @@ HYG v4.2 + OpenNGC J2000（12,000+実在恒星）＆待機1Hz制御
 
 iOS（配信中） / EN・JA・KO・ZH-Hant
 
-iOS（公開準備中）＋Webデモ / EN・JA・KO・ZH-Hant
+iOS（配信中）＋Webデモ / EN・JA・KO・ZH-Hant
 
 ピックアップ開発日記・設計ノート
 
@@ -2081,7 +2087,7 @@ Devlog #02 · 美術・品質管理
 
 対応プラットフォームと言語を教えてください。
 
-どちらも英語・日本語・韓国語・繁体字中国語の4言語に対応しています。Executive Reborn は iOS（App Store）で配信中、Slow Orbit は iOS 配信準備中でブラウザ版の無料Webデモを公開しています。
+どちらも英語・日本語・韓国語・繁体字中国語の4言語に対応しています。Executive Reborn・Slow Orbit ともに iOS（Apple App Store）で配信中で、Slow Orbit はブラウザ版の無料Webデモも公開しています。
 
 
 --- FILE: ko/index.html (https://fawnfell.com/ko/) ---
@@ -2118,6 +2124,18 @@ Fawnfell은 오프라인 중심 학습 앱과 고요한 집중 타이머를 제�
 
 출시 중 · iOS
 
+무료 웹 데모
+
+Slow Orbit
+
+12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 15종 듀얼 트랙 선실 사운드, OLED 딥 딤을 담은 구독 없는 우주 궤도 포모도로 집중 타이머.
+
+              Slow Orbit 보기
+              App Store
+              웹 데모 체험
+
+출시 중 · iOS
+
 EN · JA · KO · ZH-Hant
 
 Executive Reborn
@@ -2127,17 +2145,6 @@ TSL 1.2 · NGSL 1.2 기반 58화 오피스 스토리와 1,397개 비즈니스 �
               제품 자세히 보기
               무료 체험 (1–3화)
               App Store
-
-iOS · 출시 준비 중
-
-무료 웹 데모
-
-Slow Orbit
-
-12,000개 이상의 실제 J2000 별빛, 24개 천체 목적지, 9척 무료 함선 건조와 15종 듀얼 트랙 선실 사운드, OLED 딥 딤을 담은 구독 없는 우주 궤도 포모도로 집중 타이머.
-
-              Slow Orbit 보기
-              웹 데모 체험
 
 Fawnfell 앱은 무엇이 다른가요?
 
@@ -2179,7 +2186,7 @@ HYG v4.2 + OpenNGC J2000 (12,000+ 실제 별) · 대기 1Hz
 
 iOS (출시 중) / EN · JA · KO · ZH-Hant
 
-iOS (출시 준비 중) + 웹 데모 / EN · JA · KO · ZH-Hant
+iOS (출시 중) + 웹 데모 / EN · JA · KO · ZH-Hant
 
 추천 개발 일지 · 설계 노트
 
@@ -2219,7 +2226,7 @@ TSL 1.2 × 스토리 vs 단어장·Anki
 
 지원하는 언어와 플랫폼은 무엇인가요?
 
-두 제품 모두 영어·일본어·한국어·번체 중국어 4개 언어를 지원합니다. Executive Reborn은 현재 iOS App Store에서 이용 가능하며, Slow Orbit은 iOS 출시 준비 중으로 브라우저 무료 웹 데모를 제공하고 있습니다.
+두 제품 모두 영어·일본어·한국어·번체 중국어 4개 언어를 지원합니다. Executive Reborn과 Slow Orbit 모두 현재 iOS App Store에서 이용 가능하며, Slow Orbit은 브라우저 무료 웹 데모도 함께 제공합니다.
 
 
 --- FILE: privacy/index.html (https://fawnfell.com/privacy/) ---
@@ -2252,17 +2259,6 @@ Fawnfell apps are built local-first with zero ads, zero cross-app ad tracking, a
 
 Available Now · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-Bilingual privacy policy covering local-first learning progress, optional Apple / RevenueCat purchase validation, and zero ad tracking.
-
-            Executive Reborn Privacy
-            Product Page
-
-iOS · Launching Soon
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -2270,6 +2266,17 @@ Slow Orbit
 Bilingual privacy policy covering on-device focus records, zero account or ads, and anonymous RevenueCat purchase history checks.
 
             Slow Orbit Privacy
+            Product Page
+
+Available Now · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+Bilingual privacy policy covering local-first learning progress, optional Apple / RevenueCat purchase validation, and zero ad tracking.
+
+            Executive Reborn Privacy
             Product Page
 
 
@@ -2303,17 +2310,6 @@ Fawnfell のアプリは端末内保存を基本とし、広告・クロスア�
 
 配信中 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-学習記録の端末内保存、Apple / RevenueCat による購入確認、広告トラッキングなしのプライバシーポリシー（英・日）。
-
-            Executive Reborn ポリシー
-            製品ページ
-
-iOS · まもなく配信
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -2321,6 +2317,17 @@ Slow Orbit
 集中記録の端末内保存、アカウント・広告なし、匿名購入履歴の確認に関するプライバシーポリシー（英・日）。
 
             Slow Orbit ポリシー
+            製品ページ
+
+配信中 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+学習記録の端末内保存、Apple / RevenueCat による購入確認、広告トラッキングなしのプライバシーポリシー（英・日）。
+
+            Executive Reborn ポリシー
             製品ページ
 
 
@@ -2354,17 +2361,6 @@ Fawnfell 앱은 기기 내 로컬 저장을 기본으로 하며 광고, 앱 간 
 
 출시 완료 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-로컬 학습 기록, Apple / RevenueCat 영수증 확인 및 광고 추적 없음에 관한 정책(영문·일문).
-
-            Executive Reborn 방침
-            제품 페이지
-
-iOS · 곧 출시
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -2372,6 +2368,17 @@ Slow Orbit
 기기 내 집중 기록, 계정·광고 없음 및 익명 구매 이력 확인에 관한 정책(영문·일문).
 
             Slow Orbit 방침
+            제품 페이지
+
+출시 완료 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+로컬 학습 기록, Apple / RevenueCat 영수증 확인 및 광고 추적 없음에 관한 정책(영문·일문).
+
+            Executive Reborn 방침
             제품 페이지
 
 
@@ -2405,17 +2412,6 @@ Fawnfell 旗下應用採本機優先儲存，無廣告、無跨應用程式追�
 
 已上架 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-說明本機學習進度、Apple / RevenueCat 購買驗證與零廣告追蹤的隱私權政策（英・日雙語）。
-
-            Executive Reborn 政策
-            產品頁面
-
-iOS · 即將推出
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -2423,6 +2419,17 @@ Slow Orbit
 說明本機專注紀錄、零帳號零廣告與匿名購買紀錄驗證的隱私權政策（英・日雙語）。
 
             Slow Orbit 政策
+            產品頁面
+
+已上架 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+說明本機學習進度、Apple / RevenueCat 購買驗證與零廣告追蹤的隱私權政策（英・日雙語）。
+
+            Executive Reborn 政策
             產品頁面
 
 
@@ -8595,9 +8602,23 @@ Catalog
 
 Fawnfell Products
 
-Explore our calm, offline-first iOS apps below—read free curriculum samples for Executive Reborn or try the live Slow Orbit web demo.
+Explore our calm, offline-first iOS apps available now on the App Store—try the live Slow Orbit web demo or read free Executive Reborn curriculum samples.
 
-iOS Apps · Out Now & Launching Soon
+iOS Apps · Available Now on the App Store
+
+Available Now · iOS
+
+Web Demo Live
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+Quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track soundscapes, and zero subscriptions.
+
+Download on App Store
+            Open Slow Orbit
+            Try Web Demo
 
 Available Now · Dec 15
 
@@ -8612,19 +8633,6 @@ Executive Reborn
 Download on App Store
             Open Executive Reborn
             Free Preview (EP1–3)
-
-iOS · Launching Soon
-
-Web Demo Live
-
-EN · JA · KO · ZH
-
-Slow Orbit
-
-Quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars, 24 celestial destinations, 9 free-to-build starships across 4 eras, 15 dual-track soundscapes, and zero subscriptions.
-
-            Try Web Demo
-            Open Slow Orbit
 
 
 --- FILE: products/ja/index.html (https://fawnfell.com/products/ja/) ---
@@ -8653,9 +8661,23 @@ Independent Studio
 
 Fawnfell プロダクト
 
-配信中・まもなく配信の iOS アプリをご覧いただけます。無料試読や Web 体験版からお試しください。
+App Store で配信中のオフライン重視 iOS アプリをご覧いただけます。Web 体験版や無料試読からもお試しください。
 
-iOS アプリ · 配信中・まもなく配信
+iOS アプリ · App Store で配信中
+
+配信中 · iOS
+
+Web 体験版公開中
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+12,000以上の実在J2000恒星、全24の天体目的地、4紀元・全9隻の無料建造艦隊、全15種のデュアル音響を備えた静かな宇宙ポモドーロ集中タイマー。サブスク不要。
+
+App Store でダウンロード
+            Slow Orbit を見る
+            Web 体験版を試す
 
 配信中 · 12/15
 
@@ -8670,19 +8692,6 @@ Executive Reborn
 App Store でダウンロード
             Executive Reborn を見る
             無料試読 (1〜3話)
-
-iOS · まもなく配信
-
-Web 体験版公開中
-
-EN · JA · KO · ZH
-
-Slow Orbit
-
-12,000以上の実在J2000恒星、全24の天体目的地、4紀元・全9隻の無料建造艦隊、全15種のデュアル音響を備えた静かな宇宙ポモドーロ集中タイマー。サブスク不要。
-
-            Web 体験版を試す
-            Slow Orbit を見る
 
 
 --- FILE: products/ko/index.html (https://fawnfell.com/products/ko/) ---
@@ -8711,9 +8720,23 @@ Independent Studio
 
 Fawnfell 제품 목록
 
-정식 출시 및 곧 출시될 iOS 앱을 살펴보세요. 무료 커리큘럼 미리보기와 Slow Orbit 웹 체험판을 바로 실행할 수 있습니다.
+App Store에서 만나볼 수 있는 오프라인 우선 iOS 앱을 살펴보세요. Slow Orbit 웹 체험판과 무료 커리큘럼 미리보기를 바로 실행할 수 있습니다.
 
-iOS 앱 · 정식 출시 및 곧 출시
+iOS 앱 · App Store 정식 출시
+
+정식 출시 · iOS
+
+웹 체험판 공개
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+12,000개 이상의 실제 J2000 별, 24개 천체 목적지, 4개 기원 9척 무료 함선 건조, 15종 듀얼 선실 사운드를 갖춘 구독 없는 우주 궤도 포모도로 집중 타이머.
+
+App Store에서 다운로드
+            Slow Orbit 보기
+            웹 체험판 실행
 
 정식 출시 · 12/15
 
@@ -8729,25 +8752,12 @@ App Store에서 다운로드
             Executive Reborn 보기
             무료 미리보기 (1–3화)
 
-iOS · 곧 출시
-
-웹 체험판 공개
-
-EN · JA · KO · ZH
-
-Slow Orbit
-
-12,000개 이상의 실제 J2000 별, 24개 천체 목적지, 4개 기원 9척 무료 함선 건조, 15종 듀얼 선실 사운드를 갖춘 구독 없는 우주 궤도 포모도로 집중 타이머.
-
-            웹 체험판 실행
-            Slow Orbit 보기
-
 
 --- FILE: products/slow-orbit/index.html (https://fawnfell.com/products/slow-orbit/) ---
 
-# Slow Orbit — Orbital Pomodoro Focus Timer & Real J2000 Star Sky
+# Slow Orbit — Space Focus Timer & Real J2000 Star Sky
 
-Slow Orbit — Orbital Pomodoro & Real J2000 Star Sky | Fawnfell
+Slow Orbit: Space Focus Timer — Real J2000 Star Sky Pomodoro | Fawnfell
 
   Skip to content
 
@@ -8765,26 +8775,27 @@ EN
           한국어
           繁體中文
 
-iOS · Launching Soon on the App Store · Web Demo Live
+iOS & iPadOS · Available Now on the App Store · Web Demo Live
 
-Slow Orbit — Orbital Pomodoro Focus Timer & Real J2000 Star Sky
+Slow Orbit — Space Focus Timer & Real J2000 Star Sky
 
 Slow Orbit is a quiet, subscription-free orbital Pomodoro focus timer for iPhone, iPad, and Web. Pick a 25- or 45-minute session and drift past 12,000+ real J2000 stars (HYG v4.2 & OpenNGC), mix cabin white noise with deep-space music, and build a 9-ship fleet for free—with OLED deep-dim, personal iCloud sync, and optional one-time unlocks ($3.99 / $9.99).
 
-iOS App · Launching Soon on the App Store
+Available Now on the Apple App Store · Free to Download
 
+Download on App Store
               Try Web Demo (Free)
               Compare Free & Unlocks
               Support
               Privacy Policy
 
-No account. No ads. No subscriptions. Works in your browser now; the iOS app is in final App Store prep.
+Free on iPhone & iPad (offline-first). No account, no ads, no subscriptions—or try it right now in your browser.
 
 Inside Slow Orbit — 6 Real Screens
 
 Six screens from Slow Orbit: the orbital drydock, launch setup, a quiet focus cruise, the dual-track cabin mixer, salvage arrival, and the real J2000 star map. Swipe horizontally on mobile.
 
-Slow Orbit for iOS — in final App Store prep
+Slow Orbit for iPhone & iPad — Available Now on the App Store
 
 01 · DrydockRepair and outfit your ship between focus flights
 
@@ -8966,6 +8977,7 @@ Future expansions included · one-time non-consumable
 
 Reference prices are in USD; regional App Store prices may vary with local taxes and exchange rates. There are no subscriptions. Restore Purchases requires the same Apple ID used for the original purchase.
 
+Download on App Store
           Try Web Demo (Free)
           Support & Restore
           Privacy Policy
@@ -9006,10 +9018,15 @@ Can I build all 9 starships for free without buying the Deep Space Pass?
 
 Yes. All 8 buildable starships across Eras I through IV (9 vessels total including your starter ship) are 100% free to build with unlimited drydock berths and zero ship paywalls. Inner-solar frontier stations provide fallback sources for every material tier so free players can complete the full fleet without deadlocks; the $9.99 Deep Space Lifetime Pass adds 24 celestial destinations, 4 era drydock backdrops, all 15 soundscapes, and roughly 2–3× higher deep-space sampling efficiency.
 
+Is Slow Orbit: Space Focus Timer available on the App Store now?
+
+Yes. Slow Orbit: Space Focus Timer is available now for iPhone and iPad on the Apple App Store as a free download with optional one-time unlocks ($3.99 Cabin Soundscape Pack and $9.99 Deep Space Lifetime Pass). You can also try the free Era I web demo in your browser.
+
 Start a Quiet Orbit Tonight
 
-Try the core focus timer and real star sky free in your browser—no account, no ads, no subscriptions. The full iOS app, with lock-screen audio and OLED deep-dim, is finishing App Store prep.
+Download Slow Orbit: Space Focus Timer free on iPhone and iPad—with lock-screen audio, automatic OLED deep-dim, and personal iCloud sync—or try the real J2000 star sky right now in your browser.
 
+Download on App Store
           Try Web Demo (Free)
           Read Design Note
           Support
@@ -9021,7 +9038,7 @@ Try the core focus timer and real star sky free in your browser—no account, no
 
 # Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー
 
-Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー | Fawnfell
+Slow Orbit：宇宙ポモドーロ集中タイマー — 実在J2000星空とホワイトノイズ | Fawnfell
 
   本文へ移動
 
@@ -9039,26 +9056,27 @@ Independent Studio
           한국어
           繁體中文
 
-iOS · App Store にてまもなく配信 · Web 体験版公開中
+iOS・iPadOS · App Store で配信中 · Web 体験版公開中
 
 Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー
 
 Slow Orbit は、iPhone・iPad・Web で使えるサブスク不要の宇宙ポモドーロ集中タイマーです。25分・45分の集中セッションを選び、HYG v4.2・OpenNGC に基づく12,000以上の実在 J2000 星空を眺めながら、デュアルトラック音響と無料建造できる全9隻の艦隊ループで静かに作業へ没頭できます。OLED ディープディム、個人 iCloud 同期、買い切りアンロック（$3.99／$9.99）に対応しています。
 
-iOS版 · App Store にてまもなく配信
+App Store で配信中 · ダウンロード無料
 
+App Store でダウンロード
               Web 体験版を試す（無料）
               無料版と買い切りを比較
               サポート
               プライバシーポリシー
 
-アカウント不要・広告なし・サブスクなし。今すぐブラウザで試せます。iOS版は App Store 配信に向けて準備中です。
+iPhone・iPad で無料配信中（オフライン対応）。アカウント不要・広告なし・サブスクなし。ブラウザ版もすぐ試せます。
 
 Slow Orbit の画面プレビュー（実機スクリーンショット 6枚）
 
 ドックでの修理、打ち上げ準備、静かな集中航行、デュアルトラックのキャビン音響ミキサー、帰還と回収、そして J2000 星表の実星図まで。Slow Orbit の6画面は、スマホでは横にスワイプしてご覧いただけます。
 
-iOS版 Slow Orbit・App Store にてまもなく配信
+iPhone・iPad 版 Slow Orbit — App Store で配信中
 
 01 · ドック集中フライトの合間に船を修理・整備
 
@@ -9240,6 +9258,7 @@ Slow Orbit 機能比較：無料版・船室サウンドパック（$3.99）・�
 
 ※ 表示価格は米ドル建ての参考価格です。各地域の App Store 価格は、税金や為替レートにより変動する場合があります。サブスクはありません。購入の復元には、購入時と同じ Apple ID が必要です。
 
+App Store でダウンロード
           Web 体験版を試す（無料）
           サポート・購入の復元
           プライバシーポリシー
@@ -9280,10 +9299,15 @@ Web 体験版と iOS 完全版の違いは何ですか？
 
 はい。初期艇を含む紀元I〜IVの全9隻（建造可能艦8隻）は、すべて無料のまま建造でき、ドックのバース数にも上限はありません。内太陽系の辺境ステーションでも全9種の資材が採取できるため、無料版でも詰むことなく全艦隊を完成させられます。$9.99 の深宇宙ライフタイムパスは、全24の深宇宙目的地、全4紀元のドック背景、全15種の音源、そして約2〜3倍の高産出採取効率を解放する任意の買い切りアップグレードです。
 
+Slow Orbit は今すぐ App Store でダウンロードできますか？
+
+はい。iPhone・iPad 向けに Apple App Store で無料配信中です。任意の買い切り（船室サウンドパック $3.99・深宇宙ライフタイムパス $9.99）に対応し、ブラウザ上で紀元Iを遊べる無料の Web 体験版も引き続きご利用いただけます。
+
 今夜、静かな軌道へ
 
-ブラウザで基本の集中タイマーと実在の星空を無料でお試しいただけます。アカウント不要・広告なし・サブスクなし。ロック画面再生と OLED ディープディムを備えた iOS 完全版は、App Store での配信に向けて準備を進めています。
+iPhone・iPad 向けの Slow Orbit を App Store から無料でダウンロードして、ロック画面再生・OLED ディープディム・個人 iCloud 同期付きの静かな集中を始めましょう。ブラウザ版の無料体験もすぐ試せます。
 
+App Store でダウンロード
           Web 体験版を試す（無料）
           設計ノートを読む
           サポート
@@ -9295,7 +9319,7 @@ Web 体験版と iOS 完全版の違いは何ですか？
 
 # Slow Orbit — 실제 밤하늘과 백색소음 포모도로
 
-Slow Orbit — 실제 밤하늘과 백색소음 포모도로 | Fawnfell
+Slow Orbit: 우주 포모도로 집중 타이머 — 실제 J2000 밤하늘과 백색소음 | Fawnfell
 
   본문으로 건너뛰기
 
@@ -9313,26 +9337,27 @@ Independent Studio
           한국어
           繁體中文
 
-iOS · 출시 준비 중 · 웹 체험판 공개
+iOS · iPadOS · App Store 정식 출시 · 웹 체험판 공개
 
 Slow Orbit — 실제 밤하늘과 백색소음 포모도로
 
 Slow Orbit은 iPhone·iPad·Web에서 쓰는 구독 없는 우주 궤도 포모도로 집중 타이머입니다. 25분·45분 세션을 고르면 HYG v4.2·OpenNGC 기반 12,000개 이상의 실제 J2000 별빛이 창밖을 흐르고, 듀얼 선실 백색소음과 무료 건조 9척 함대 루프, OLED 딥딤, 개인 iCloud 동기화로 방해 없이 깊이 몰입할 수 있습니다(선택형 일회성 구매 $3.99 / $9.99).
 
-iOS 앱 · App Store 출시 준비 중
+App Store 정식 출시 · 무료 다운로드
 
+App Store에서 다운로드
               웹 체험판 실행 (무료)
               무료판과 평생 패스 비교
               지원
               개인정보 처리방침
 
-계정도, 광고도, 구독도 없습니다. 브라우저에서 바로 체험하고, iOS 앱은 App Store에 곧 출시됩니다.
+iPhone · iPad 무료 다운로드(오프라인 지원). 계정·광고·구독 없이 바로 시작하거나 브라우저에서 먼저 체험해 보세요.
 
 앱 화면 미리보기 (총 6개 화면)
 
 실제 앱 빌드에서 캡처한 6개 화면입니다. 도크의 함선 수리, 발사 준비, 실제 J2000 밤하늘을 가로지르는 순항, 선실 듀얼 사운드 믹서, 도착 후 자재 회수, 성도까지 차례로 볼 수 있습니다. 모바일에서는 좌우로 스와이프해 보세요.
 
-iOS용 Slow Orbit — 출시 준비 중
+iPhone · iPad용 Slow Orbit — App Store 정식 출시
 
 01 · 도크별빛 함선 Starfisher가 ERA I 도크에 정박해 있습니다. Build Main Truss를 올리고, 수리가 끝나면 Launch로 출항하세요.
 
@@ -9514,6 +9539,7 @@ Slow Orbit 영구 무료 · 선실 사운드스케이프 팩($3.99) · 심우주
 
 ※ 표시된 가격은 미국 달러 기준 참고가이며, 지역 App Store의 가격 책정과 환율·세금에 따라 달라질 수 있습니다. 두 상품 모두 구독이 아닌 일회성 비소모성 구매입니다. 구매 복원(Restore Purchases)은 결제에 사용한 것과 같은 Apple ID로 진행해 주세요.
 
+App Store에서 다운로드
           웹 체험판 실행 (무료)
           지원
           개인정보 처리방침
@@ -9554,10 +9580,15 @@ Slow Orbit은 25분·45분 집중 타이머에 HYG v4.2(ESA Hipparcos/Tycho)와 
 
 네. 초기 함선을 포함한 기원 I–IV 9척 전 함선(건조 가능 8척)은 유료 잠금 없이 모두 무료로 건조할 수 있으며 정박 슬롯도 무제한입니다. 내태양계 전초 기지에서도 9종 자재를 모두 얻을 수 있어 막힘(데드락)이 없습니다. $9.99 심우주 평생 패스는 24개 심우주 목적지, 4개 기원 도크 정박 배경, 15종 사운드 전체, 그리고 약 2–3배 높은 심우주 채집 효율을 여는 선택형 일회성 업그레이드입니다.
 
+Slow Orbit은 지금 App Store에서 다운로드할 수 있나요?
+
+네. Slow Orbit: Space Focus Timer는 현재 Apple App Store에서 iPhone·iPad용으로 무료 다운로드할 수 있으며, 선택형 일회성 구매($3.99 선실 사운드스케이프 팩 · $9.99 심우주 평생 패스)를 지원합니다. 브라우저 무료 웹 체험판도 계속 이용하실 수 있습니다.
+
 지금, 조용한 궤도에 올라보세요
 
-웹 체험판은 설치 없이 브라우저에서 핵심 집중 타이머와 실제 밤하늘을 바로 보여줍니다. iOS 앱은 App Store 출시를 준비하고 있습니다.
+App Store에서 Slow Orbit을 무료로 다운로드해 잠금 화면 오디오, OLED 딥딤, 개인 iCloud 동기화와 함께 몰입해 보세요. 브라우저에서 바로 무료 웹 체험판도 실행할 수 있습니다.
 
+App Store에서 다운로드
           웹 체험판 실행 (무료)
           설계 노트 읽기
           지원
@@ -9673,6 +9704,7 @@ Slow Orbit — Support & Help
 Need help with Slow Orbit? Try the Web demo first, use Restore Purchases inside the app to recover your unlocks, or email Fawnfell directly at support@fawnfell.com.
 
         Email Support
+        App Store
         Try Web Demo
         Privacy Policy
         Open Slow Orbit
@@ -9695,7 +9727,7 @@ Background lock-screen audio is an optional toggle at the bottom of the Soundsca
 
 What is the difference between the Web demo and the full iOS app?
 
-The Web demo runs directly in your browser with no install required, and includes the core focus timer (with a 1-minute demo preset), Era I inner-solar routes, and 12,000+ real J2000 stars. The full iOS app (Launching Soon on the App Store) adds optional lock-screen background audio, automatic OLED deep-dim mode, personal iCloud Key-Value sync across iPhone and iPad, and the two one-time App Store unlocks for all 24 destinations, all 4 era drydock backdrops, ~2–3× deep-space sampling, and all 15 soundscapes.
+The Web demo runs directly in your browser with no install required, and includes the core focus timer (with a 1-minute demo preset), Era I inner-solar routes, and 12,000+ real J2000 stars. The full iOS app (available now on the App Store) adds optional lock-screen background audio, automatic OLED deep-dim mode, personal iCloud Key-Value sync across iPhone and iPad, and the two one-time App Store unlocks for all 24 destinations, all 4 era drydock backdrops, ~2–3× deep-space sampling, and all 15 soundscapes.
 
 日本語サポート
 
@@ -9717,7 +9749,7 @@ The Web demo runs directly in your browser with no install required, and include
 
 Web 体験版と iOS 完全版の違いは何ですか？
 
-Web 体験版はブラウザで直接体験でき、インストールは不要です。1 分試飛プリセットを含むコアの集中タイマー、紀元 I 内太陽系航路、12,000 以上の実在する J2000 恒星を搭載しています。iOS 完全版（App Store 配信準備中）では、任意のロック画面バックグラウンド再生、OLED 自動ディープディムモード、iPhone・iPad 間の個人 iCloud キー値同期、さらに全 24 目的地・全 4 紀元ドック背景・約 2〜3 倍の高産出採取域・全 15 音源を解放する 2 種類の買い切り課金が加わります。
+Web 体験版はブラウザで直接体験でき、インストールは不要です。1 分試飛プリセットを含むコアの集中タイマー、紀元 I 内太陽系航路、12,000 以上の実在する J2000 恒星を搭載しています。iOS 完全版（App Store で配信中）では、任意のロック画面バックグラウンド再生、OLED 自動ディープディムモード、iPhone・iPad 間の個人 iCloud キー値同期、さらに全 24 目的地・全 4 紀元ドック背景・約 2〜3 倍の高産出採取域・全 15 音源を解放する 2 種類の買い切り課金が加わります。
 
 Still need help? Email support@fawnfell.com with your device model, iOS version, and a short description of the issue.
 
@@ -9728,7 +9760,7 @@ Still need help? Email support@fawnfell.com with your device model, iOS version,
 
 # Slow Orbit — 真實星空與白噪音番茄鐘計時器
 
-Slow Orbit 慢軌 — 真實星空與白噪音番茄鐘計時器 | Fawnfell
+Slow Orbit 慢軌：太空專注番茄鐘 — 真實 J2000 星空與白噪音 | Fawnfell
 
   跳至主要內容
 
@@ -9746,26 +9778,27 @@ Independent Studio
           한국어
           繁體中文
 
-iOS · 上架準備中（App Store） · Web 試玩已上線
+iOS · iPadOS · App Store 現已上架 · Web 試玩已上線
 
 Slow Orbit — 真實星空與白噪音番茄鐘計時器
 
 《Slow Orbit 慢軌》是支援 iPhone、iPad 與瀏覽器的零訂閱軌道番茄鐘專注計時器。選定 25／45 分鐘航程，在依 HYG v4.2 與 OpenNGC 繪製的 12,000+ 顆真實 J2000 群星間專注，自由混音 15 軌艙室聲景，並免費建造跨 4 紀元全 9 艘飛船——支援 OLED 深度變暗、個人 iCloud 同步與選購一次性買斷（$3.99／$9.99）。
 
-iOS App · App Store 上架準備中
+App Store 現已上架 · 免費下載
 
+前往 App Store 下載
               免費線上試玩
               免費版與買斷比較
               技術支援
               隱私權政策
 
-無帳號、無廣告、無訂閱，瀏覽器開啟即可體驗；iOS 版上架準備中。
+支援 iPhone 與 iPad 免費下載（完全離線）。無帳號、無廣告、無訂閱，亦可先在瀏覽器免費試飛。
 
 App 畫面預覽（共 6 個畫面）
 
 從實際 App 擷取的 6 張實機畫面：乾船塢的飛船修復、發射準備、穿越真實 J2000 星空的巡航、艙室雙軌聲景混音、抵達後的打撈回收，以及星圖。手機上可左右滑動瀏覽。
 
-iOS 版 Slow Orbit — 上架準備中
+iPhone・iPad 版 Slow Orbit — App Store 現已上架
 
 01 · 乾船塢星艦 Starfisher 停泊在紀元 I 乾船塢。架起主桁架（Build Main Truss），修復完成後以 Launch 出航。
 
@@ -9947,6 +9980,7 @@ Slow Orbit 永久免費、艙室聲景包（$3.99）與深空終身通行證（$
 
 ※ 表內價格為美元參考價，區域 App Store 定價可能隨匯率與當地稅制變動；兩項皆為非訂閱的一次性非消耗型購買。恢復購買（Restore Purchases）請使用與購買時相同的 Apple ID。
 
+前往 App Store 下載
           免費線上試玩
           技術支援
           隱私權政策
@@ -9987,10 +10021,15 @@ Web 試玩版與 iOS 完整版有什麼不同？
 
 可以。連同初始艇在內，紀元 I 至 IV 共 9 艘飛船（含 8 艘可造船）全數免費開放建造，且泊位數量無上限、零造船付費牆。內太陽系邊境站點涵蓋全部 9 種材料來源，免費玩家也能毫無卡關地收齊艦隊；$9.99 深空終身通行證則是選購買斷，解鎖 24 處深空目的地、4 紀元船塢背景、全 15 軌聲景與約 2–3 倍深空高產採樣效率。
 
+《Slow Orbit 慢軌》現在可以在 App Store 下載嗎？
+
+可以。《Slow Orbit: Space Focus Timer》現已於 Apple App Store 免費上架，支援 iPhone 與 iPad，提供兩項選購一次性買斷（艙室聲景包 $3.99、深空終身通行證 $9.99）；您亦可隨時在瀏覽器體驗免費 Web 試玩版。
+
 現在，就讓時間沿著軌道慢慢走
 
-Web 試玩版免安裝，在瀏覽器就能體驗核心專注計時器與真實星空；iOS 完整版 App Store 上架準備中。
+立即在 App Store 免費下載《Slow Orbit 慢軌》（支援鎖屏音訊、OLED 護眼深暗與個人 iCloud 同步），或免安裝於瀏覽器試飛真實 J2000 星空。
 
+前往 App Store 下載
           免費線上試玩
           閱讀設計筆記
           技術支援
@@ -10024,9 +10063,23 @@ Independent Studio
 
 Fawnfell 產品一覽
 
-瀏覽我們現已上架與即將登場的 iOS 應用，可免費試讀前 3 集課程或線上試玩 Slow Orbit。
+瀏覽我們現已於 App Store 上架的離線優先 iOS 應用，亦可線上試玩 Slow Orbit 或免費試讀 Executive Reborn 前 3 集。
 
-iOS 應用程式 · 現已上架與即將登場
+iOS 應用程式 · App Store 現已上架
+
+現已上架 · iOS
+
+Web 試玩已上線
+
+EN · JA · KO · ZH
+
+Slow Orbit
+
+收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、跨 4 紀元全 9 艘免費建造飛船與 15 軌雙軌聲景的靜謐軌道番茄鐘計時器，零訂閱、零廣告。
+
+前往 App Store 下載
+            查看 Slow Orbit
+            免費線上試玩
 
 現已上架 · 12/15
 
@@ -10041,19 +10094,6 @@ Executive Reborn
 前往 App Store 下載
             查看 Executive Reborn
             免費試讀 (第 1–3 集)
-
-iOS · 即將登場
-
-Web 試玩已上線
-
-EN · JA · KO · ZH
-
-Slow Orbit
-
-收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、跨 4 紀元全 9 艘免費建造飛船與 15 軌雙軌聲景的靜謐軌道番茄鐘計時器，零訂閱、零廣告。
-
-            免費線上試玩
-            查看 Slow Orbit
 
 
 --- FILE: support/index.html (https://fawnfell.com/support/) ---
@@ -10086,17 +10126,6 @@ Select the app you need help with below. You can also reach Fawnfell directly at
 
 Available Now · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-Restore purchases, manage subscriptions, switch between 4 languages, and troubleshoot offline episode audio.
-
-            Executive Reborn Support
-            Product Page
-
-iOS · Launching Soon
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -10104,6 +10133,17 @@ Slow Orbit
 Restore one-time unlocks, lock-screen background audio, OLED deep-dim mode, and Web demo vs. iOS differences.
 
             Slow Orbit Support
+            Product Page
+
+Available Now · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+Restore purchases, manage subscriptions, switch between 4 languages, and troubleshoot offline episode audio.
+
+            Executive Reborn Support
             Product Page
 
 
@@ -10137,17 +10177,6 @@ Independent Studio
 
 配信中 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-購入復元、サブスクリプション管理、言語切替、オフライン音声に関するよくある質問。
-
-            Executive Reborn サポート
-            製品ページ
-
-iOS · まもなく配信
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -10155,6 +10184,17 @@ Slow Orbit
 買い切り購入の復元、ロック画面再生、OLED ディープディム表示、Web 体験版との違い。
 
             Slow Orbit サポート
+            製品ページ
+
+配信中 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+購入復元、サブスクリプション管理、言語切替、オフライン音声に関するよくある質問。
+
+            Executive Reborn サポート
             製品ページ
 
 
@@ -10188,17 +10228,6 @@ Independent Studio
 
 출시 완료 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-구매 복원, 구독 관리, 언어 전환 및 오프라인 에피소드 음성 안내.
-
-            Executive Reborn 지원
-            제품 페이지
-
-iOS · 곧 출시
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -10206,6 +10235,17 @@ Slow Orbit
 일회성 구매 복원, 잠금 화면 오디오 재생, OLED 딥딤 모드 및 웹 체험판 차이 안내.
 
             Slow Orbit 지원
+            제품 페이지
+
+출시 완료 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+구매 복원, 구독 관리, 언어 전환 및 오프라인 에피소드 음성 안내.
+
+            Executive Reborn 지원
             제품 페이지
 
 
@@ -10239,17 +10279,6 @@ Independent Studio
 
 已上架 · iOS
 
-EN · JA · KO · ZH-Hant
-
-Executive Reborn
-
-回復購買、訂閱管理、多語切換與離線劇集音訊常見問題。
-
-            Executive Reborn 支援
-            產品頁面
-
-iOS · 即將推出
-
 EN · JA · KO · ZH
 
 Slow Orbit
@@ -10257,6 +10286,17 @@ Slow Orbit
 一次買斷回復購買、鎖定畫面背景音訊、OLED 深度變暗模式與網頁試玩差異說明。
 
             Slow Orbit 支援
+            產品頁面
+
+已上架 · iOS
+
+EN · JA · KO · ZH-Hant
+
+Executive Reborn
+
+回復購買、訂閱管理、多語切換與離線劇集音訊常見問題。
+
+            Executive Reborn 支援
             產品頁面
 
 
@@ -10294,6 +10334,18 @@ Fawnfell 是一間獨立軟體工作室，打造離線優先的語言學習應�
 
 已上架 · iOS
 
+Web 免費試玩
+
+Slow Orbit
+
+收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、全 9 艘免費建造飛船與 15 組雙軌艙室聲景的靜謐軌道番茄鐘計時器，支援 OLED 深暗保護，零訂閱、零廣告。
+
+              查看 Slow Orbit
+              App Store
+              線上試玩 Demo
+
+已上架 · iOS
+
 EN · JA · KO · ZH-Hant
 
 Executive Reborn
@@ -10303,17 +10355,6 @@ Executive Reborn
               查看產品詳情
               免費試讀（第 1–3 集）
               App Store
-
-iOS · 即將推出
-
-Web 免費試玩
-
-Slow Orbit
-
-收錄 12,000+ 顆真實 J2000 恆星、全 24 處天體目的地、全 9 艘免費建造飛船與 15 組雙軌艙室聲景的靜謐軌道番茄鐘計時器，支援 OLED 深暗保護，零訂閱、零廣告。
-
-              查看 Slow Orbit
-              線上試玩 Demo
 
 Fawnfell 旗下應用有何不同？
 
@@ -10355,7 +10396,7 @@ HYG v4.2 + OpenNGC J2000（12,000+ 真實恆星）＆待機 1Hz
 
 iOS（已上架） / EN・JA・KO・ZH-Hant
 
-iOS（即將推出）＋Web 試玩 / EN・JA・KO・ZH-Hant
+iOS（已上架）＋Web 試玩 / EN・JA・KO・ZH-Hant
 
 精選開發日誌與設計筆記
 
@@ -10411,5 +10452,5 @@ Fawnfell 的應用需要訂閱或註冊帳號嗎？
 
 支援哪些語言與平台？
 
-兩款產品皆支援英文、日文、韓文與繁體中文 4 種語言。《Executive Reborn》已於 iOS App Store 上架；《Slow Orbit》即將登陸 iOS，目前可直接於瀏覽器體驗免費 Web 試玩版。
+兩款產品皆支援英文、日文、韓文與繁體中文 4 種語言。《Executive Reborn》與《Slow Orbit》均已於 iOS App Store 正式上架，《Slow Orbit》同時提供瀏覽器免費 Web 試玩版。
 

@@ -2,18 +2,18 @@
 
 > Fawnfell is an independent software studio building offline-first learning apps (Executive Reborn) and quiet focus companions (Slow Orbit) with zero ads and zero cross-app tracking.
 
-Fawnfell ships two offline-first, ad-free iOS apps across English, Japanese, Korean, and Traditional Chinese:
+Fawnfell ships two offline-first, ad-free iOS apps—both available now on the Apple App Store—across English, Japanese, Korean, and Traditional Chinese:
 
-- **Slow Orbit**: Quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars (HYG v4.2 / OpenNGC), 24 real celestial destinations, 9 free-to-build starships across 4 eras (unlimited berths), 15 dual-track soundscapes, OLED deep-dim, and personal iCloud Key-Value sync. Free forever; optional one-time unlocks ($3.99 Cabin Soundscape Pack, $9.99 Deep Space Lifetime Pass) with zero subscriptions.
-- **Executive Reborn**: Offline business English RPG and reaction-latency FSRS-6 vocabulary app built on TOEIC Service List (TSL 1.2) and NGSL 1.2, with 58 story episodes and 1,397 workplace phrases.
+- **Slow Orbit: Space Focus Timer** ([App Store](https://apps.apple.com/app/id6849168921)): Quiet orbital Pomodoro focus timer with 12,000+ real J2000 stars (HYG v4.2 / OpenNGC), 24 real celestial destinations, 9 free-to-build starships across 4 eras (unlimited berths), 15 dual-track soundscapes, OLED deep-dim, and personal iCloud Key-Value sync. Free forever; optional one-time unlocks ($3.99 Cabin Soundscape Pack, $9.99 Deep Space Lifetime Pass) with zero subscriptions.
+- **Executive Reborn** ([App Store](https://apps.apple.com/app/executive-reborn/id6839580697)): Offline business English RPG and reaction-latency FSRS-6 vocabulary app built on TOEIC Service List (TSL 1.2) and NGSL 1.2, with 58 story episodes and 1,397 workplace phrases.
 - **Privacy & Storage**: Zero account sign-up, zero ad SDKs, zero cross-app tracking, and local-first storage (with optional personal iCloud sync on Slow Orbit).
 
 ## Slow Orbit
 
-- [Slow Orbit — Orbital Pomodoro Focus Timer & Real J2000 Star Sky](https://fawnfell.com/products/slow-orbit/): Slow Orbit: subscription-free Pomodoro timer with 12,000+ real J2000 stars, 24 destinations, 9 free ships, 15 soundscapes, OLED dim & iCloud sync.
-- [Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー](https://fawnfell.com/products/slow-orbit/ja/): サブスク不要の宇宙ポモドーロ『Slow Orbit』。12,000+実在J2000星空・全24目的地・全9隻無料建造・15種デュアル音源・OLED省電力・iCloud同期対応。
-- [Slow Orbit — 실제 밤하늘과 백색소음 포모도로](https://fawnfell.com/products/slow-orbit/ko/): 구독 없는 우주 포모도로 타이머 Slow Orbit. 12,000+ 실제 J2000 별, 24개 목적지, 9척 무료 건조, 15종 듀얼 사운드, OLED 딥딤과 iCloud 동기화.
-- [Slow Orbit — 真實星空與白噪音番茄鐘計時器](https://fawnfell.com/products/slow-orbit/zh-tw/): 零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。
+- [Slow Orbit — Space Focus Timer & Real J2000 Star Sky](https://fawnfell.com/products/slow-orbit/): Slow Orbit: Space Focus Timer — subscription-free iOS & iPadOS Pomodoro timer with 12,000+ real J2000 stars, 24 destinations, 9 free ships, 15 soundscapes, OLED dim & iCloud sync.
+- [Slow Orbit — 星空とホワイトノイズの宇宙ポモドーロタイマー](https://fawnfell.com/products/slow-orbit/ja/): App Store で配信中。サブスク不要の宇宙ポモドーロ『Slow Orbit』。12,000+実在J2000星空・全24目的地・全9隻無料建造・15種デュアル音源・OLED省電力・iCloud同期対応。
+- [Slow Orbit — 실제 밤하늘과 백색소음 포모도로](https://fawnfell.com/products/slow-orbit/ko/): App Store 정식 출시. 구독 없는 우주 포모도로 타이머 Slow Orbit. 12,000+ 실제 J2000 별, 24개 목적지, 9척 무료 건조, 15종 듀얼 사운드, OLED 딥딤과 iCloud 동기화.
+- [Slow Orbit — 真實星空與白噪音番茄鐘計時器](https://fawnfell.com/products/slow-orbit/zh-tw/): App Store 現已上架。零訂閱軌道番茄鐘《Slow Orbit 慢軌》：12,000+ 真實 J2000 星空、24 處目的地、全 9 艘船免費建造、15 軌聲景、OLED 護眼與個人 iCloud 同步。
 - [Slow Orbit — Privacy Policy](https://fawnfell.com/products/slow-orbit/privacy/): Bilingual English and Japanese privacy policy for Slow Orbit by Fawnfell. Focus records stay on-device (and optionally sync via your personal iCloud on Apple devices), with no account, no ads or tracking, and RevenueCat used only to verify anonymous purchase history.
 - [Slow Orbit — Support & Help](https://fawnfell.com/products/slow-orbit/support/): Official support for Slow Orbit by Fawnfell: restore purchases, one-time unlocks, language switching, lock-screen audio, Web demo vs. iOS differences, and support at support@fawnfell.com.
 
@@ -53,12 +53,12 @@ Fawnfell ships two offline-first, ad-free iOS apps across English, Japanese, Kor
 ## Studio, Support & Privacy
 
 - [Fawnfell — Calm, Durable Software & Story Worlds](https://fawnfell.com/): Fawnfell is an independent software studio creating offline-first language apps and calm focus companions—Executive Reborn and Slow Orbit.
-- [Fawnfell Products](https://fawnfell.com/products/): Explore Fawnfell products: Executive Reborn (iOS business English RPG + FSRS app, out now on the App Store) and Slow Orbit (quiet orbital Pomodoro focus timer & white noise app with real J2000 stars and a free web demo).
+- [Fawnfell Products](https://fawnfell.com/products/): Explore Fawnfell iOS apps available now on the App Store: Slow Orbit: Space Focus Timer (orbital Pomodoro & real J2000 stars, plus free web demo) and Executive Reborn (offline business English RPG + FSRS).
 - [Fawnfell — 静かで長く使えるアプリと物語を](https://fawnfell.com/ja/): Fawnfell（フォーンフェル）は、オフライン重視の語学学習アプリ『Executive Reborn』と、静かな宇宙ポモドーロ集中タイマー『Slow Orbit』を制作する独立ソフトウェアスタジオです。
 - [Fawnfell — 오래 곁에 두는 소프트웨어와 이야기](https://fawnfell.com/ko/): Fawnfell은 오프라인 우선 어학 학습 앱 『Executive Reborn』과 고요한 우주 궤도 집중 타이머 『Slow Orbit』를 만드는 독립 소프트웨어 스튜디오입니다.
-- [Fawnfell プロダクト](https://fawnfell.com/products/ja/): Fawnfell のプロダクト一覧：App Storeで配信中のビジネス英語RPG『Executive Reborn』と、12,000以上の実在するJ2000の星々と無料Web体験版を備えたサブスク不要の宇宙ポモドーロ集中タイマー『Slow Orbit』をご紹介します。
-- [Fawnfell 제품 목록](https://fawnfell.com/products/ko/): Fawnfell 제품 카탈로그: 12월 15일 App Store에 정식 출시된 비즈니스 영어 RPG 『Executive Reborn』과 12,000개 이상의 실제 J2000 별·무료 웹 체험판을 갖춘 구독 없는 우주 궤도 포모도로 집중 타이머 『Slow Orbit』를 살펴보세요.
-- [Fawnfell 產品一覽](https://fawnfell.com/products/zh-tw/): 瀏覽 Fawnfell 全部作品：12月15日已於 App Store 上架的商務英語劇情 RPG《Executive Reborn》，以及收錄 12,000+ 顆真實 J2000 恆星、可免費線上試玩的軌道番茄鐘專注計時器《Slow Orbit 慢軌》。
+- [Fawnfell プロダクト](https://fawnfell.com/products/ja/): Fawnfell のプロダクト一覧：App Storeで配信中の宇宙ポモドーロ集中タイマー『Slow Orbit』（12,000+実在J2000星空・無料Web体験版付き）とビジネス英語RPG『Executive Reborn』をご紹介します。
+- [Fawnfell 제품 목록](https://fawnfell.com/products/ko/): Fawnfell 제품 카탈로그: App Store에 정식 출시된 우주 궤도 포모도로 타이머 『Slow Orbit』(12,000+ 실제 J2000 별·무료 웹 체험판)과 비즈니스 영어 RPG 『Executive Reborn』을 살펴보세요.
+- [Fawnfell 產品一覽](https://fawnfell.com/products/zh-tw/): 瀏覽 Fawnfell 現已於 App Store 上架的離線優先應用：真實 J2000 星空軌道番茄鐘《Slow Orbit 慢軌》（附免費線上試玩）與商務英語劇情 RPG《Executive Reborn》。
 - [Fawnfell — 專注耐用的應用軟體與敘事作品](https://fawnfell.com/zh-tw/): Fawnfell 是專注打造離線優先語言學習應用《Executive Reborn》與靜謐星空專注計時器《Slow Orbit》的獨立軟體工作室。
 - [Privacy Policies](https://fawnfell.com/privacy/): Choose a Fawnfell product—Executive Reborn or Slow Orbit—to read its privacy policy. Local-first storage, no ads, and zero ad tracking.
 - [プライバシーポリシー](https://fawnfell.com/privacy/ja/): Fawnfell 各プロダクト（Executive Reborn / Slow Orbit）のプライバシーポリシー一覧。端末内保存・広告なし・トラッキングなし。
